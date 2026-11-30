@@ -1,0 +1,275 @@
+//@version=6
+// Mphikeleli Trade Replay  (v1.1)
+// Same look and signal as "Super IndiBot EMA Trend System": EMA 11 crosses EMA 34 on a closed candle,
+// SL = entry -/+ ATR x 2, TP1..TP4 = entry +/- ATR x 2 x 1..4.
+// Difference: past trades are NOT deleted when a new signal comes, so you can scroll back and see every one.
+// A trade ends at its SL, when all TPs are hit, or at the next signal (the bot closes the old trade then).
+indicator("Mphikeleli Trade Replay", shorttitle = "MTR", overlay = true, max_labels_count = 500, max_lines_count = 500, max_boxes_count = 500)
+
+// === INPUTS ===
+showRibbon  = input.bool(true, "Show EMA Ribbon", group = "EMA Settings")
+ema1Len     = input.int(5, "EMA 1 Length", group = "EMA Settings")
+ema2Len     = input.int(11, "EMA 2 Length", group = "EMA Settings")
+ema3Len     = input.int(15, "EMA 3 Length", group = "EMA Settings")
+ema4Len     = input.int(18, "EMA 4 Length", group = "EMA Settings")
+ema5Len     = input.int(21, "EMA 5 Length", group = "EMA Settings")
+ema6Len     = input.int(24, "EMA 6 Length", group = "EMA Settings")
+ema7Len     = input.int(28, "EMA 7 Length", group = "EMA Settings")
+ema8Len     = input.int(34, "EMA 8 Length", group = "EMA Settings")
+emaExtraLen = input.int(200, "Extra EMA Length", group = "EMA Settings", tooltip = "Visual reference only, not used in signals.")
+
+tpCount        = input.int(4, "Number of Take Profits", minval = 1, maxval = 4, group = "Trade Management")
+atrrMultiplier = input.float(2.0, "ATR Multiplier for SL", group = "Trade Management")
+atrrTPFactor   = input.float(1.0, "TP Multiplier relative to SL", group = "Trade Management")
+atrLen         = input.int(14, "ATR Length", group = "Trade Management")
+showTP_SL_Lines = input.bool(true, "Show TP/SL Lines & Boxes", group = "Trade Management")
+
+lookDays   = input.int(7, "Show trades from the last ... days (0 = all loaded)", minval = 0, group = "Replay")
+priceTags  = input.string("Current trade only", "Price labels (ENTRY / TP / SL)", options = ["Current trade only", "All trades"], group = "Replay")
+showResult = input.bool(true, "Show result label at the end of each trade", group = "Replay")
+useTrend   = input.bool(false, "Only trades with the 4-hour trend (H4 Trend bot)", group = "Replay")
+trendTF    = input.timeframe("240", "Trend timeframe", group = "Replay")
+targetR    = input.float(1.5, "Bot target (x the SL distance)", minval = 0.2, step = 0.1, group = "Replay")
+riskMoney  = input.float(20.0, "Risk per trade ($) for the results table", minval = 0.0, group = "Replay")
+
+showStats        = input.bool(true, "Show results table", group = "Dashboard Settings")
+statsPosition    = input.string("Bottom Right", "Results table position", options = ["Top Left", "Top Right", "Bottom Left", "Bottom Right"], group = "Dashboard Settings")
+widgetBorderColor = input.color(#000000, "Table Border Color", group = "Widget Style")
+
+// === CALCULATIONS ===
+ema1 = ta.ema(close, ema1Len)
+ema2 = ta.ema(close, ema2Len)
+ema3 = ta.ema(close, ema3Len)
+ema4 = ta.ema(close, ema4Len)
+ema5 = ta.ema(close, ema5Len)
+ema6 = ta.ema(close, ema6Len)
+ema7 = ta.ema(close, ema7Len)
+ema8 = ta.ema(close, ema8Len)
+emaExtra = ta.ema(close, emaExtraLen)
+atr = ta.atr(atrLen)
+
+ribbonDir = ema8 < ema2
+
+longSignalRaw  = ta.crossover(ema2, ema8)
+shortSignalRaw = ta.crossover(ema8, ema2)
+
+// 4-hour trend from candles that have already closed (no peeking ahead)
+htfUp = request.security(syminfo.tickerid, trendTF, (ta.ema(close, ema2Len) > ta.ema(close, ema8Len))[1], lookahead = barmerge.lookahead_on)
+
+inWindow = lookDays == 0 or time >= timenow - lookDays * 86400000
+longSignal  = longSignalRaw and barstate.isconfirmed and inWindow and (not useTrend or htfUp)
+shortSignal = shortSignalRaw and barstate.isconfirmed and inWindow and (not useTrend or not htfUp)
+
+// === PLOTS - EMA Ribbon (same colours as the original) ===
+plot(ema1, color = showRibbon ? (ribbonDir ? #1573d4 : color.gray) : na, linewidth = 2, title = "EMA 1")
+plot(ema2, color = showRibbon ? (ribbonDir ? #3096ff : color.gray) : na, linewidth = 2, title = "EMA 2")
+plot(ema3, color = showRibbon ? (ribbonDir ? #57abff : color.gray) : na, linewidth = 2, title = "EMA 3")
+plot(ema4, color = showRibbon ? (ribbonDir ? #85c2ff : color.gray) : na, linewidth = 2, title = "EMA 4")
+plot(ema5, color = showRibbon ? (ribbonDir ? #9bcdff : color.gray) : na, linewidth = 2, title = "EMA 5")
+plot(ema6, color = showRibbon ? (ribbonDir ? #b3d9ff : color.gray) : na, linewidth = 2, title = "EMA 6")
+plot(ema7, color = showRibbon ? (ribbonDir ? #c9e5ff : color.gray) : na, linewidth = 2, title = "EMA 7")
+plot(ema8, color = showRibbon ? (ribbonDir ? #dfecfb : color.gray) : na, linewidth = 2, title = "EMA 8")
+plot(emaExtra, "Extra EMA", color.new(color.purple, 0), 2)
+
+// === TRADE STATE ===
+var bool  tradeActive = false
+var int   tradeDirection = 0
+var float tEntry = na
+var float currentSLLevel = na
+var float tRisk = na
+var int   tStart = na
+var int   tpHits = 0
+var float botR = na
+
+var array<line>  tpLines = array.new<line>()
+var line         slLine = na
+var line         entryLine = na
+var array<label> rightLabels = array.new<label>()
+var box          tpBox = na
+var box          slBox = na
+
+// results
+var int   nTrades = 0
+var int   nWin = 0
+var int   nLoss = 0
+var int   nSig = 0
+var float sumR = 0.0
+var array<int> tpReached = array.from(0, 0, 0, 0)
+
+// move every drawing of the open trade to x
+setRight(x) =>
+    if not na(entryLine)
+        line.set_x2(entryLine, x)
+    if not na(slLine)
+        line.set_x2(slLine, x)
+    for ln in tpLines
+        line.set_x2(ln, x)
+    for lb in rightLabels
+        label.set_x(lb, x)
+    if not na(tpBox)
+        box.set_right(tpBox, x)
+    if not na(slBox)
+        box.set_right(slBox, x)
+
+// === FOLLOW THE OPEN TRADE ===
+bool   endNow = false
+string why = ""
+
+if tradeActive and bar_index > tStart
+    bestR  = (tradeDirection > 0 ? high - tEntry : tEntry - low) / tRisk
+    worstR = (tradeDirection > 0 ? low - tEntry : tEntry - high) / tRisk
+    slHit  = worstR <= -1.0
+    // if SL and a TP fall in the same candle, count the SL (cautious)
+    if slHit
+        if na(botR)
+            botR := -1.0
+        endNow := true
+        why := "SL"
+    else
+        newHits = int(math.min(tpCount, math.floor(bestR / atrrTPFactor)))
+        if newHits > tpHits
+            tpHits := newHits
+        if na(botR) and bestR >= targetR
+            botR := targetR
+        if tpHits >= tpCount
+            endNow := true
+            why := "TP" + str.tostring(tpCount)
+
+// a new signal closes the open trade at this candle's close
+if not endNow and tradeActive and (longSignal or shortSignal)
+    if na(botR)
+        botR := (close - tEntry) * tradeDirection / tRisk
+    endNow := true
+    why := "next signal"
+
+if tradeActive and not endNow and showTP_SL_Lines
+    setRight(bar_index + 10)
+
+if endNow
+    tradeActive := false
+    if na(botR)
+        botR := (close - tEntry) * tradeDirection / tRisk
+    // past trade: drawings stop at the candle where it ended
+    setRight(bar_index)
+    if priceTags == "Current trade only"
+        for lb in rightLabels
+            label.delete(lb)
+        array.clear(rightLabels)
+
+    nTrades += 1
+    sumR += botR
+    if botR >= targetR - 1e-9
+        nWin += 1
+    else if botR <= -1.0 + 1e-9
+        nLoss += 1
+    else
+        nSig += 1
+    if tpHits > 0
+        for k = 0 to tpHits - 1
+            array.set(tpReached, k, array.get(tpReached, k) + 1)
+
+    if showResult
+        reached = tpHits > 0 ? "TP" + str.tostring(tpHits) : "No TP"
+        outTxt  = why == "SL" ? (tpHits > 0 ? reached + " then SL" : "SL") : why == "next signal" ? reached + ", next signal" : reached
+        botTxt  = "Bot " + (botR >= 0 ? "+" : "") + str.tostring(botR, "#.##") + "R"
+        label.new(bar_index, tradeDirection > 0 ? high : low, outTxt + "\n" + botTxt,
+                  style = tradeDirection > 0 ? label.style_label_down : label.style_label_up,
+                  color = botR > 0 ? color.new(#089981, 0) : botR < 0 ? color.new(#f23645, 0) : color.gray,
+                  textcolor = color.white, size = size.small)
+
+// === NEW SIGNAL ===
+if longSignal or shortSignal
+    // keep the old drawings on the chart, just let go of them
+    array.clear(tpLines)
+    array.clear(rightLabels)
+    slLine := na
+    entryLine := na
+    tpBox := na
+    slBox := na
+
+    tradeActive := true
+    tradeDirection := longSignal ? 1 : -1
+    tStart := bar_index
+    tpHits := 0
+    botR := na
+
+    entry = close
+    tEntry := entry
+    tRisk := atr * atrrMultiplier
+    currentSLLevel := entry - tradeDirection * tRisk
+
+    tps = array.new<float>()
+    for i = 1 to tpCount
+        array.push(tps, entry + tradeDirection * atr * atrrMultiplier * atrrTPFactor * i)
+    tpLast = array.get(tps, tpCount - 1)
+
+    tip = "Entry " + str.tostring(entry, format.mintick) + "\nSL " + str.tostring(currentSLLevel, format.mintick)
+    for i = 0 to tpCount - 1
+        tip += "\nTP" + str.tostring(i + 1) + " " + str.tostring(array.get(tps, i), format.mintick)
+
+    label.new(bar_index, tradeDirection > 0 ? low : high, tradeDirection > 0 ? "BUY" : "SELL",
+              style = tradeDirection > 0 ? label.style_label_up : label.style_label_down,
+              color = tradeDirection > 0 ? color.green : color.red,
+              textcolor = color.white, size = size.small, tooltip = tip)
+
+    int xRight = bar_index + 10
+
+    if showTP_SL_Lines
+        tpBox := box.new(left = bar_index, top = math.max(entry, tpLast), bottom = math.min(entry, tpLast), right = xRight,
+                         bgcolor = color.new(#089981, 80), border_color = color.rgb(0, 0, 0, 100))
+        slBox := box.new(left = bar_index, top = math.max(entry, currentSLLevel), bottom = math.min(entry, currentSLLevel), right = xRight,
+                         bgcolor = color.new(#f23645, 80), border_color = color.rgb(0, 0, 0, 100))
+
+        entryLine := line.new(bar_index, entry, xRight, entry, color = #fff100, style = line.style_solid, width = 2)
+        array.push(rightLabels, label.new(xRight, entry, "ENTRY " + str.tostring(entry, format.mintick),
+                   style = label.style_label_left, color = #fff100, textcolor = color.black, size = size.normal))
+
+        for i = 0 to tpCount - 1
+            yVal = array.get(tps, i)
+            array.push(tpLines, line.new(bar_index, yVal, xRight, yVal, color = #00ff00, style = line.style_solid, width = 2))
+            array.push(rightLabels, label.new(xRight, yVal, "TP " + str.tostring(i + 1) + " : " + str.tostring(yVal, format.mintick),
+                       style = label.style_label_left, color = #00ff00, textcolor = color.black, size = size.normal))
+
+        slLine := line.new(bar_index, currentSLLevel, xRight, currentSLLevel, color = color.red, style = line.style_solid, width = 2)
+        array.push(rightLabels, label.new(xRight, currentSLLevel, "SL : " + str.tostring(currentSLLevel, format.mintick),
+                   style = label.style_label_left, color = color.red, textcolor = color.white, size = size.normal))
+
+// === ALERTS ===
+alertcondition(longSignal, title = "Long EMA Cross", message = "Mphikeleli Trade Replay: BUY {{ticker}} at {{close}}")
+alertcondition(shortSignal, title = "Short EMA Cross", message = "Mphikeleli Trade Replay: SELL {{ticker}} at {{close}}")
+
+// === RESULTS TABLE (same style as the original dashboards) ===
+getTablePosition(pos) =>
+    switch pos
+        "Top Left" => position.top_left
+        "Top Right" => position.top_right
+        "Bottom Left" => position.bottom_left
+        "Bottom Right" => position.bottom_right
+        => position.bottom_right
+
+f_pct(x, n) =>
+    n > 0 ? str.tostring(100.0 * x / n, "#") + "%" : "-"
+
+var table statsTable = table.new(getTablePosition(statsPosition), 2, 12,
+     bgcolor = color.new(color.rgb(33, 33, 33), 80), border_width = 2,
+     border_color = color.new(widgetBorderColor, 0), frame_width = 3, frame_color = color.new(widgetBorderColor, 0))
+
+f_row(r, name, val, valBg) =>
+    table.cell(statsTable, 0, r, name, text_color = color.black, bgcolor = #03f7ff, text_size = size.small, text_halign = text.align_left)
+    table.cell(statsTable, 1, r, val, text_color = color.black, bgcolor = valBg, text_size = size.small, text_halign = text.align_right)
+
+if showStats and barstate.islast
+    avgR = nTrades > 0 ? sumR / nTrades : 0.0
+    upDn(v) => v >= 0 ? color.new(#00ff00, 0) : color.new(#ff0000, 0)
+    hdr = "TRADE REPLAY | " + (lookDays == 0 ? "all" : str.tostring(lookDays) + " days") + (useTrend ? " | H4 filter" : "")
+    table.cell(statsTable, 0, 0, hdr, text_color = color.black, bgcolor = #03f7ff, text_size = size.small, text_halign = text.align_center)
+    table.merge_cells(statsTable, 0, 0, 1, 0)
+    f_row(1, "Closed trades", str.tostring(nTrades) + (tradeActive ? " (+1 open)" : ""), color.white)
+    f_row(2, "Hit " + str.tostring(targetR, "#.#") + "x target", str.tostring(nWin) + " (" + f_pct(nWin, nTrades) + ")", color.new(#00ff00, 0))
+    f_row(3, "Hit SL", str.tostring(nLoss) + " (" + f_pct(nLoss, nTrades) + ")", color.new(#ff0000, 0))
+    f_row(4, "Closed by next signal", str.tostring(nSig) + " (" + f_pct(nSig, nTrades) + ")", color.new(#ffff00, 0))
+    f_row(5, "Bot total", (sumR >= 0 ? "+" : "") + str.tostring(sumR, "#.##") + "R", sumR >= 0 ? color.new(#00ff00, 0) : color.new(#ff0000, 0))
+    f_row(6, "Bot average per trade", (avgR >= 0 ? "+" : "") + str.tostring(avgR, "#.###") + "R", avgR >= 0 ? color.new(#00ff00, 0) : color.new(#ff0000, 0))
+    f_row(7, "At $" + str.tostring(riskMoney, "#") + " risk", (sumR >= 0 ? "+$" : "-$") + str.tostring(math.abs(sumR * riskMoney), "#,##0.00"), sumR >= 0 ? color.new(#00ff00, 0) : color.new(#ff0000, 0))
+    for k = 0 to 3
+        f_row(8 + k, "Reached TP" + str.tostring(k + 1), k < tpCount ? f_pct(array.get(tpReached, k), nTrades) : "-", color.white)

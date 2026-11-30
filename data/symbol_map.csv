@@ -1,0 +1,1863 @@
+broker,broker_symbol,common_key,description,asset_class,broker_category,trade_mode,available_on
+Exness,BTCUSDTm,BTCUSDT,Bitcoin vs US Dollar Tether,Crypto,Standard\Crypto,Full,Exness only
+Exness,BTCUSDm,BTCUSD,Bitcoin vs US Dollar,Crypto,Standard\Crypto,Full,Both
+Exness,ETHBTCm,ETHBTC,Ethereum vs Bitcoin,Crypto,Standard\Crypto,Full,Both
+Exness,ETHUSDm,ETHUSD,Ethereum vs US Dollar,Crypto,Standard\Crypto,Full,Both
+Exness,UKOILm,UKOIL,Crude Oil Brent,Energies,Standard\Energies,Full,Both
+Exness,USOILm,USOIL,Crude Oil,Energies,Standard\Energies,Full,Both
+Exness,XNGUSDm,XNGUSD,Natural Gas vs US Dollar,Energies,Standard\Energies,Full,Both
+Exness,AUDCADm,AUDCAD,Australian Dollar vs Canadian Dollar,Forex,Standard\Forex,Full,Both
+Exness,AUDCHFm,AUDCHF,Australian Dollar vs Swiss Franc,Forex,Standard\Forex,Full,Both
+Exness,AUDDKKm,AUDDKK,Australian Dollar vs Danish Krona,Forex,Standard\Forex,Full,Exness only
+Exness,AUDJPYm,AUDJPY,Australian Dollar vs Japanese Yen,Forex,Standard\Forex,Full,Both
+Exness,AUDMXNm,AUDMXN,Australian Dollar vs Mexican Peso,Forex,Standard\Forex,Full,Exness only
+Exness,AUDNOKm,AUDNOK,Australian Dollar vs Norwegian Krona,Forex,Standard\Forex,Full,Exness only
+Exness,AUDNZDm,AUDNZD,Australian Dollar vs New Zealand Dollar,Forex,Standard\Forex,Full,Both
+Exness,AUDPLNm,AUDPLN,Australian Dollar vs Zloty,Forex,Standard\Forex,Full,Exness only
+Exness,AUDSEKm,AUDSEK,Australian Dollar vs Swedish Krona,Forex,Standard\Forex,Full,Exness only
+Exness,AUDSGDm,AUDSGD,Australian Dollar vs Singapore Dollar,Forex,Standard\Forex,Full,Exness only
+Exness,AUDUSDm,AUDUSD,Australian Dollar vs US Dollar,Forex,Standard\Forex,Full,Both
+Exness,AUDZARm,AUDZAR,Australian Dollar vs South African Rand,Forex,Standard\Forex,Full,Exness only
+Exness,CADCHFm,CADCHF,Canadian Dollar vs Swiss Franc,Forex,Standard\Forex,Full,Both
+Exness,CADJPYm,CADJPY,Canadian Dollar vs Japanese Yen,Forex,Standard\Forex,Full,Both
+Exness,CADMXNm,CADMXN,Canadian Dollar vs Mexican Peso,Forex,Standard\Forex,Full,Exness only
+Exness,CADNOKm,CADNOK,Canadian Dollar vs Norwegian Krona,Forex,Standard\Forex,Full,Exness only
+Exness,CADPLNm,CADPLN,Canadian Dollar vs Zloty,Forex,Standard\Forex,Full,Exness only
+Exness,CHFDKKm,CHFDKK,Swiss Franc vs Danish Krona,Forex,Standard\Forex,Full,Exness only
+Exness,CHFJPYm,CHFJPY,Swiss Franc vs Japanese Yen,Forex,Standard\Forex,Full,Both
+Exness,CHFMXNm,CHFMXN,Swiss Franc vs Mexican Peso,Forex,Standard\Forex,Full,Exness only
+Exness,CHFNOKm,CHFNOK,Swiss Franc vs Norwegian Krona,Forex,Standard\Forex,Full,Exness only
+Exness,CHFPLNm,CHFPLN,Swiss Franc vs Zloty,Forex,Standard\Forex,Full,Exness only
+Exness,CHFSEKm,CHFSEK,Swiss Franc vs Swedish Krona,Forex,Standard\Forex,Full,Exness only
+Exness,CHFSGDm,CHFSGD,Swiss Franc vs Singapore Dollar,Forex,Standard\Forex,Full,Both
+Exness,CHFZARm,CHFZAR,Swiss Franc vs South African Rand,Forex,Standard\Forex,Full,Exness only
+Exness,DKKJPYm,DKKJPY,Danish Krona vs Japanese Yen,Forex,Standard\Forex,Full,Exness only
+Exness,DKKPLNm,DKKPLN,Danish Krona vs Zloty,Forex,Standard\Forex,Full,Exness only
+Exness,DKKSGDm,DKKSGD,Danish Krona vs Singapore Dollar,Forex,Standard\Forex,Full,Exness only
+Exness,DKKZARm,DKKZAR,Danish Krona vs South African Rand,Forex,Standard\Forex,Full,Exness only
+Exness,DXYm,DXY,US Dollar Index,Forex,Standard\Forex,Full,Exness only
+Exness,EURAUDm,EURAUD,Euro vs Australian Dollar,Forex,Standard\Forex,Full,Both
+Exness,EURCADm,EURCAD,Euro vs Canadian Dollar,Forex,Standard\Forex,Full,Both
+Exness,EURCHFm,EURCHF,Euro vs Swiss Franc,Forex,Standard\Forex,Full,Both
+Exness,EURDKKm,EURDKK,Euro vs Danish Krona,Forex,Standard\Forex,Full,Both
+Exness,EURGBPm,EURGBP,Euro vs Great Britain Pound,Forex,Standard\Forex,Full,Both
+Exness,EURJPYm,EURJPY,Euro vs Japanese Yen,Forex,Standard\Forex,Full,Both
+Exness,EURMXNm,EURMXN,Euro vs Mexican Peso,Forex,Standard\Forex,Full,Exness only
+Exness,EURNOKm,EURNOK,Euro vs Norwegian Krona,Forex,Standard\Forex,Full,Both
+Exness,EURNZDm,EURNZD,Euro vs New Zealand Dollar,Forex,Standard\Forex,Full,Both
+Exness,EURPLNm,EURPLN,Euro vs Zloty,Forex,Standard\Forex,Full,Both
+Exness,EURSEKm,EURSEK,Euro vs Swedish Krona,Forex,Standard\Forex,Full,Both
+Exness,EURSGDm,EURSGD,Euro vs Singapore Dollar,Forex,Standard\Forex,Full,Both
+Exness,EURUSDm,EURUSD,Euro vs US Dollar,Forex,Standard\Forex,Full,Both
+Exness,EURZARm,EURZAR,Euro vs South African Rand,Forex,Standard\Forex,Full,Both
+Exness,GBPAUDm,GBPAUD,Great Britain Pound vs Australian Dollar,Forex,Standard\Forex,Full,Both
+Exness,GBPCADm,GBPCAD,Great Britain Pound vs Canadian Dollar,Forex,Standard\Forex,Full,Both
+Exness,GBPCHFm,GBPCHF,Great Britain Pound vs Swiss Franc,Forex,Standard\Forex,Full,Both
+Exness,GBPDKKm,GBPDKK,Great Britain Pound vs Danish Krona,Forex,Standard\Forex,Full,Both
+Exness,GBPILSm,GBPILS,Great Britain Pound vs New Israeli Shekel,Forex,Standard\Forex,Full,Exness only
+Exness,GBPJPYm,GBPJPY,Great Britain Pound vs Japanese Yen,Forex,Standard\Forex,Full,Both
+Exness,GBPMXNm,GBPMXN,Great Britain Pound vs Mexican Peso,Forex,Standard\Forex,Full,Exness only
+Exness,GBPNOKm,GBPNOK,Great Britain Pound vs Norwegian Krona,Forex,Standard\Forex,Full,Both
+Exness,GBPNZDm,GBPNZD,Great Britain Pound vs New Zealand Dollar,Forex,Standard\Forex,Full,Both
+Exness,GBPPLNm,GBPPLN,Great Britain Pound vs Zloty,Forex,Standard\Forex,Full,Exness only
+Exness,GBPSEKm,GBPSEK,Great Britain Pound vs Swedish Krona,Forex,Standard\Forex,Full,Both
+Exness,GBPSGDm,GBPSGD,Great Britain Pound vs Singapore Dollar,Forex,Standard\Forex,Full,Both
+Exness,GBPUSDm,GBPUSD,Great Britain Pound vs US Dollar,Forex,Standard\Forex,Full,Both
+Exness,GBPZARm,GBPZAR,Great Britain Pound vs South African Rand,Forex,Standard\Forex,Full,Exness only
+Exness,HKDJPYm,HKDJPY,Hong Kong Dollar vs Japanese Yen,Forex,Standard\Forex,Full,Exness only
+Exness,MXNJPYm,MXNJPY,Mexican Peso vs Japanese Yen,Forex,Standard\Forex,Full,Exness only
+Exness,NOKDKKm,NOKDKK,Norwegian Krona vs Danish Krona,Forex,Standard\Forex,Full,Exness only
+Exness,NOKJPYm,NOKJPY,Norwegian Krona vs Japanese Yen,Forex,Standard\Forex,Full,Exness only
+Exness,NOKSEKm,NOKSEK,Norwegian Krona vs Swedish Krona,Forex,Standard\Forex,Full,Exness only
+Exness,NZDCADm,NZDCAD,New Zealand Dollar vs Canadian Dollar,Forex,Standard\Forex,Full,Both
+Exness,NZDCHFm,NZDCHF,New Zealand Dollar vs Swiss Franc,Forex,Standard\Forex,Full,Both
+Exness,NZDDKKm,NZDDKK,New Zealand Dollar vs Danish Krona,Forex,Standard\Forex,Full,Exness only
+Exness,NZDJPYm,NZDJPY,New Zealand Dollar vs Japanese Yen,Forex,Standard\Forex,Full,Both
+Exness,NZDMXNm,NZDMXN,New Zealand Dollar vs Mexican Peso,Forex,Standard\Forex,Full,Exness only
+Exness,NZDNOKm,NZDNOK,New Zealand Dollar vs Norwegian Krona,Forex,Standard\Forex,Full,Exness only
+Exness,NZDPLNm,NZDPLN,New Zealand Dollar vs Zloty,Forex,Standard\Forex,Full,Exness only
+Exness,NZDSEKm,NZDSEK,New Zealand Dollar vs Swedish Krona,Forex,Standard\Forex,Full,Exness only
+Exness,NZDSGDm,NZDSGD,New Zealand Dollar vs Singapore Dollar,Forex,Standard\Forex,Full,Both
+Exness,NZDUSDm,NZDUSD,New Zealand Dollar vs US Dollar,Forex,Standard\Forex,Full,Both
+Exness,NZDZARm,NZDZAR,New Zealand Dollar vs South African Rand,Forex,Standard\Forex,Full,Exness only
+Exness,PLNDKKm,PLNDKK,Zloty vs Danish Krona,Forex,Standard\Forex,Full,Exness only
+Exness,PLNJPYm,PLNJPY,Zloty vs Japanese Yen,Forex,Standard\Forex,Full,Exness only
+Exness,PLNSEKm,PLNSEK,Zloty vs Swedish Krona,Forex,Standard\Forex,Full,Exness only
+Exness,SEKDKKm,SEKDKK,Swedish Krona vs Danish Krona,Forex,Standard\Forex,Full,Exness only
+Exness,SEKJPYm,SEKJPY,Swedish Krona vs Japanese Yen,Forex,Standard\Forex,Full,Exness only
+Exness,SGDHKDm,SGDHKD,Singapore Dollar vs Hong Kong Dollar,Forex,Standard\Forex,Full,Exness only
+Exness,SGDJPYm,SGDJPY,Singapore Dollar vs Japanese Yen,Forex,Standard\Forex,Full,Both
+Exness,USDCADm,USDCAD,US Dollar vs Canadian Dollar,Forex,Standard\Forex,Full,Both
+Exness,USDCHFm,USDCHF,US Dollar vs Swiss Franc,Forex,Standard\Forex,Full,Both
+Exness,USDCNHm,USDCNH,US Dollar vs offshore Chinese Renminbi,Forex,Standard\Forex,Full,Both
+Exness,USDDKKm,USDDKK,US Dollar vs Danish Krona,Forex,Standard\Forex,Full,Both
+Exness,USDHKDm,USDHKD,US Dollar vs Hong Kong Dollar,Forex,Standard\Forex,Full,Both
+Exness,USDILSm,USDILS,US Dollar vs New Israeli Shekel,Forex,Standard\Forex,Full,Exness only
+Exness,USDJPYm,USDJPY,US Dollar vs Japanese Yen,Forex,Standard\Forex,Full,Both
+Exness,USDMXNm,USDMXN,US Dollar vs Mexican Peso,Forex,Standard\Forex,Full,Both
+Exness,USDNOKm,USDNOK,US Dollar vs Norwegian Krona,Forex,Standard\Forex,Full,Both
+Exness,USDPLNm,USDPLN,US Dollar vs Zloty,Forex,Standard\Forex,Full,Both
+Exness,USDSEKm,USDSEK,US Dollar vs Swedish Krona,Forex,Standard\Forex,Full,Both
+Exness,USDSGDm,USDSGD,US Dollar vs Singapore Dollar,Forex,Standard\Forex,Full,Both
+Exness,USDTHBm,USDTHB,US Dollar vs Thai Baht,Forex,Standard\Forex,Full,Both
+Exness,USDZARm,USDZAR,US Dollar vs South African Rand,Forex,Standard\Forex,Full,Both
+Exness,XAGAUDm,XAGAUD,Silver vs Australian Dollar,Forex,Standard\Forex,Full,Exness only
+Exness,XAGEURm,XAGEUR,Silver vs Euro,Forex,Standard\Forex,Full,Exness only
+Exness,XAGGBPm,XAGGBP,Silver vs Great Britain Pound,Forex,Standard\Forex,Full,Exness only
+Exness,XAGUSDm,XAGUSD,Silver vs US Dollar,Forex,Standard\Forex,Full,Both
+Exness,XALUSDm,XALUSD,Aluminum vs US Dollar,Forex,Standard\Forex,Full,Exness only
+Exness,XAUAUDm,XAUAUD,Gold vs Australian Dollar,Forex,Standard\Forex,Full,Exness only
+Exness,XAUEURm,XAUEUR,Gold vs Euro,Forex,Standard\Forex,Full,Both
+Exness,XAUGBPm,XAUGBP,Gold vs Great Britain Pound,Forex,Standard\Forex,Full,Exness only
+Exness,XAUUSD247m,XAUUSD247,Gold vs US Dollar 24/7,Forex,Standard\Forex,Full,Exness only
+Exness,XAUUSDm,XAUUSD,Gold vs US Dollar,Forex,Standard\Forex,Full,Both
+Exness,XCUUSDm,XCUUSD,Copper vs US Dollar,Forex,Standard\Forex,Full,Exness only
+Exness,XNIUSDm,XNIUSD,Nickel vs US Dollar,Forex,Standard\Forex,Full,Exness only
+Exness,XPBUSDm,XPBUSD,Lead vs US Dollar,Forex,Standard\Forex,Full,Exness only
+Exness,XPDUSDm,XPDUSD,Palladium,Forex,Standard\Forex,Full,Both
+Exness,XPTUSDm,XPTUSD,Platinum,Forex,Standard\Forex,Full,Both
+Exness,XZNUSDm,XZNUSD,Zinc vs US Dollar,Forex,Standard\Forex,Full,Exness only
+Exness,ZARJPYm,ZARJPY,South African Rand vs Japanese Yen,Forex,Standard\Forex,Full,Exness only
+Exness,US30_x10m,US30_x10,US Wall Street 30 Index,Indices,Standard\Idx_Enlarge,Full,Exness only
+Exness,US500_x100m,US500_x100,US SPX 500 Index,Indices,Standard\Idx_Enlarge,Full,Exness only
+Exness,USTEC_x100m,USTEC_x100,US Tech 100 Index,Indices,Standard\Idx_Enlarge,Full,Exness only
+Exness,AUS200m,AUS200,Australia S&P ASX 200 Index,Indices,Standard\Indices,Full,Both
+Exness,DE30m,DE30,Germany 30 Index,Indices,Standard\Indices,Full,Both
+Exness,FR40m,FR40,France 40 Index,Indices,Standard\Indices,Full,Both
+Exness,HK50m,HK50,Hong Kong 50 Index,Indices,Standard\Indices,Full,Both
+Exness,JP225m,JP225,Japan 225 Index,Indices,Standard\Indices,Full,Both
+Exness,STOXX50m,STOXX50,EU Stocks 50 Index,Indices,Standard\Indices,Full,Both
+Exness,UK100m,UK100,UK 100 Index,Indices,Standard\Indices,Full,Both
+Exness,US30m,US30,US Wall Street 30 Index,Indices,Standard\Indices,Full,Both
+Exness,US500m,US500,US SPX 500 Index,Indices,Standard\Indices,Full,Both
+Exness,USTECm,USTEC,US Tech 100 Index,Indices,Standard\Indices,Full,Both
+Exness,AAPLm,AAPL,Apple Inc.,Stocks,Standard\Stocks,Full,Both
+Exness,ABBVm,ABBV,AbbVie Inc.,Stocks,Standard\Stocks,Full,Both
+Exness,ABTm,ABT,Abbott Laboratories,Stocks,Standard\Stocks,Full,Both
+Exness,ADBEm,ADBE,Adobe Inc.,Stocks,Standard\Stocks,Full,Both
+Exness,ADPm,ADP,"Automatic Data Processing, Inc.",Stocks,Standard\Stocks,Full,Both
+Exness,AMDm,AMD,"Advanced Micro Devices, Inc.",Stocks,Standard\Stocks,Full,Both
+Exness,AMGNm,AMGN,Amgen Inc.,Stocks,Standard\Stocks,Full,Both
+Exness,AMTm,AMT,American Tower Corporation (REIT),Stocks,Standard\Stocks,Full,Both
+Exness,AMZNm,AMZN,"Amazon.com, Inc.",Stocks,Standard\Stocks,Full,Both
+Exness,AVGOm,AVGO,Broadcom Inc.,Stocks,Standard\Stocks,Full,Both
+Exness,BABAm,BABA,Alibaba Group Holding Limited,Stocks,Standard\Stocks,Full,Both
+Exness,BACm,BAC,Bank of America Corporation,Stocks,Standard\Stocks,Full,Both
+Exness,BAm,BA,Boeing Company (The),Stocks,Standard\Stocks,Full,Both
+Exness,BEKEm,BEKE,KE Holdings Inc,Stocks,Standard\Stocks,Full,Both
+Exness,BIDUm,BIDU,"Baidu, Inc.",Stocks,Standard\Stocks,Full,Both
+Exness,BIIBm,BIIB,Biogen Inc.,Stocks,Standard\Stocks,Full,Both
+Exness,BILIm,BILI,Bilibili Inc,Stocks,Standard\Stocks,Full,Both
+Exness,BMYm,BMY,Bristol-Myers Squibb Company,Stocks,Standard\Stocks,Full,Both
+Exness,CHTRm,CHTR,"Charter Communications, Inc.",Stocks,Standard\Stocks,Full,Both
+Exness,CMCSAm,CMCSA,Comcast Corporation,Stocks,Standard\Stocks,Full,Both
+Exness,CMEm,CME,CME Group Inc.,Stocks,Standard\Stocks,Full,Both
+Exness,COSTm,COST,Costco Wholesale Corporation,Stocks,Standard\Stocks,Full,Both
+Exness,CSCOm,CSCO,"Cisco Systems, Inc.",Stocks,Standard\Stocks,Full,Both
+Exness,CSXm,CSX,CSX Corporation,Stocks,Standard\Stocks,Full,Both
+Exness,CVSm,CVS,CVS Health Corporation,Stocks,Standard\Stocks,Full,Both
+Exness,Cm,C,Citigroup Inc.,Stocks,Standard\Stocks,Full,Both
+Exness,EBAYm,EBAY,eBay Inc.,Stocks,Standard\Stocks,Full,Both
+Exness,EDUm,EDU,New Oriental Education & Technology Group Inc.,Stocks,Standard\Stocks,Full,Both
+Exness,EQIXm,EQIX,"Equinix, Inc.",Stocks,Standard\Stocks,Full,Both
+Exness,FTNTm,FTNT,"Fortinet, Inc.",Stocks,Standard\Stocks,Full,Both
+Exness,FUTUm,FUTU,Futu Holdings Ltd,Stocks,Standard\Stocks,Full,Both
+Exness,Fm,F,Ford Motor Company,Stocks,Standard\Stocks,Full,Both
+Exness,GILDm,GILD,"Gilead Sciences, Inc.",Stocks,Standard\Stocks,Full,Both
+Exness,GOOGLm,GOOGL,Alphabet Inc.,Stocks,Standard\Stocks,Full,Exness only
+Exness,HDm,HD,"Home Depot, Inc. (The)",Stocks,Standard\Stocks,Full,Both
+Exness,IBMm,IBM,International Business Machines Corporation,Stocks,Standard\Stocks,Full,Both
+Exness,INTCm,INTC,Intel Corporation,Stocks,Standard\Stocks,Full,Both
+Exness,INTUm,INTU,Intuit Inc.,Stocks,Standard\Stocks,Full,Both
+Exness,ISRGm,ISRG,"Intuitive Surgical, Inc.",Stocks,Standard\Stocks,Full,Both
+Exness,JDm,JD,"JD.com, Inc.",Stocks,Standard\Stocks,Full,Both
+Exness,JNJm,JNJ,Johnson & Johnson,Stocks,Standard\Stocks,Full,Both
+Exness,JPMm,JPM,J P Morgan Chase & Co,Stocks,Standard\Stocks,Full,Both
+Exness,KOm,KO,Coca-Cola Company (The),Stocks,Standard\Stocks,Full,Both
+Exness,LINm,LIN,Linde plc,Stocks,Standard\Stocks,Full,Both
+Exness,LIm,LI,Li Auto Inc.,Stocks,Standard\Stocks,Full,Both
+Exness,LLYm,LLY,Eli Lilly and Company,Stocks,Standard\Stocks,Full,Both
+Exness,LMTm,LMT,Lockheed Martin Corporation,Stocks,Standard\Stocks,Full,Both
+Exness,MAm,MA,Mastercard Incorporated,Stocks,Standard\Stocks,Full,Both
+Exness,MCDm,MCD,McDonalds Corporation,Stocks,Standard\Stocks,Full,Both
+Exness,MDLZm,MDLZ,"Mondelez International, Inc.",Stocks,Standard\Stocks,Full,Both
+Exness,METAm,META,"Meta Platforms, Inc.",Stocks,Standard\Stocks,Full,Both
+Exness,MMMm,MMM,3M Company,Stocks,Standard\Stocks,Full,Both
+Exness,MOm,MO,"Altria Group, Inc.",Stocks,Standard\Stocks,Full,Both
+Exness,MRKm,MRK,"Merck & Company, Inc.",Stocks,Standard\Stocks,Full,Both
+Exness,MSFTm,MSFT,Microsoft Corporation,Stocks,Standard\Stocks,Full,Both
+Exness,MSm,MS,Morgan Stanley,Stocks,Standard\Stocks,Full,Both
+Exness,NFLXm,NFLX,"Netflix, Inc.",Stocks,Standard\Stocks,Full,Both
+Exness,NIOm,NIO,NIO Limited,Stocks,Standard\Stocks,Full,Both
+Exness,NKEm,NKE,"Nike, Inc.",Stocks,Standard\Stocks,Full,Both
+Exness,NTESm,NTES,"NetEase, Inc.",Stocks,Standard\Stocks,Full,Both
+Exness,NVDAm,NVDA,NVIDIA Corporation,Stocks,Standard\Stocks,Full,Both
+Exness,ORCLm,ORCL,Oracle Corporation,Stocks,Standard\Stocks,Full,Both
+Exness,PDDm,PDD,Pinduoduo Inc.,Stocks,Standard\Stocks,Full,Both
+Exness,PEPm,PEP,"PepsiCo, Inc.",Stocks,Standard\Stocks,Full,Both
+Exness,PFEm,PFE,"Pfizer, Inc.",Stocks,Standard\Stocks,Full,Both
+Exness,PGm,PG,Procter & Gamble Company (The),Stocks,Standard\Stocks,Full,Both
+Exness,PMm,PM,Philip Morris International Inc,Stocks,Standard\Stocks,Full,Both
+Exness,PYPLm,PYPL,"PayPal Holdings, Inc.",Stocks,Standard\Stocks,Full,Both
+Exness,REGNm,REGN,"Regeneron Pharmaceuticals, Inc.",Stocks,Standard\Stocks,Full,Both
+Exness,SBUXm,SBUX,Starbucks Corporation,Stocks,Standard\Stocks,Full,Both
+Exness,SPCXm,SPCX,Space Exploration Technologies Corp. (SpaceX) Inc.,Stocks,Standard\Stocks,Full,Both
+Exness,TALm,TAL,TAL Education Group,Stocks,Standard\Stocks,Full,Both
+Exness,TMEm,TME,Tencent Music Entertainment Group,Stocks,Standard\Stocks,Full,Both
+Exness,TMOm,TMO,Thermo Fisher Scientific Inc,Stocks,Standard\Stocks,Full,Both
+Exness,TMUSm,TMUS,"T-Mobile US, Inc.",Stocks,Standard\Stocks,Full,Both
+Exness,TSLAm,TSLA,Tesla Inc.,Stocks,Standard\Stocks,Full,Both
+Exness,TSMm,TSM,Taiwan Semiconductor Manufacturing Company Limited,Stocks,Standard\Stocks,Full,Both
+Exness,Tm,T,AT&T Inc.,Stocks,Standard\Stocks,Full,Both
+Exness,UNHm,UNH,UnitedHealth Group Incorporated,Stocks,Standard\Stocks,Full,Both
+Exness,UPSm,UPS,"United Parcel Service, Inc.",Stocks,Standard\Stocks,Full,Both
+Exness,VIPSm,VIPS,Vipshop Holdings Ltd,Stocks,Standard\Stocks,Full,Exness only
+Exness,VRTXm,VRTX,Vertex Pharmaceuticals Incorporated,Stocks,Standard\Stocks,Full,Both
+Exness,VZm,VZ,Verizon Communications Inc.,Stocks,Standard\Stocks,Full,Both
+Exness,Vm,V,Visa Inc.,Stocks,Standard\Stocks,Full,Both
+Exness,WFCm,WFC,Wells Fargo & Company,Stocks,Standard\Stocks,Full,Both
+Exness,WMTm,WMT,Walmart Inc.,Stocks,Standard\Stocks,Full,Both
+Exness,XOMm,XOM,Exxon Mobil Corporation,Stocks,Standard\Stocks,Full,Both
+Exness,XPEVm,XPEV,XPeng Inc. ,Stocks,Standard\Stocks,Full,Both
+Exness,YUMCm,YUMC,"Yum China Holdings, Inc",Stocks,Standard\Stocks,Full,Both
+Exness,ZTOm,ZTO,ZTO Express (Cayman) Inc.,Stocks,Standard\Stocks,Full,Both
+XM,1INCHUSD,1INCHUSD,1INCH Network vs US Dollar,Crypto,Cryptocurrencies\Standard,Disabled,XM only
+XM,AAVEUSD,AAVEUSD,Aave vs US Dollar,Crypto,Cryptocurrencies\Standard,Full,XM only
+XM,ADAUSD,ADAUSD,Cardano vs US Dollar,Crypto,Cryptocurrencies\Standard,Full,XM only
+XM,ALGOUSD,ALGOUSD,Algorand vs US Dollar,Crypto,Cryptocurrencies\Standard,Full,XM only
+XM,APEUSD,APEUSD,ApeCoin vs US Dollar,Crypto,Cryptocurrencies\Standard,Full,XM only
+XM,APTUSD,APTUSD,Aptos vs US Dollar,Crypto,Cryptocurrencies\Standard,Full,XM only
+XM,ARBUSD,ARBUSD,Arbitrum vs US Dollar,Crypto,Cryptocurrencies\Standard,Full,XM only
+XM,ATOMUSD,ATOMUSD,Cosmos vs US Dollar,Crypto,Cryptocurrencies\Standard,Full,XM only
+XM,AVAXUSD,AVAXUSD,Avalanche vs US Dollar,Crypto,Cryptocurrencies\Standard,Full,XM only
+XM,AXSUSD,AXSUSD,Axie Infinity vs US Dollar,Crypto,Cryptocurrencies\Standard,Full,XM only
+XM,BATUSD,BATUSD,Basic Attention Token vs US Dollar,Crypto,Cryptocurrencies\Standard,Full,XM only
+XM,BCHUSD,BCHUSD,BCH vs US Dollar,Crypto,Cryptocurrencies\Standard,Full,XM only
+XM,BTCEUR,BTCEUR,Bitcoin vs Euro,Crypto,Cryptocurrencies\Standard,Full,XM only
+XM,BTCGBP,BTCGBP,Bitcoin vs Great Britain Pound,Crypto,Cryptocurrencies\Standard,Full,XM only
+XM,BTCJPY,BTCJPY,Bitcoin vs Japanese Yen,Crypto,Cryptocurrencies\Standard,Full,XM only
+XM,BTCUSD,BTCUSD,Bitcoin vs US Dollar,Crypto,Cryptocurrencies\Standard,Full,Both
+XM,BTGUSD,BTGUSD,Bitcoin Gold vs US Dollar,Crypto,Cryptocurrencies\Standard,Full,XM only
+XM,CHZUSD,CHZUSD,Chiliz vs US Dollar,Crypto,Cryptocurrencies\Standard,Full,XM only
+XM,COMPUSD,COMPUSD,Compound vs US Dollar,Crypto,Cryptocurrencies\Standard,Full,XM only
+XM,CRVUSD,CRVUSD,Curve DAO Token vs US Dollar,Crypto,Cryptocurrencies\Standard,Full,XM only
+XM,DASHUSD,DASHUSD,Dash vs US Dollar,Crypto,Cryptocurrencies\Standard,Full,XM only
+XM,DOGEUSD,DOGEUSD,Dogecoin vs US Dollar,Crypto,Cryptocurrencies\Standard,Full,XM only
+XM,DOTUSD,DOTUSD,Polkadot vs US Dollar,Crypto,Cryptocurrencies\Standard,Full,XM only
+XM,EGLDUSD,EGLDUSD,MultiversX vs US Dollar,Crypto,Cryptocurrencies\Standard,Disabled,XM only
+XM,ENJUSD,ENJUSD,Enjin Coin vs US Dollar,Crypto,Cryptocurrencies\Standard,Disabled,XM only
+XM,EOSUSD,EOSUSD,EOS vs US Dollar,Crypto,Cryptocurrencies\Standard,Disabled,XM only
+XM,ETCUSD,ETCUSD,Ethereum Classic vs US Dollar,Crypto,Cryptocurrencies\Standard,Full,XM only
+XM,ETHBTC,ETHBTC,Ethereum vs Bitcoin,Crypto,Cryptocurrencies\Standard,Full,Both
+XM,ETHEUR,ETHEUR,Ethereum vs Euro,Crypto,Cryptocurrencies\Standard,Full,XM only
+XM,ETHGBP,ETHGBP,Ethereum vs Great Britain Pound,Crypto,Cryptocurrencies\Standard,Full,XM only
+XM,ETHUSD,ETHUSD,Ethereum vs US Dollar,Crypto,Cryptocurrencies\Standard,Full,Both
+XM,FETUSD,FETUSD,Fetch AI vs US Dollar,Crypto,Cryptocurrencies\Standard,Close only,XM only
+XM,FILUSD,FILUSD,Filecoin vs US Dollar,Crypto,Cryptocurrencies\Standard,Full,XM only
+XM,FLOWUSD,FLOWUSD,Flow vs US Dollar,Crypto,Cryptocurrencies\Standard,Disabled,XM only
+XM,GRTUSD,GRTUSD,The Graph vs US Dollar,Crypto,Cryptocurrencies\Standard,Full,XM only
+XM,ICPUSD,ICPUSD,Internet Computer vs US Dollar,Crypto,Cryptocurrencies\Standard,Full,XM only
+XM,IMXUSD,IMXUSD,Immutable vs US Dollar,Crypto,Cryptocurrencies\Standard,Full,XM only
+XM,LDOUSD,LDOUSD,Lido DAO vs US Dollar,Crypto,Cryptocurrencies\Standard,Full,XM only
+XM,LINKUSD,LINKUSD,Chainlink vs US Dollar,Crypto,Cryptocurrencies\Standard,Full,XM only
+XM,LRCUSD,LRCUSD,Loopring vs US Dollar,Crypto,Cryptocurrencies\Standard,Disabled,XM only
+XM,LTCUSD,LTCUSD,Litecoin vs US Dollar,Crypto,Cryptocurrencies\Standard,Full,XM only
+XM,MANAUSD,MANAUSD,Decentraland vs US Dollar,Crypto,Cryptocurrencies\Standard,Full,XM only
+XM,MATICUSD,MATICUSD,Polygon vs US Dollar,Crypto,Cryptocurrencies\Standard,Full,XM only
+XM,NEARUSD,NEARUSD,NEAR Protocol vs US Dollar,Crypto,Cryptocurrencies\Standard,Full,XM only
+XM,OPUSD,OPUSD,Optimism vs US Dollar,Crypto,Cryptocurrencies\Standard,Full,XM only
+XM,SANDUSD,SANDUSD,The Sandbox vs US Dollar,Crypto,Cryptocurrencies\Standard,Full,XM only
+XM,SHIBUSD,SHIBUSD,Shiba Inu vs US Dollar,Crypto,Cryptocurrencies\Standard,Full,XM only
+XM,SNXUSD,SNXUSD,Synthetix Network Token vs US Dollar,Crypto,Cryptocurrencies\Standard,Disabled,XM only
+XM,SOLUSD,SOLUSD,Solana vs US Dollar,Crypto,Cryptocurrencies\Standard,Full,XM only
+XM,STORJUSD,STORJUSD,Storj vs US Dollar,Crypto,Cryptocurrencies\Standard,Disabled,XM only
+XM,STXUSD,STXUSD,Stacks vs US Dollar,Crypto,Cryptocurrencies\Standard,Disabled,XM only
+XM,SUSHIUSD,SUSHIUSD,SushiSwap vs US Dollar,Crypto,Cryptocurrencies\Standard,Disabled,XM only
+XM,UMAUSD,UMAUSD,UMA vs US Dollar,Crypto,Cryptocurrencies\Standard,Disabled,XM only
+XM,UNIUSD,UNIUSD,Uniswap vs US Dollar,Crypto,Cryptocurrencies\Standard,Full,XM only
+XM,VAULTAUSD,VAULTAUSD,Vaulta (A) vs US Dollar,Crypto,Cryptocurrencies\Standard,Full,XM only
+XM,XLMUSD,XLMUSD,Stellar Lumens vs US Dollar,Crypto,Cryptocurrencies\Standard,Full,XM only
+XM,XRPUSD,XRPUSD,Ripple vs US Dollar,Crypto,Cryptocurrencies\Standard,Full,XM only
+XM,XTZUSD,XTZUSD,Tezos vs US Dollar,Crypto,Cryptocurrencies\Standard,Full,XM only
+XM,ZECUSD,ZECUSD,Zcash vs US Dollar,Crypto,Cryptocurrencies\Standard,Full,XM only
+XM,ZRXUSD,ZRXUSD,0x vs US Dollar,Crypto,Cryptocurrencies\Standard,Disabled,XM only
+XM,BRENTCash,UKOIL,BRENT Cash,Energies,Derivatives\Cash\Cash Energies,Full,Both
+XM,NGASCash,XNGUSD,Natural Gas Cash,Energies,Derivatives\Cash\Cash Energies,Full,Both
+XM,OILCash,USOIL,WTI Oil Cash,Energies,Derivatives\Cash\Cash Energies,Full,Both
+XM,AUS200Cash,AUS200,Australia 200 Index Cash,Indices,Derivatives\Cash\Cash Indices,Full,Both
+XM,CA60Cash,CA60,Canada 60 Index Cash,Indices,Derivatives\Cash\Cash Indices,Full,XM only
+XM,CHN50Cash,CHN50,ChinaA50 Index Cash,Indices,Derivatives\Cash\Cash Indices,Full,XM only
+XM,ChinaHCash,CHINAH,Hong Kong China H-shares Index Cash,Indices,Derivatives\Cash\Cash Indices,Full,XM only
+XM,EU50Cash,STOXX50,EU Stocks 50 Index Cash,Indices,Derivatives\Cash\Cash Indices,Full,Both
+XM,FRA40Cash,FR40,France 40 Index Cash,Indices,Derivatives\Cash\Cash Indices,Full,Both
+XM,GER40Cash,DE30,Germany 40 Index Cash,Indices,Derivatives\Cash\Cash Indices,Full,Both
+XM,GerMid50Cash,GERMID50,Germany Mid 50 Cash,Indices,Derivatives\Cash\Cash Indices,Full,XM only
+XM,GerTech30Cash,GERTECH30,Germany Tech 30 Cash,Indices,Derivatives\Cash\Cash Indices,Close only,XM only
+XM,HK50Cash,HK50,Hong Kong 50 Index Cash,Indices,Derivatives\Cash\Cash Indices,Full,Both
+XM,IT40Cash,IT40,Italy 40 Index Cash,Indices,Derivatives\Cash\Cash Indices,Full,XM only
+XM,JP225Cash,JP225,Japan 225 Index Cash,Indices,Derivatives\Cash\Cash Indices,Full,Both
+XM,NETH25Cash,NETH25,Netherlands 25 Index Cash,Indices,Derivatives\Cash\Cash Indices,Full,XM only
+XM,SA40Cash,SA40,South Africa 40 Index Cash,Indices,Derivatives\Cash\Cash Indices,Disabled,XM only
+XM,SWI20Cash,SWI20,Switzerland 20 Index Cash,Indices,Derivatives\Cash\Cash Indices,Full,XM only
+XM,Sing30Cash,SING30,Singapore 30 Index Cash,Indices,Derivatives\Cash\Cash Indices,Full,XM only
+XM,SpainCash,SPAIN,Spain 35 Index Cash,Indices,Derivatives\Cash\Cash Indices,Full,XM only
+XM,TaiwanCash,TAIWAN,Taiwan Index Cash,Indices,Derivatives\Cash\Cash Indices,Full,XM only
+XM,UK100Cash,UK100,UK 100 Index Cash,Indices,Derivatives\Cash\Cash Indices,Full,Both
+XM,US100Cash,USTEC,US 100 Index Cash,Indices,Derivatives\Cash\Cash Indices,Full,Both
+XM,US2000Cash,US2000,US 2000 Index Cash,Indices,Derivatives\Cash\Cash Indices,Full,XM only
+XM,US30Cash,US30,Wall Street 30 Index Cash,Indices,Derivatives\Cash\Cash Indices,Full,Both
+XM,US400Cash,US400,US 400 Index Cash,Indices,Derivatives\Cash\Cash Indices,Full,XM only
+XM,US500Cash,US500,US 500 Index Cash,Indices,Derivatives\Cash\Cash Indices,Full,Both
+XM,USFANGCash,USFANG,US FANG Index Cash,Indices,Derivatives\Cash\Cash Indices,Full,XM only
+XM,COCOA-DEC26,COCOA-DEC26,US Cocoa Futures December 2026,Commodities,Derivatives\Futures\Commodities,Full,XM only
+XM,COFFE-DEC26,COFFE-DEC26,US Coffee Futures December 2026,Commodities,Derivatives\Futures\Commodities,Full,XM only
+XM,CORN-DEC26,CORN-DEC26,US Corn Futures December 2026,Commodities,Derivatives\Futures\Commodities,Full,XM only
+XM,COTTO-DEC26,COTTO-DEC26,US Cotton No.2 Futures December 2026,Commodities,Derivatives\Futures\Commodities,Full,XM only
+XM,HGCOP-DEC26,HGCOP-DEC26,High Grade Copper Futures December 2026,Commodities,Derivatives\Futures\Commodities,Full,XM only
+XM,SBEAN-JAN27,SBEAN-JAN27,US Soybeans Futures January 2027,Commodities,Derivatives\Futures\Commodities,Full,XM only
+XM,SUGAR-MAR27,SUGAR-MAR27,US Sugar No.11 Futures March 2027,Commodities,Derivatives\Futures\Commodities,Full,XM only
+XM,WHEAT-DEC26,WHEAT-DEC26,US Wheat Futures December 2026,Commodities,Derivatives\Futures\Commodities,Full,XM only
+XM,BRENT-JAN27,BRENT-JAN27,BRENT Futures January 2027,Energies,Derivatives\Futures\Energies,Full,XM only
+XM,GSOIL-NOV26,GSOIL-NOV26,London Gas Oil Futures November 2026,Energies,Derivatives\Futures\Energies,Full,XM only
+XM,NGAS-DEC26,NGAS-DEC26,Natural Gas Futures December 2026,Energies,Derivatives\Futures\Energies,Full,XM only
+XM,OIL-DEC26,OIL-DEC26,WTI Oil Futures December 2026,Energies,Derivatives\Futures\Energies,Full,XM only
+XM,OILMn-DEC26,OILMn-DEC26,WTI Oil Mini Futures December 2026,Energies,Derivatives\Futures\Energies,Full,XM only
+XM,EU50-DEC26,EU50-DEC26,EU Stocks 50 Index Futures December 2026,Indices,Derivatives\Futures\Indices,Full,XM only
+XM,FRA40-NOV26,FRA40-NOV26,France 40 Index Futures November 2026,Indices,Derivatives\Futures\Indices,Full,XM only
+XM,GER40-DEC26,GER40-DEC26,Germany 40 Index Futures December 2026,Indices,Derivatives\Futures\Indices,Full,XM only
+XM,JP225-DEC26,JP225-DEC26,Japan 225 Index Futures December 2026,Indices,Derivatives\Futures\Indices,Full,XM only
+XM,SWI20-DEC26,SWI20-DEC26,Switzerland 20 Index Futures December 2026,Indices,Derivatives\Futures\Indices,Full,XM only
+XM,UK100-DEC26,UK100-DEC26,UK 100 Index Futures December 2026,Indices,Derivatives\Futures\Indices,Full,XM only
+XM,US100-DEC26,US100-DEC26,US 100 Index Futures December 2026,Indices,Derivatives\Futures\Indices,Full,XM only
+XM,US30-DEC26,US30-DEC26,Wall Street 30 Index Futures December 2026,Indices,Derivatives\Futures\Indices,Full,XM only
+XM,US500-DEC26,US500-DEC26,US 500 Index Futures December 2026,Indices,Derivatives\Futures\Indices,Full,XM only
+XM,USDX-DEC26,USDX-DEC26,US Dollar Index December 2026,Indices,Derivatives\Futures\Indices,Full,XM only
+XM,VIX-NOV26,VIX-NOV26,Volatility Index Futures (S&P500) November 2026,Indices,Derivatives\Futures\Indices,Full,XM only
+XM,PALL-DEC26,PALL-DEC26,Palladium Futures December 2026,Metals,Derivatives\Futures\Precious Metals,Full,XM only
+XM,PLAT-JAN27,PLAT-JAN27,Platinum Futures January 2027,Metals,Derivatives\Futures\Precious Metals,Full,XM only
+XM,GAUCNH,GAUCNH,Gold (gram) vs CNH,Metals,Derivatives\Spot Metals,Full,XM only
+XM,GAUUSD,GAUUSD,Gold (gram) vs USD,Metals,Derivatives\Spot Metals,Full,XM only
+XM,GOLD,XAUUSD,GOLD,Metals,Derivatives\Spot Metals,Full,Both
+XM,GOLD24-7,GOLD24-7,GOLD24-7,Metals,Derivatives\Spot Metals,Full,XM only
+XM,SILVER,XAGUSD,SILVER,Metals,Derivatives\Spot Metals,Full,Both
+XM,XAUCNH,XAUCNH,Gold vs CNH,Metals,Derivatives\Spot Metals,Full,XM only
+XM,XAUEUR,XAUEUR,Gold vs Euro,Metals,Derivatives\Spot Metals,Full,Both
+XM,XAUJPY,XAUJPY,Gold vs JPY,Metals,Derivatives\Spot Metals,Full,XM only
+XM,XPDUSD,XPDUSD,Palladium Spot,Metals,Derivatives\Spot Metals,Full,Both
+XM,XPTUSD,XPTUSD,Platinum Spot,Metals,Derivatives\Spot Metals,Full,Both
+XM,AGG,AGG,iShares Core U.S. Aggregate Bond ETF (AGG),ETFs,ETF Derivatives\Bonds,Full,XM only
+XM,BIL,BIL,State Street SPDR Bloomberg 1-3 Month T-Bill ETF (BIL),ETFs,ETF Derivatives\Bonds,Full,XM only
+XM,BND,BND,Vanguard Total Bond Market Index Fund (BND),ETFs,ETF Derivatives\Bonds,Full,XM only
+XM,BNDX,BNDX,Vanguard Total International Bond Index Fund (BNDX),ETFs,ETF Derivatives\Bonds,Full,XM only
+XM,EMB,EMB,iShares J.P. Morgan USD Emerging Markets Bond ETF (EMB),ETFs,ETF Derivatives\Bonds,Full,XM only
+XM,HYG,HYG,iShares iBoxx $ High Yield Corporate Bond ETF (HYG),ETFs,ETF Derivatives\Bonds,Full,XM only
+XM,IEF,IEF,iShares 7-10 Year Treasury Bond ETF (IEF),ETFs,ETF Derivatives\Bonds,Full,XM only
+XM,LQD,LQD,iShares iBoxx $ Investment Grade Corporate Bond ETF (LQD),ETFs,ETF Derivatives\Bonds,Full,XM only
+XM,MUB,MUB,iShares National Muni Bond ETF (MUB),ETFs,ETF Derivatives\Bonds,Full,XM only
+XM,SHY,SHY,iShares 1-3 Year Treasury Bond ETF (SHY),ETFs,ETF Derivatives\Bonds,Full,XM only
+XM,TIP,TIP,iShares TIPS Bond ETF (TIP),ETFs,ETF Derivatives\Bonds,Full,XM only
+XM,TLT,TLT,iShares 20+ Year Treasury Bond ETF (TLT),ETFs,ETF Derivatives\Bonds,Full,XM only
+XM,GLD,GLD,SPDR Gold Shares (GLD),ETFs,ETF Derivatives\Commodities,Full,XM only
+XM,SLV,SLV,iShares Silver Trust (SLV),ETFs,ETF Derivatives\Commodities,Full,XM only
+XM,FBTC,FBTC,Fidelity Wise Origin Bitcoin Trust ETF (FBTC),Crypto,ETF Derivatives\Cryptocurrencies,Full,XM only
+XM,GBTC,GBTC,Grayscale Bitcoin Trust ETF (GBTC),Crypto,ETF Derivatives\Cryptocurrencies,Full,XM only
+XM,IBIT,IBIT,iShares Bitcoin Trust ETF (IBIT),Crypto,ETF Derivatives\Cryptocurrencies,Full,XM only
+XM,ACWI,ACWI,iShares MSCI ACWI ETF (ACWI),ETFs,ETF Derivatives\Equities,Full,XM only
+XM,AIA,AIA,iShares Asia 50 ETF (AIA),ETFs,ETF Derivatives\Equities,Full,XM only
+XM,BBJP,BBJP,JPMorgan BetaBuilders Japan ETF (BBJP),ETFs,ETF Derivatives\Equities,Full,XM only
+XM,EEM,EEM,iShares MSCI Emerging Markets ETF (EEM),ETFs,ETF Derivatives\Equities,Full,XM only
+XM,EFA,EFA,iShares MSCI EAFE ETF (EFA),ETFs,ETF Derivatives\Equities,Full,XM only
+XM,ESGU,ESGU,iShares ESG Aware MSCI USA ETF (ESGU),ETFs,ETF Derivatives\Equities,Full,XM only
+XM,EWJ,EWJ,iShares MSCI Japan ETF (EWJ),ETFs,ETF Derivatives\Equities,Full,XM only
+XM,EWZ,EWZ,iShares MSCI Brazil ETF (EWZ),ETFs,ETF Derivatives\Equities,Full,XM only
+XM,EZA,EZA,iShares MSCI South Africa ETF (EZA),ETFs,ETF Derivatives\Equities,Full,XM only
+XM,GDX,GDX,VanEck Gold Miners ETF (GDX),ETFs,ETF Derivatives\Equities,Full,XM only
+XM,IEFA,IEFA,iShares Core MSCI EAFE ETF (IEFA),ETFs,ETF Derivatives\Equities,Full,XM only
+XM,IJH,IJH,iShares Core S&P Mid-Cap ETF (IJH),ETFs,ETF Derivatives\Equities,Full,XM only
+XM,IJR,IJR,iShares Core S&P Small-Cap ETF (IJR),ETFs,ETF Derivatives\Equities,Full,XM only
+XM,ILF,ILF,iShares Latin America 40 ETF (ILF),ETFs,ETF Derivatives\Equities,Full,XM only
+XM,INDA,INDA,iShares MSCI India ETF (INDA),ETFs,ETF Derivatives\Equities,Full,XM only
+XM,IVV,IVV,iShares Core S&P 500 ETF (IVV),ETFs,ETF Derivatives\Equities,Full,XM only
+XM,IVW,IVW,iShares S&P 500 Growth ETF (IVW),ETFs,ETF Derivatives\Equities,Full,XM only
+XM,IWD,IWD,iShares Russell 1000 Value ETF (IWD),ETFs,ETF Derivatives\Equities,Full,XM only
+XM,IWF,IWF,iShares Russell 1000 Growth ETF (IWF),ETFs,ETF Derivatives\Equities,Full,XM only
+XM,IWM,IWM,iShares Russell 2000 ETF (IWM),ETFs,ETF Derivatives\Equities,Full,XM only
+XM,JEPI,JEPI,JPMorgan Equity Premium Income ETF (JEPI),ETFs,ETF Derivatives\Equities,Full,XM only
+XM,KSA,KSA,iShares MSCI Saudi Arabia ETF (KSA),ETFs,ETF Derivatives\Equities,Full,XM only
+XM,QQQM,QQQM,Invesco NASDAQ 100 ETF (QQQM),ETFs,ETF Derivatives\Equities,Full,XM only
+XM,RSP,RSP,Invesco S&P 500 Equal Weight ETF (RSP),ETFs,ETF Derivatives\Equities,Full,XM only
+XM,SCHD,SCHD,Schwab U.S. Dividend Equity ETF (SCHD),ETFs,ETF Derivatives\Equities,Full,XM only
+XM,SCHF,SCHF,Schwab International Equity ETF (SCHF),ETFs,ETF Derivatives\Equities,Full,XM only
+XM,SCHX,SCHX,Schwab U.S. Large-Cap ETF (SCHX),ETFs,ETF Derivatives\Equities,Full,XM only
+XM,SMH,SMH,VanEck Semiconductor ETF (SMH),ETFs,ETF Derivatives\Equities,Full,XM only
+XM,SPY,SPY,State Street SPDR S&P 500 ETF Trust (SPY),ETFs,ETF Derivatives\Equities,Full,XM only
+XM,USMV,USMV,iShares MSCI USA Min Vol Factor ETF (USMV),ETFs,ETF Derivatives\Equities,Full,XM only
+XM,VEA,VEA,Vanguard FTSE Developed Markets Index Fund ETF Shares (VEA),ETFs,ETF Derivatives\Equities,Full,XM only
+XM,VGK,VGK,Vanguard FTSE Europe ETF (VGK),ETFs,ETF Derivatives\Equities,Full,XM only
+XM,VNQ,VNQ,Vanguard Real Estate Index Fund ETF Shares (VNQ),ETFs,ETF Derivatives\Equities,Full,XM only
+XM,VOO,VOO,Vanguard S&P 500 ETF (VOO),ETFs,ETF Derivatives\Equities,Full,XM only
+XM,VTI,VTI,Vanguard Total Stock Market Index Fund ETF Shares (VTI),ETFs,ETF Derivatives\Equities,Full,XM only
+XM,VTV,VTV,Vanguard Value Index Fund ETF Shares (VTV),ETFs,ETF Derivatives\Equities,Full,XM only
+XM,VUG,VUG,Vanguard Growth Index Fund ETF Shares (VUG),ETFs,ETF Derivatives\Equities,Full,XM only
+XM,VXUS,VXUS,Vanguard Total International Stock Index Fund ETF Shares (VXUS),ETFs,ETF Derivatives\Equities,Full,XM only
+XM,XLC,XLC,State Street Comm. Services Select Sector SPDR ETF (XLC),ETFs,ETF Derivatives\Equities,Full,XM only
+XM,XLE,XLE,State Street Energy Select Sector SPDR ETF (XLE),ETFs,ETF Derivatives\Equities,Full,XM only
+XM,XLF,XLF,State Street Financial Select Sector SPDR ETF (XLF),ETFs,ETF Derivatives\Equities,Full,XM only
+XM,XLI,XLI,State Street Industrial Select Sector SPDR ETF (XLI),ETFs,ETF Derivatives\Equities,Full,XM only
+XM,XLK,XLK,State Street Technology Select Sector SPDR ETF (XLK),ETFs,ETF Derivatives\Equities,Full,XM only
+XM,XLP,XLP,State Street Consumer Staples Select Sector SPDR ETF (XLP),ETFs,ETF Derivatives\Equities,Full,XM only
+XM,XLU,XLU,State Street Utilities Select Sector SPDR ETF (XLU),ETFs,ETF Derivatives\Equities,Full,XM only
+XM,XLV,XLV,State Street Health Care Select Sector SPDR ETF (XLV),ETFs,ETF Derivatives\Equities,Full,XM only
+XM,XLY,XLY,State Street Consumer Disc. Select Sector SPDR ETF (XLY),ETFs,ETF Derivatives\Equities,Full,XM only
+XM,CHFSGD,CHFSGD,Swiss Franc vs Singapore Dollar,Forex,Forex\Standard\Exotics,Full,Both
+XM,EURDKK,EURDKK,Euro vs Danish Krone,Forex,Forex\Standard\Exotics,Full,Both
+XM,EURHKD,EURHKD,Euro vs Hong Kong Dollar,Forex,Forex\Standard\Exotics,Full,XM only
+XM,EURHUF,EURHUF,Euro vs Hungarian Forint,Forex,Forex\Standard\Exotics,Full,XM only
+XM,EURNOK,EURNOK,Euro vs Norwegian Krone,Forex,Forex\Standard\Exotics,Full,Both
+XM,EURPLN,EURPLN,Euro vs Polish Zloty,Forex,Forex\Standard\Exotics,Full,Both
+XM,EURSEK,EURSEK,Euro vs Swedish Krona,Forex,Forex\Standard\Exotics,Full,Both
+XM,EURSGD,EURSGD,Euro vs Singapore Dollar,Forex,Forex\Standard\Exotics,Full,Both
+XM,EURTRY,EURTRY,Euro vs Turkish Lira,Forex,Forex\Standard\Exotics,Full,XM only
+XM,EURZAR,EURZAR,Euro vs South African Rand,Forex,Forex\Standard\Exotics,Full,Both
+XM,GBPDKK,GBPDKK,Great Britain Pound vs Danish Krone,Forex,Forex\Standard\Exotics,Full,Both
+XM,GBPNOK,GBPNOK,Great Britain Pound vs Norwegian Krone,Forex,Forex\Standard\Exotics,Full,Both
+XM,GBPSEK,GBPSEK,Great Britain Pound vs Swedish Krona,Forex,Forex\Standard\Exotics,Full,Both
+XM,GBPSGD,GBPSGD,Great Britain Pound vs Singapore Dollar,Forex,Forex\Standard\Exotics,Full,Both
+XM,NZDSGD,NZDSGD,New Zealand Dollar vs Singapore Dollar,Forex,Forex\Standard\Exotics,Full,Both
+XM,SGDJPY,SGDJPY,Singapore Dollar vs Japanese Yen,Forex,Forex\Standard\Exotics,Full,Both
+XM,USDCNH,USDCNH,US Dollar vs Renminbi,Forex,Forex\Standard\Exotics,Full,Both
+XM,USDDKK,USDDKK,US Dollar vs Danish Krone,Forex,Forex\Standard\Exotics,Full,Both
+XM,USDHKD,USDHKD,US Dollar vs Hong Kong Dollar,Forex,Forex\Standard\Exotics,Full,Both
+XM,USDHUF,USDHUF,US Dollar vs Hungarian Forint,Forex,Forex\Standard\Exotics,Full,XM only
+XM,USDMXN,USDMXN,US Dollar vs Mexican Peso ,Forex,Forex\Standard\Exotics,Full,Both
+XM,USDNOK,USDNOK,US Dollar vs Norwegian Krone,Forex,Forex\Standard\Exotics,Full,Both
+XM,USDPLN,USDPLN,US Dollar vs Polish Zloty,Forex,Forex\Standard\Exotics,Full,Both
+XM,USDSEK,USDSEK,US Dollar vs Swedish Krona,Forex,Forex\Standard\Exotics,Full,Both
+XM,USDSGD,USDSGD,US Dollar vs Singapore Dollar,Forex,Forex\Standard\Exotics,Full,Both
+XM,USDTHB,USDTHB,US Dollar vs Thailand Baht,Forex,Forex\Standard\Exotics,Disabled,Both
+XM,USDTRY,USDTRY,US Dollar vs Turkish Lira,Forex,Forex\Standard\Exotics,Full,XM only
+XM,USDZAR,USDZAR,US Dollar vs South African Rand,Forex,Forex\Standard\Exotics,Full,Both
+XM,CADCHF,CADCHF,Canadian Dollar vs Swiss Franc,Forex,Forex\Standard\Majors,Full,Both
+XM,CADJPY,CADJPY,Canadian Dollar vs Japanese Yen,Forex,Forex\Standard\Majors,Full,Both
+XM,CHFJPY,CHFJPY,Swiss Franc vs Japanese Yen,Forex,Forex\Standard\Majors,Full,Both
+XM,EURCAD,EURCAD,Euro vs Canadian Dollar,Forex,Forex\Standard\Majors,Full,Both
+XM,EURCHF,EURCHF,Euro vs Swiss Franc,Forex,Forex\Standard\Majors,Full,Both
+XM,EURGBP,EURGBP,Euro vs Great Britain Pound,Forex,Forex\Standard\Majors,Full,Both
+XM,EURJPY,EURJPY,Euro vs Japanese Yen,Forex,Forex\Standard\Majors,Full,Both
+XM,EURUSD,EURUSD,Euro vs US Dollar,Forex,Forex\Standard\Majors,Full,Both
+XM,GBPCAD,GBPCAD,Great Britain Pound vs Canadian Dollar,Forex,Forex\Standard\Majors,Full,Both
+XM,GBPCHF,GBPCHF,Great Britain Pound vs Swiss Franc,Forex,Forex\Standard\Majors,Full,Both
+XM,GBPJPY,GBPJPY,Great Britain Pound vs Japanese Yen,Forex,Forex\Standard\Majors,Full,Both
+XM,GBPUSD,GBPUSD,Great Britain Pound vs US Dollar,Forex,Forex\Standard\Majors,Full,Both
+XM,USDCAD,USDCAD,US Dollar vs Canadian Dollar,Forex,Forex\Standard\Majors,Full,Both
+XM,USDCHF,USDCHF,US Dollar vs Swiss Franc,Forex,Forex\Standard\Majors,Full,Both
+XM,USDJPY,USDJPY,US Dollar vs Japanese Yen,Forex,Forex\Standard\Majors,Full,Both
+XM,AUDCAD,AUDCAD,Australian Dollar vs Canadian Dollar,Forex,Forex\Standard\Minors,Full,Both
+XM,AUDCHF,AUDCHF,Australian Dollar vs Swiss Franc,Forex,Forex\Standard\Minors,Full,Both
+XM,AUDJPY,AUDJPY,Australian Dollar vs Japanese Yen,Forex,Forex\Standard\Minors,Full,Both
+XM,AUDNZD,AUDNZD,Australian Dollar vs New Zealand Dollar,Forex,Forex\Standard\Minors,Full,Both
+XM,AUDUSD,AUDUSD,Australian Dollar vs US Dollar,Forex,Forex\Standard\Minors,Full,Both
+XM,EURAUD,EURAUD,Euro vs Australian Dollar,Forex,Forex\Standard\Minors,Full,Both
+XM,EURNZD,EURNZD,Euro vs New Zealand Dollar,Forex,Forex\Standard\Minors,Full,Both
+XM,GBPAUD,GBPAUD,Great Britain Pound vs Australian Dollar,Forex,Forex\Standard\Minors,Full,Both
+XM,GBPNZD,GBPNZD,Great Britain Pound vs New Zealand Dollar,Forex,Forex\Standard\Minors,Full,Both
+XM,NZDCAD,NZDCAD,New Zealand Dollar vs Canadian Dollar,Forex,Forex\Standard\Minors,Full,Both
+XM,NZDCHF,NZDCHF,New Zealand Dollar vs Swiss Franc,Forex,Forex\Standard\Minors,Full,Both
+XM,NZDJPY,NZDJPY,New Zealand Dollar vs Japanese Yen,Forex,Forex\Standard\Minors,Full,Both
+XM,NZDUSD,NZDUSD,New Zealand Dollar vs US Dollar,Forex,Forex\Standard\Minors,Full,Both
+XM,AGI,AGBK,AGI Inc (AGBK.N),Stocks,Stocks\Brazil,Full,XM only
+XM,Ambev,ABEV,Ambev SA (ABEV.N),Stocks,Stocks\Brazil,Full,XM only
+XM,BRF,BRFS,BRF SA (BRFS.N),Stocks,Stocks\Brazil,Disabled,XM only
+XM,BancoBradesco,BBD,Banco Bradesco SA (BBD.N),Stocks,Stocks\Brazil,Full,XM only
+XM,Braskem,BAK,Braskem SA (BAK.N),Stocks,Stocks\Brazil,Full,XM only
+XM,Gerdau,GGB,Gerdau SA (GGB.N),Stocks,Stocks\Brazil,Full,XM only
+XM,ItauUnibanco,ITUB,Itau Unibanco Holding SA (ITUB.N),Stocks,Stocks\Brazil,Full,XM only
+XM,Nu Holdings,NU,Nu Holdings Ltd (NU.N),Stocks,Stocks\Brazil,Full,XM only
+XM,PetroleoBra,PBR,Petroleo Brasileiro SA Petrobras (PBR.N),Stocks,Stocks\Brazil,Full,XM only
+XM,Sabesp,SBS,Companhia de Saneamento Basico do Estado de Sao Paulo (SBS.N),Stocks,Stocks\Brazil,Full,XM only
+XM,Suzano,SUZ,Suzano SA (SUZ.N),Stocks,Stocks\Brazil,Full,XM only
+XM,Ultrapar,UGP,Ultrapar Participacoes SA (UGP.N),Stocks,Stocks\Brazil,Full,XM only
+XM,Vale,VALE,Vale SA (VALE.N),Stocks,Stocks\Brazil,Full,XM only
+XM,AgnicoEagleMines,AEM,Agnico Eagle Mines Ltd (AEM.N),Stocks,Stocks\Canada,Full,XM only
+XM,AuroraCannabis,ACB,Aurora Cannabis Inc (ACB.TO),Stocks,Stocks\Canada,Full,XM only
+XM,BankofMontreal,BMO,Bank of Montreal (BMO.N),Stocks,Stocks\Canada,Full,XM only
+XM,BankofNovaScotia,BNS,Bank of Nova Scotia (BNS.N),Stocks,Stocks\Canada,Full,XM only
+XM,BarrickGold,B,Barrick Mining Corp (B.N),Stocks,Stocks\Canada,Full,XM only
+XM,BauschHealth,BHC,Bausch Health Companies Inc (BHC.N),Stocks,Stocks\Canada,Full,XM only
+XM,Brookfield,BAM,Brookfield Asset Management Inc (BAM.N),Stocks,Stocks\Canada,Full,XM only
+XM,CanadianImperialBank,CM,Canadian Imperial Bank of Commerce (CM.N),Stocks,Stocks\Canada,Full,XM only
+XM,CanadianNationalRailway,CNI,Canadian National Railway Co (CNI.N),Stocks,Stocks\Canada,Full,XM only
+XM,CanadianNaturalResources,CNQ,Canadian Natural Resources Ltd (CNQ.N),Stocks,Stocks\Canada,Full,XM only
+XM,CanadianPacificRailway,CP,Canadien Pacifique Kansas City Limited (CP.N),Stocks,Stocks\Canada,Full,XM only
+XM,Canopy,WEED,Canopy Growth Corp (WEED.TO),Stocks,Stocks\Canada,Full,XM only
+XM,Cronos,CRON,Cronos Group Inc (CRON.TO),Stocks,Stocks\Canada,Full,XM only
+XM,Enbridge,ENB,Enbridge Inc (ENB.N),Stocks,Stocks\Canada,Full,XM only
+XM,Franco-Nevada,FNV,Franco-Nevada Corp (FNV.N),Stocks,Stocks\Canada,Full,XM only
+XM,KinrossGold,KGC,Kinross Gold Corp (KGC.N),Stocks,Stocks\Canada,Full,XM only
+XM,MagnaInternational,MGA,Magna International Inc (MGA.N),Stocks,Stocks\Canada,Full,XM only
+XM,Manulife,MFC,Manulife Financial Corp (MFC.N),Stocks,Stocks\Canada,Full,XM only
+XM,Nutrien,NTR,Nutrien Ltd (NTR.N),Stocks,Stocks\Canada,Full,XM only
+XM,PembinaPipeline,PBA,Pembina Pipeline Corp (PBA.N),Stocks,Stocks\Canada,Full,XM only
+XM,RBC,RY,Royal Bank of Canada (RY.N),Stocks,Stocks\Canada,Full,XM only
+XM,RestaurantBrands,QSR,Restaurant Brands International Inc (QSR.N),Stocks,Stocks\Canada,Full,XM only
+XM,RogersCommunications,RCI,Rogers Communications Inc (RCI.N),Stocks,Stocks\Canada,Full,XM only
+XM,SandstormGold,SSL,Sandstorm Gold Ltd (SSL.TO),Stocks,Stocks\Canada,Disabled,XM only
+XM,Shopify,SHOP,Shopify Inc (SHOP.N),Stocks,Stocks\Canada,Full,XM only
+XM,SunLife,SLF,Sun Life Financial Inc (SLF.N),Stocks,Stocks\Canada,Full,XM only
+XM,SuncorEnergy,SU,Suncor Energy Inc (SU.N),Stocks,Stocks\Canada,Full,XM only
+XM,TCEnergy,TRP,TC Energy Corp (TRP.N),Stocks,Stocks\Canada,Full,XM only
+XM,TeckResources,TECK,Teck Resources Ltd (TECK.N),Stocks,Stocks\Canada,Full,XM only
+XM,Telus,TU,Telus Corp (TU),Stocks,Stocks\Canada,Full,XM only
+XM,ThomsonReuters,TRI,Thomson Reuters Corp (TRI.N),Stocks,Stocks\Canada,Full,XM only
+XM,Toronto-Dominion,TD,Toronto-Dominion Bank (TD.N),Stocks,Stocks\Canada,Full,XM only
+XM,WasteConnections,WCN,Waste Connections Inc (WCN.N),Stocks,Stocks\Canada,Full,XM only
+XM,WheatonPreciousMetals,WPM,Wheaton Precious Metals Corp (WPM.N),Stocks,Stocks\Canada,Full,XM only
+XM,Andritz,ANDR,Andritz AG (ANDR.VI),Stocks,Stocks\EU\Austria,Full,XM only
+XM,CAImmobilien,CAIV,CA Immobilien Anlagen AG (CAIV.VI),Stocks,Stocks\EU\Austria,Full,XM only
+XM,ErsteGroupBank,ERST,Erste Group Bank AG (ERST.VI),Stocks,Stocks\EU\Austria,Full,XM only
+XM,Immofinanz,CPIE,CPI Europe AG (CPIE.VI),Stocks,Stocks\EU\Austria,Full,XM only
+XM,OMV,OMVV,OMV AG (OMVV.VI),Stocks,Stocks\EU\Austria,Full,XM only
+XM,OesterreichischePost,POST,Oesterreichische Post AG (POST.VI),Stocks,Stocks\EU\Austria,Full,XM only
+XM,RaiffeisenBank,RBIV,Raiffeisen Bank International AG (RBIV.VI),Stocks,Stocks\EU\Austria,Full,XM only
+XM,SchoellerBleck,SBOE,SBO AG (SBOE.VI),Stocks,Stocks\EU\Austria,Full,XM only
+XM,TelekomAustria,TELA,Telekom Austria AG (TELA.VI),Stocks,Stocks\EU\Austria,Full,XM only
+XM,UNIQA,UNIQ,UNIQA Insurance Group AG (UNIQ.VI),Stocks,Stocks\EU\Austria,Full,XM only
+XM,Verbund,VERB,Verbund AG (VERB.VI),Stocks,Stocks\EU\Austria,Full,XM only
+XM,Voestalpine,VOES,Voestalpine AG (VOES.VI),Stocks,Stocks\EU\Austria,Full,XM only
+XM,WienerBerger,WBSV,Wienerberger AG (WBSV.VI),Stocks,Stocks\EU\Austria,Full,XM only
+XM,ABInbev,ABI,Anheuser Busch Inbev NV (ABI.BR),Stocks,Stocks\EU\Belgium,Full,XM only
+XM,APERAM,APAM,Aperam SA (APAM.AS),Stocks,Stocks\EU\Belgium,Full,XM only
+XM,Ackermans,ACKB,Ackermans & Van Haaren NV (ACKB.BR),Stocks,Stocks\EU\Belgium,Full,XM only
+XM,Ageas,AGES,Ageas SA (AGES.BR),Stocks,Stocks\EU\Belgium,Full,XM only
+XM,Bekaert,BEKB,NV Bekaert SA (BEKB.BR),Stocks,Stocks\EU\Belgium,Full,XM only
+XM,Bpost,BPOST,Bpost SA (BPOST.BR),Stocks,Stocks\EU\Belgium,Full,XM only
+XM,BruxellesLambert,GBLB,Groep Brussel Lambert NV (GBLB.BR),Stocks,Stocks\EU\Belgium,Full,XM only
+XM,Cofinimmo,COFB,Cofinimmo SA (COFB.BR),Stocks,Stocks\EU\Belgium,Disabled,XM only
+XM,Colruyt,COLR,Colruyt Group NV (COLR.BR),Stocks,Stocks\EU\Belgium,Full,XM only
+XM,Dieteren,IETB,D'Ieteren SA (IETB.BR),Stocks,Stocks\EU\Belgium,Full,XM only
+XM,Engie,ENGIE,Engie SA (ENGIE.PA),Stocks,Stocks\EU\Belgium,Full,XM only
+XM,Galapagos,LKFT,Lakefront Biother (LKFT.AS),Stocks,Stocks\EU\Belgium,Full,XM only
+XM,KBC,KBC,KBC Groep NV (KBC.BR),Stocks,Stocks\EU\Belgium,Full,XM only
+XM,Ontex,ONTEX,Ontex Group NV (ONTEX.BR),Stocks,Stocks\EU\Belgium,Full,XM only
+XM,Proximus,PROX,Proximus NV (PROX.BR),Stocks,Stocks\EU\Belgium,Full,XM only
+XM,Sofina,SOF,Sofina SA (SOF.BR),Stocks,Stocks\EU\Belgium,Full,XM only
+XM,Solvay,SOLB,Solvay SA (SOLB.BR),Stocks,Stocks\EU\Belgium,Full,XM only
+XM,Telenet,TNET,Telenet Group Holding NV (TNET.BR),Stocks,Stocks\EU\Belgium,Disabled,XM only
+XM,TessenderloChemie,TESB,Tessenderlo Group NV (TESB.BR),Stocks,Stocks\EU\Belgium,Full,XM only
+XM,UCB,UCB,Ucb SA (UCB.BR),Stocks,Stocks\EU\Belgium,Full,XM only
+XM,Umicore,UMI,Umicore SA (UMI.BR),Stocks,Stocks\EU\Belgium,Full,XM only
+XM,Cargotec,HIAB,Hiab Oyj (HIAB.HE),Stocks,Stocks\EU\Finland,Full,XM only
+XM,Elisa,ELISA,Elisa Oyj (ELISA.HE),Stocks,Stocks\EU\Finland,Full,XM only
+XM,Fortum,FORTUM,Fortum Oyj (FORTUM.HE),Stocks,Stocks\EU\Finland,Full,XM only
+XM,Huhtamaki,HUH1V,Huhtamaki Oyj (HUH1V.HE),Stocks,Stocks\EU\Finland,Full,XM only
+XM,Kemira,KEMIRA,Kemira Oyj (KEMIRA.HE),Stocks,Stocks\EU\Finland,Full,XM only
+XM,Kesko,KESKOB,Kesko Oyj (KESKOB.HE),Stocks,Stocks\EU\Finland,Full,XM only
+XM,Kone,KNEBV,Kone Oyj (KNEBV.HE),Stocks,Stocks\EU\Finland,Full,XM only
+XM,Konecranes,KCRA,Konecranes Abp (KCRA.HE),Stocks,Stocks\EU\Finland,Full,XM only
+XM,Metsa,METSB,Metsa Board Oyj (METSB.HE),Stocks,Stocks\EU\Finland,Full,XM only
+XM,MetsoOutotec,METSO,Metso Oyj (METSO.HE),Stocks,Stocks\EU\Finland,Full,XM only
+XM,Neste,NESTE,Neste Oyj (NESTE.HE),Stocks,Stocks\EU\Finland,Full,XM only
+XM,Nokia,NOKIA,Nokia Oyj (NOKIA.HE),Stocks,Stocks\EU\Finland,Full,XM only
+XM,NokianTyres,TYRES,Nokian Tyres plc (TYRES.HE),Stocks,Stocks\EU\Finland,Full,XM only
+XM,Orion,ORNBV,Orion Corp (ORNBV.HE),Stocks,Stocks\EU\Finland,Full,XM only
+XM,Outokumpu,OUT1V,Outokumpu Oyj (OUT1V.HE),Stocks,Stocks\EU\Finland,Full,XM only
+XM,Sampo,SAMPO,Sampo plc (SAMPO.HE),Stocks,Stocks\EU\Finland,Full,XM only
+XM,StoraEnso,STERV,Stora Enso Oyj (STERV.HE),Stocks,Stocks\EU\Finland,Full,XM only
+XM,Tieto,TIETO,TietoEVRY Corp (TIETO.HE),Stocks,Stocks\EU\Finland,Full,XM only
+XM,UPM-Kymmene,UPM,UPM-Kymmene Oyj (UPM.HE),Stocks,Stocks\EU\Finland,Full,XM only
+XM,Valmet,VALMT,Valmet Oyj (VALMT.HE),Stocks,Stocks\EU\Finland,Full,XM only
+XM,Wartsila,WRT1V,Wartsila Oyj Abp (WRT1V.HE),Stocks,Stocks\EU\Finland,Full,XM only
+XM,ADP,ADP,Aeroports de Paris SA (ADP.PA),Stocks,Stocks\EU\France,Full,Both
+XM,AXA,AXAF,AXA SA (AXAF.PA),Stocks,Stocks\EU\France,Full,XM only
+XM,Accor,ACCP,Accor SA (ACCP.PA),Stocks,Stocks\EU\France,Full,XM only
+XM,AirFrance,AIRF,Air France KLM SA (AIRF.PA),Stocks,Stocks\EU\France,Full,XM only
+XM,AirLiquide,AIRP,Air Liquide SA (AIRP.PA),Stocks,Stocks\EU\France,Full,XM only
+XM,Airbus,AIR,Airbus SE (AIR.PA),Stocks,Stocks\EU\France,Full,XM only
+XM,Alstom,ALSO,Alstom SA (ALSO.PA),Stocks,Stocks\EU\France,Full,XM only
+XM,Alten,LTEN,Alten SA (LTEN.PA),Stocks,Stocks\EU\France,Full,XM only
+XM,Arkema,AKE,Arkema SA (AKE.PA),Stocks,Stocks\EU\France,Full,XM only
+XM,Atos,ATOS,Atos SE (ATOS.PA),Stocks,Stocks\EU\France,Disabled,XM only
+XM,BIC,BICP,Societe BIC SA (BICP.PA),Stocks,Stocks\EU\France,Full,XM only
+XM,BNPParibas,BNPP,BNP Paribas SA (BNPP.PA),Stocks,Stocks\EU\France,Full,XM only
+XM,Biomerieux,BIOX,Biomerieux SA (BIOX.PA),Stocks,Stocks\EU\France,Full,XM only
+XM,Bollore,BOLL,Bollore SE (BOLL.PA),Stocks,Stocks\EU\France,Full,XM only
+XM,Bouygues,BOUY,Bouygues SA (BOUY.PA),Stocks,Stocks\EU\France,Full,XM only
+XM,BureauVeritas,BVI,Bureau Veritas SA (BVI.PA),Stocks,Stocks\EU\France,Full,XM only
+XM,CGG,VIRI,VIRI (VIRI.PA),Stocks,Stocks\EU\France,Full,XM only
+XM,Capgemini,CAPP,Capgemini SE (CAPP.PA),Stocks,Stocks\EU\France,Full,XM only
+XM,Carrefour,CARR,Carrefour SA (CARR.PA),Stocks,Stocks\EU\France,Full,XM only
+XM,Casino,CASP,Casino Guichard Perrachon SA (CASP.PA),Stocks,Stocks\EU\France,Disabled,XM only
+XM,ChristianDior,DIOR,Christian Dior SE (DIOR.PA),Stocks,Stocks\EU\France,Full,XM only
+XM,CompagnieGenerale,MICP,Compagnie Generale des Etablissements Michelin SCA (MICP.PA),Stocks,Stocks\EU\France,Full,XM only
+XM,CompagniedeSaintGobain,SGOB,Compagnie de Saint Gobain SA (SGOB.PA),Stocks,Stocks\EU\France,Full,XM only
+XM,Covivio,CVO,Covivio SA (CVO.PA),Stocks,Stocks\EU\France,Full,XM only
+XM,CreditAgric,CAGR,Credit Agricole SA (CAGR.PA),Stocks,Stocks\EU\France,Full,XM only
+XM,Danone,DANO,Danone SA (DANO.PA),Stocks,Stocks\EU\France,Full,XM only
+XM,DassaultSystem,DAST,Dassault Systemes SE (DAST.PA),Stocks,Stocks\EU\France,Full,XM only
+XM,Edenred,EDEN,Edenred SA (EDEN.PA),Stocks,Stocks\EU\France,Full,XM only
+XM,Eiffage,FOUG,Eiffage SA (FOUG.PA),Stocks,Stocks\EU\France,Full,XM only
+XM,Essilor,ESLX,EssilorLuxottica SA (ESLX.PA),Stocks,Stocks\EU\France,Full,XM only
+XM,Eurazeo,EURA,Eurazeo SE (EURA.PA),Stocks,Stocks\EU\France,Full,XM only
+XM,EurofinsScientific,EUFI,Eurofins Scientific SE (EUFI.PA),Stocks,Stocks\EU\France,Full,XM only
+XM,Eutelsat,ETL,Eutelsat Communications SA (ETL.PA),Stocks,Stocks\EU\France,Full,XM only
+XM,Faurecia,FRVIA,Forvia SE (FRVIA.PA),Stocks,Stocks\EU\France,Full,XM only
+XM,Gaztransport&Technigaz,GTT,Gaztransport et Technigaz SA (GTT.PA),Stocks,Stocks\EU\France,Full,XM only
+XM,Gecina,GFCP,Gecina SA (GFCP.PA),Stocks,Stocks\EU\France,Full,XM only
+XM,Getlink,GETP,Getlink SE (GETP.PA),Stocks,Stocks\EU\France,Full,XM only
+XM,Hermes,HRMS,Hermes International SCA (HRMS.PA),Stocks,Stocks\EU\France,Full,XM only
+XM,Icade,ICAD,Icade SA (ICAD.PA),Stocks,Stocks\EU\France,Full,XM only
+XM,Imerys,IMTP,Imerys SA (IMTP.PA),Stocks,Stocks\EU\France,Full,XM only
+XM,Ipsen,IPN,Ipsen SA (IPN.PA),Stocks,Stocks\EU\France,Full,XM only
+XM,Ipsos,ISOS,Ipsos SA (ISOS.PA),Stocks,Stocks\EU\France,Full,XM only
+XM,JCDecaux,JCDX,JCDecaux SA (JCDX.PA),Stocks,Stocks\EU\France,Full,XM only
+XM,Kering,PRTP,Kering SA (PRTP.PA),Stocks,Stocks\EU\France,Full,XM only
+XM,KlepierreReit,LOIM,Klepierre SA (LOIM.PA),Stocks,Stocks\EU\France,Full,XM only
+XM,Korian,CLARI,Clariane Ord Shs (CLARI.PA),Stocks,Stocks\EU\France,Full,XM only
+XM,LVMH,LVMH,LVMH Moet Hennessy Louis Vuitton SE (LVMH.PA),Stocks,Stocks\EU\France,Full,XM only
+XM,Lagardere,LAGA,Lagardere SCA (LAGA.PA),Stocks,Stocks\EU\France,Full,XM only
+XM,Legrand,LEGD,Legrand SA (LEGD.PA),Stocks,Stocks\EU\France,Full,XM only
+XM,Loreal,OREP,L'Oreal SA (OREP.PA),Stocks,Stocks\EU\France,Full,XM only
+XM,Mercialys,MERY,Mercialys SA (MERY.PA),Stocks,Stocks\EU\France,Full,XM only
+XM,Nexans,NEXS,Nexans SA (NEXS.PA),Stocks,Stocks\EU\France,Full,XM only
+XM,Nexity,NEXI,Nexity SA (NEXI.PA),Stocks,Stocks\EU\France,Full,XM only
+XM,Orange,ORAN,Orange SA (ORAN.PA),Stocks,Stocks\EU\France,Full,XM only
+XM,PernodRicard,PERP,Pernod Ricard SA (PERP.PA),Stocks,Stocks\EU\France,Full,XM only
+XM,PlasticOmnium,OPM,Opmobility (OPM.PA),Stocks,Stocks\EU\France,Full,XM only
+XM,Publicis,PUBP,Publicis Groupe SA (PUBP.PA),Stocks,Stocks\EU\France,Full,XM only
+XM,RemyCointreau,RCOP,Remy Cointreau SA (RCOP.PA),Stocks,Stocks\EU\France,Full,XM only
+XM,Renault,RENA,Renault SA (RENA.PA),Stocks,Stocks\EU\France,Full,XM only
+XM,Rexel,RXL,Rexel SA (RXL.PA),Stocks,Stocks\EU\France,Full,XM only
+XM,Rubis,RUBF,Rubis SCA (RUBF.PA),Stocks,Stocks\EU\France,Full,XM only
+XM,SES,SESFD,SES SA (SESFd.PA),Stocks,Stocks\EU\France,Full,XM only
+XM,Safran,SAF,Safran SA (SAF.PA),Stocks,Stocks\EU\France,Full,XM only
+XM,Sanofi,SASY,Sanofi SA (SASY.PA),Stocks,Stocks\EU\France,Full,XM only
+XM,SchneiderElectric,SCHN,Schneider Electric SE (SCHN.PA),Stocks,Stocks\EU\France,Full,XM only
+XM,Scor,SCOR,Scor SE (SCOR.PA),Stocks,Stocks\EU\France,Full,XM only
+XM,SocieteGen,SOGN,Societe Generale SA (SOGN.PA),Stocks,Stocks\EU\France,Full,XM only
+XM,Sodexo,EXHO,Sodexo SA (EXHO.PA),Stocks,Stocks\EU\France,Full,XM only
+XM,Soitec,SOIT,Soitec SA (SOIT.PA),Stocks,Stocks\EU\France,Full,XM only
+XM,TechnipFMC,FTI,TechnipFMC PLC (FTI.PA),Stocks,Stocks\EU\France,Disabled,XM only
+XM,Teleperformance,TEPRF,Teleperformance SE (TEPRF.PA),Stocks,Stocks\EU\France,Full,XM only
+XM,Thales,TCFP,Thales SA (TCFP.PA),Stocks,Stocks\EU\France,Full,XM only
+XM,Total,TTEF,TotalEnergies SE (TTEF.PA),Stocks,Stocks\EU\France,Full,XM only
+XM,Ubisoft,UBIP,Ubisoft Entertainment SA (UBIP.PA),Stocks,Stocks\EU\France,Full,XM only
+XM,UnibailRodamco,URW,WFD Unibail Rodamco NV (URW.AS),Stocks,Stocks\EU\France,Full,XM only
+XM,Valeo,VLOF,Valeo SA (VLOF.PA),Stocks,Stocks\EU\France,Full,XM only
+XM,Veolia,VIE,Veolia Environnement SA (VIE.PA),Stocks,Stocks\EU\France,Full,XM only
+XM,Vinci,SGEF,Vinci SA (SGEF.PA),Stocks,Stocks\EU\France,Full,XM only
+XM,Vivendi,VIV,Vivendi SA (VIV.PA),Stocks,Stocks\EU\France,Full,XM only
+XM,Wendel,MWDP,Wendel SE (MWDP.PA),Stocks,Stocks\EU\France,Full,XM only
+XM,AarealBank,ARLG,Aareal Bank AG (ARLG.DE),Stocks,Stocks\EU\Germany,Disabled,XM only
+XM,Adidas,ADSGN,Adidas AG (ADSGn.DE),Stocks,Stocks\EU\Germany,Full,XM only
+XM,Aixtron,AIXGN,Aixtron SE (AIXGn.DE),Stocks,Stocks\EU\Germany,Full,XM only
+XM,AllianzAG,ALVG,Allianz SE (ALVG.DE),Stocks,Stocks\EU\Germany,Full,XM only
+XM,Aurubis,NAFG,Aurubis AG (NAFG.DE),Stocks,Stocks\EU\Germany,Full,XM only
+XM,BASFAG,BASFN,BASF SE (BASFn.DE),Stocks,Stocks\EU\Germany,Full,XM only
+XM,BMW,BMWG,Bayerische Motoren Werke AG (BMWG.DE),Stocks,Stocks\EU\Germany,Full,XM only
+XM,BayerAG,BAYGN,Bayer AG (BAYGn.DE),Stocks,Stocks\EU\Germany,Full,XM only
+XM,Beiersdorf,BEIG,Beiersdorf AG (BEIG.DE),Stocks,Stocks\EU\Germany,Full,XM only
+XM,BilfingerBerger,GBFG,Bilfinger SE (GBFG.DE),Stocks,Stocks\EU\Germany,Full,XM only
+XM,Brenntag,BNRGN,Brenntag AG (BNRGn.DE),Stocks,Stocks\EU\Germany,Full,XM only
+XM,CarlZeiss,AFXG,Carl Zeiss Meditec AG (AFXG.DE),Stocks,Stocks\EU\Germany,Full,XM only
+XM,Ceconomy,CECG,Ceconomy AG (CECG.DE),Stocks,Stocks\EU\Germany,Close only,XM only
+XM,Commerzbank,CBKG,Commerzbank AG (CBKG.DE),Stocks,Stocks\EU\Germany,Full,XM only
+XM,Continental,CONG,Continental AG (CONG.DE),Stocks,Stocks\EU\Germany,Full,XM only
+XM,DTBoerse,DB1GN,Deutsche Boerse AG (DB1Gn.DE),Stocks,Stocks\EU\Germany,Full,XM only
+XM,DTTelekom,DTEGN,Deutsche Telekom AG (DTEGn.DE),Stocks,Stocks\EU\Germany,Full,XM only
+XM,Daimler,MBGN,Mercedes-Benz Group AG (MBGn.DE),Stocks,Stocks\EU\Germany,Full,XM only
+XM,Daimler Truck,DTGGE,Daimler Truck Holding AG (DTGGe.DE),Stocks,Stocks\EU\Germany,Full,XM only
+XM,DeutschBank,DBKGN,Deutsche Bank AG (DBKGn.DE),Stocks,Stocks\EU\Germany,Full,XM only
+XM,DeutschPost,DHLN,Deutsche Post AG (DHLn.DE),Stocks,Stocks\EU\Germany,Full,XM only
+XM,DeutscheEuroshop,DEQGN,Deutsche Euroshop AG (DEQGn.DE),Stocks,Stocks\EU\Germany,Full,XM only
+XM,Duerr,DUEG,Duerr AG (DUEG.DE),Stocks,Stocks\EU\Germany,Full,XM only
+XM,E.ON,EONGN,E.ON SE (EONGn.DE),Stocks,Stocks\EU\Germany,Full,XM only
+XM,Fraport,FRAG,Fraport AG Frankfurt Airport Services Worldwide (FRAG.DE),Stocks,Stocks\EU\Germany,Full,XM only
+XM,Freenet,FNTGN,freenet AG (FNTGn.DE),Stocks,Stocks\EU\Germany,Full,XM only
+XM,Fresenius,FREN,Fresenius N (FREn.DE),Stocks,Stocks\EU\Germany,Full,XM only
+XM,FreseniusMedical,FMEG,Fresenius Medical Care AG & Co KGaA (FMEG.DE),Stocks,Stocks\EU\Germany,Full,XM only
+XM,FuchsPetrolub,FuchsPetrolub,Fuchs SE (FPE3_p.DE),Stocks,Stocks\EU\Germany,Full,XM only
+XM,GEA,G1AG,GEA Group AG (G1AG.DE),Stocks,Stocks\EU\Germany,Full,XM only
+XM,Gerresheimer,GXIG,Gerresheimer AG (GXIG.DE),Stocks,Stocks\EU\Germany,Full,XM only
+XM,HannoverRe,HNRGN,Hannover Rueck SE (HNRGn.DE),Stocks,Stocks\EU\Germany,Full,XM only
+XM,Heidelbergcement,HEIG,HeidelbergCement AG (HEIG.DE),Stocks,Stocks\EU\Germany,Full,XM only
+XM,Henkel,HNKG,Henkel AG & Co KgaA (HNKG.DE),Stocks,Stocks\EU\Germany,Full,XM only
+XM,Hochtief,HOTG,Hochtief AG (HOTG.DE),Stocks,Stocks\EU\Germany,Full,XM only
+XM,HugoBoss,BOSSN,Hugo Boss AG (BOSSn.DE),Stocks,Stocks\EU\Germany,Close only,XM only
+XM,Infineon,IFXGN,Infineon Technologies AG (IFXGn.DE),Stocks,Stocks\EU\Germany,Full,XM only
+XM,Jungheinrich,Jungheinrich,Jungheinrich AG (JUNG_p.DE),Stocks,Stocks\EU\Germany,Full,XM only
+XM,K&S,SDFGN,K&S AG (SDFGn.DE),Stocks,Stocks\EU\Germany,Full,XM only
+XM,Krones,KRNG,Krones AG (KRNG.DE),Stocks,Stocks\EU\Germany,Full,XM only
+XM,LEG,LEGN,LEG Immobilien AG (LEGn.DE),Stocks,Stocks\EU\Germany,Full,XM only
+XM,Lanxess,LXSG,LANXESS AG (LXSG.DE),Stocks,Stocks\EU\Germany,Full,XM only
+XM,Leoni,LEOGN,Leoni AG (LEOGn.DE),Stocks,Stocks\EU\Germany,Disabled,XM only
+XM,Lufthansa,LHAG,Deutsche Lufthansa AG (LHAG.DE),Stocks,Stocks\EU\Germany,Full,XM only
+XM,MRG,MUVGN,Muenchener Rueckversicherungs Gesellschaft AG (MUVGn.DE),Stocks,Stocks\EU\Germany,Full,XM only
+XM,MTU,MTXGN,MTU Aero Engines AG (MTXGn.DE),Stocks,Stocks\EU\Germany,Full,XM only
+XM,Merck,MRCG,Merck KGaA (MRCG.DE),Stocks,Stocks\EU\Germany,Full,XM only
+XM,Morphosys,MORG,MorphoSys AG (MORG.DE),Stocks,Stocks\EU\Germany,Disabled,XM only
+XM,Nordex,NDXG,Nordex SE (NDXG.DE),Stocks,Stocks\EU\Germany,Full,XM only
+XM,Norma,NOEJ,Norma Group SE (NOEJ.DE),Stocks,Stocks\EU\Germany,Full,XM only
+XM,Pfandbriefbank,PBBG,Deutsche Pfandbriefbank AG (PBBG.DE),Stocks,Stocks\EU\Germany,Full,XM only
+XM,Porsche,Porsche,Porsche Automobil Holding SE (PSHG_p.DE),Stocks,Stocks\EU\Germany,Full,XM only
+XM,Prosiebensat,PSMGN,Prosiebensat 1 Media SE (PSMGn.DE),Stocks,Stocks\EU\Germany,Full,XM only
+XM,Puma,PUMG,Puma SE (PUMG.DE),Stocks,Stocks\EU\Germany,Full,XM only
+XM,QIEN,QIA,Qiagen NV (QIA.DE),Stocks,Stocks\EU\Germany,Full,XM only
+XM,RWE,RWEG,RWE AG (RWEG.DE),Stocks,Stocks\EU\Germany,Full,XM only
+XM,Rational,RAAG,Rational AG (RAAG.DE),Stocks,Stocks\EU\Germany,Full,XM only
+XM,Rheinmetall,RHMG,Rheinmetall AG (RHMG.DE),Stocks,Stocks\EU\Germany,Full,XM only
+XM,SAP,SAPG,SAP SE (SAPG.DE),Stocks,Stocks\EU\Germany,Full,XM only
+XM,SGL,SGCG,SGL Carbon SE (SGCG.DE),Stocks,Stocks\EU\Germany,Full,XM only
+XM,SMASolar,S92G,SMA Solar Technology AG (S92G.DE),Stocks,Stocks\EU\Germany,Full,XM only
+XM,Salzgitter,SZGG,Salzgitter AG (SZGG.DE),Stocks,Stocks\EU\Germany,Full,XM only
+XM,Siemens,SIEGN,Siemens AG (SIEGn.DE),Stocks,Stocks\EU\Germany,Full,XM only
+XM,Software,SOWGN,Software AG (SOWGn.DE),Stocks,Stocks\EU\Germany,Disabled,XM only
+XM,Suedzucker,SZUG,Suedzucker AG (SZUG.DE),Stocks,Stocks\EU\Germany,Full,XM only
+XM,Symrise,SY1G,Symrise AG (SY1G.DE),Stocks,Stocks\EU\Germany,Full,XM only
+XM,T-Immobilien,TEGG,TAG Immobilien AG (TEGG.DE),Stocks,Stocks\EU\Germany,Full,XM only
+XM,Thyssenkrupp,TKAG,Thyssenkrupp AG (TKAG.DE),Stocks,Stocks\EU\Germany,Full,XM only
+XM,Tui,TUI1N,Tui AG (TUI1n.DE),Stocks,Stocks\EU\Germany,Full,XM only
+XM,UnitedInternet,UTDI,United Internet AG (UTDI.DE),Stocks,Stocks\EU\Germany,Full,XM only
+XM,Volkswagen,VOWG,Volkswagen AG (VOWG.DE),Stocks,Stocks\EU\Germany,Full,XM only
+XM,Vonovia,VNAN,Vonovia SE (VNAn.DE),Stocks,Stocks\EU\Germany,Full,XM only
+XM,Wacker,WCHG,Wacker Chemie AG (WCHG.DE),Stocks,Stocks\EU\Germany,Full,XM only
+XM,Zalando,ZALG,Zalando SE (ZALG.DE),Stocks,Stocks\EU\Germany,Full,XM only
+XM,AlphaBank,ACBR,Alpha Services and Holdings SA (ACBr.AT),Stocks,Stocks\EU\Greece,Full,XM only
+XM,EEE,EEER,Coca Cola HBC AG (EEEr.AT),Stocks,Stocks\EU\Greece,Full,XM only
+XM,Eurobank,EURBR,Eurobank S.A. (EURBr.AT),Stocks,Stocks\EU\Greece,Full,XM only
+XM,HTO,OTER,Hellenic Telecommunications Organization SA (OTEr.AT),Stocks,Stocks\EU\Greece,Full,XM only
+XM,Jumbo,BABR,Jumbo SA (BABr.AT),Stocks,Stocks\EU\Greece,Full,XM only
+XM,MotorOil,MORR,Motor Oil Hellas Corinth Refineries SA (MORr.AT),Stocks,Stocks\EU\Greece,Full,XM only
+XM,Mytilineos,MTLNR,Metlen Energy & Metals PLC (MTLNr.AT),Stocks,Stocks\EU\Greece,Full,XM only
+XM,NBG,NBGR,National Bank of Greece SA (NBGr.AT),Stocks,Stocks\EU\Greece,Full,XM only
+XM,OPAP,ALWR,Allwyn AG (ALWr.AT),Stocks,Stocks\EU\Greece,Full,XM only
+XM,PPC,DEHR,Public Power Corporation SA (DEHr.AT),Stocks,Stocks\EU\Greece,Full,XM only
+XM,PiraeusBank,BOPR,Piraeus Bank SA (BOPr.AT),Stocks,Stocks\EU\Greece,Full,XM only
+XM,A2A,A2,A2A SpA (A2.MI),Stocks,Stocks\EU\Italy,Full,XM only
+XM,Amplifon,AMPF,Amplifon SpA (AMPF.MI),Stocks,Stocks\EU\Italy,Full,XM only
+XM,AnimaHolding,ANIM,Anima Holding SpA (ANIM.MI),Stocks,Stocks\EU\Italy,Full,XM only
+XM,AssicurazioniGenerali,GASI,Generali (GASI.MI),Stocks,Stocks\EU\Italy,Full,XM only
+XM,Azimut,AZMT,Azimut Holding SpA (AZMT.MI),Stocks,Stocks\EU\Italy,Full,XM only
+XM,BPERBanca,EMII,Bper Banca SpA (EMII.MI),Stocks,Stocks\EU\Italy,Full,XM only
+XM,BancaGenerali,BGN,Banca Generali SpA (BGN.MI),Stocks,Stocks\EU\Italy,Full,XM only
+XM,BancaMediolanum,BMED,Banca Mediolanum SpA (BMED.MI),Stocks,Stocks\EU\Italy,Full,XM only
+XM,BancoBPM,BAMI,Banco Bpm SpA (BAMI.MI),Stocks,Stocks\EU\Italy,Full,XM only
+XM,Brembo,BRBI,Freni Brembo SpA (BRBI.MI),Stocks,Stocks\EU\Italy,Full,XM only
+XM,BrunelloCucinelli,BCU,Brunello Cucinelli SpA (BCU.MI),Stocks,Stocks\EU\Italy,Full,XM only
+XM,BuzziUnicem,BZU,Buzzi SpA (BZU.MI),Stocks,Stocks\EU\Italy,Full,XM only
+XM,DavideCampari,CPRI,Davide Campari Milano SpA (CPRI.MI),Stocks,Stocks\EU\Italy,Full,XM only
+XM,DeLonghi,DLG,De' Longhi SpA (DLG.MI),Stocks,Stocks\EU\Italy,Full,XM only
+XM,DiaSorin,DIAS,DiaSorin SpA (DIAS.MI),Stocks,Stocks\EU\Italy,Full,XM only
+XM,ERG,ERG,ERG SpA (ERG.MI),Stocks,Stocks\EU\Italy,Full,XM only
+XM,Enel,ENEI,Enel SpA (ENEI.MI),Stocks,Stocks\EU\Italy,Full,XM only
+XM,Eni,ENI,Eni SpA (ENI.MI),Stocks,Stocks\EU\Italy,Full,XM only
+XM,Ferrari,RACE,Ferrari NV (RACE.MI),Stocks,Stocks\EU\Italy,Full,XM only
+XM,Fincantieri,FCT,Fincantieri SpA (FCT.MI),Stocks,Stocks\EU\Italy,Full,XM only
+XM,FinecoBank,FBK,FinecoBank Banca Fineco SpA (FBK.MI),Stocks,Stocks\EU\Italy,Full,XM only
+XM,Hera,HRA,Hera SpA (HRA.MI),Stocks,Stocks\EU\Italy,Full,XM only
+XM,Interpump,ITPG,Interpump Group SpA (ITPG.MI),Stocks,Stocks\EU\Italy,Full,XM only
+XM,IntesaSanpaolo,ISP,Intesa Sanpaolo SpA (ISP.MI),Stocks,Stocks\EU\Italy,Full,XM only
+XM,Iren,IREE,Iren SpA (IREE.MI),Stocks,Stocks\EU\Italy,Full,XM only
+XM,Italgas,IG,Italgas SpA (IG.MI),Stocks,Stocks\EU\Italy,Full,XM only
+XM,JuventusFC,JUVE,Juventus FC SpA (JUVE.MI),Stocks,Stocks\EU\Italy,Full,XM only
+XM,Leonardo,LDOF,Leonardo SpA (LDOF.MI),Stocks,Stocks\EU\Italy,Full,XM only
+XM,Mediaset,MFEB,MFE-MEDIAFOREUROPE NV (MFEB.MI),Stocks,Stocks\EU\Italy,Full,XM only
+XM,Mediobanca,MDBI,Mediobanca Banca di Credito Finanziario SpA (MDBI.MI),Stocks,Stocks\EU\Italy,Full,XM only
+XM,Moncler,MONC,Moncler SpA (MONC.MI),Stocks,Stocks\EU\Italy,Full,XM only
+XM,MontedeiPaschi,BMPS,Banca Monte dei Paschi di Siena SpA (BMPS.MI),Stocks,Stocks\EU\Italy,Close only,XM only
+XM,Pirelli&C,PIRC,Pirelli & C SpA (PIRC.MI),Stocks,Stocks\EU\Italy,Full,XM only
+XM,PosteItaliane,PST,Poste Italiane SpA (PST.MI),Stocks,Stocks\EU\Italy,Full,XM only
+XM,Prysmian,PRY,Prysmian SpA (PRY.MI),Stocks,Stocks\EU\Italy,Full,XM only
+XM,Recordati,RECI,Recordati Industria Chimica e Farmaceutica SpA (RECI.MI),Stocks,Stocks\EU\Italy,Close only,XM only
+XM,STMicroelectronics,STMMI,STMicroelectronics NV (STMMI.MI),Stocks,Stocks\EU\Italy,Full,XM only
+XM,Saipem,SPMI,Saipem SpA (SPMI.MI),Stocks,Stocks\EU\Italy,Full,XM only
+XM,Salvatore,SFER,Salvatore Ferragamo SpA (SFER.MI),Stocks,Stocks\EU\Italy,Full,XM only
+XM,Saras,SRS,Saras SpA (SRS.MI),Stocks,Stocks\EU\Italy,Disabled,XM only
+XM,Snam,SRG,Snam SpA (SRG.MI),Stocks,Stocks\EU\Italy,Full,XM only
+XM,Stellantis,STLAM,Stellantis NV (STLAM.MI),Stocks,Stocks\EU\Italy,Full,XM only
+XM,Technogym,TGYM,Technogym SpA (TGYM.MI),Stocks,Stocks\EU\Italy,Full,XM only
+XM,TelecomItalia,TLIT,Telecom Italia SpA (TLIT.MI),Stocks,Stocks\EU\Italy,Full,XM only
+XM,Tenaris,TENR,Tenaris SA (TENR.MI),Stocks,Stocks\EU\Italy,Full,XM only
+XM,Terna,TRN,Terna Rete Elettrica Nazionale SpA (TRN.MI),Stocks,Stocks\EU\Italy,Full,XM only
+XM,UniCredit,CRDI,UniCredit SpA (CRDI.MI),Stocks,Stocks\EU\Italy,Full,XM only
+XM,Unipol,UNPI,Unipol Gruppo SpA (UNPI.MI),Stocks,Stocks\EU\Italy,Full,XM only
+XM,UnipolSai,US,UnipolSai Assicurazioni SpA (US.MI),Stocks,Stocks\EU\Italy,Disabled,XM only
+XM,Webuild,WBD,Webuild SpA (WBD.MI),Stocks,Stocks\EU\Italy,Full,XM only
+XM,ABNAMRO,ABND,ABN AMRO Bank NV (ABNd.AS),Stocks,Stocks\EU\Netherlands,Full,XM only
+XM,ASM,ASMI,ASM International NV (ASMI.AS),Stocks,Stocks\EU\Netherlands,Full,XM only
+XM,ASMLHolding,ASML,ASML Holding NV (ASML.AS),Stocks,Stocks\EU\Netherlands,Full,XM only
+XM,AalbertsIndustries,AALB,Aalberts NV (AALB.AS),Stocks,Stocks\EU\Netherlands,Full,XM only
+XM,Aegon,AEGN,Aegon NV (AEGN.AS),Stocks,Stocks\EU\Netherlands,Full,XM only
+XM,AholdDelhaize,AD,Koninklijke Ahold Delhaize NV (AD.AS),Stocks,Stocks\EU\Netherlands,Full,XM only
+XM,AkzoNobel,AKZO,Akzo Nobel NV (AKZO.AS),Stocks,Stocks\EU\Netherlands,Close only,XM only
+XM,Arcadis,ARDS,Arcadis NV (ARDS.AS),Stocks,Stocks\EU\Netherlands,Full,XM only
+XM,ArcelorMittal,MT,ArcelorMittal SA (MT.AS),Stocks,Stocks\EU\Netherlands,Full,XM only
+XM,BAM,BAMN,Koninklijke BAM Groep NV (BAMN.AS),Stocks,Stocks\EU\Netherlands,Full,XM only
+XM,Eurocommercial,ECMPA,Eurocommercial Properties NV (ECMPA.AS),Stocks,Stocks\EU\Netherlands,Full,XM only
+XM,Fugro,FUGR,Fugro NV (FUGR.AS),Stocks,Stocks\EU\Netherlands,Full,XM only
+XM,Heineken,HEIN,Heineken NV (HEIN.AS),Stocks,Stocks\EU\Netherlands,Full,XM only
+XM,ING,INGA,ING Groep NV (INGA.AS),Stocks,Stocks\EU\Netherlands,Full,XM only
+XM,KPN,KPN,Koninklijke KPN NV (KPN.AS),Stocks,Stocks\EU\Netherlands,Full,XM only
+XM,NNGroup,NN,NN Group NV (NN.AS),Stocks,Stocks\EU\Netherlands,Full,XM only
+XM,OCI,OCI,OCI NV (OCI.AS),Stocks,Stocks\EU\Netherlands,Full,XM only
+XM,Philips,PHG,Koninklijke Philips NV (PHG.AS),Stocks,Stocks\EU\Netherlands,Full,XM only
+XM,PostNL,PTNL,PostNL NV (PTNL.AS),Stocks,Stocks\EU\Netherlands,Full,XM only
+XM,Prosus NV,PRX,Prosus NV (PRX.AS),Stocks,Stocks\EU\Netherlands,Full,XM only
+XM,RandstadHolding,RAND,Randstad NV (RAND.AS),Stocks,Stocks\EU\Netherlands,Full,XM only
+XM,Relx,REL,Relx PLC (REL.AS),Stocks,Stocks\EU\Netherlands,Full,XM only
+XM,SBM,SBMO,SBM Offshore NV (SBMO.AS),Stocks,Stocks\EU\Netherlands,Full,XM only
+XM,TomTom,TOM2,TomTom NV (TOM2.AS),Stocks,Stocks\EU\Netherlands,Full,XM only
+XM,Vopak,VOPA,Koninklijke Vopak NV (VOPA.AS),Stocks,Stocks\EU\Netherlands,Full,XM only
+XM,Wereldhave,WEHA,Wereldhave NV (WEHA.AS),Stocks,Stocks\EU\Netherlands,Full,XM only
+XM,WoltersKluwer,WLSNC,Wolters Kluwer NV (WLSNc.AS),Stocks,Stocks\EU\Netherlands,Full,XM only
+XM,Aker,AKRBP,Aker BP ASA (AKRBP.OL),Stocks,Stocks\EU\Norway,Full,XM only
+XM,AkerSolutions,AKSOA,Aker Solutions ASA (AKSOA.OL),Stocks,Stocks\EU\Norway,Full,XM only
+XM,BW,BWLPG,BW LPG Ltd (BWLPG.OL),Stocks,Stocks\EU\Norway,Full,XM only
+XM,Bakkafrost,BAKKA,P/F Bakkafrost (BAKKA.OL),Stocks,Stocks\EU\Norway,Full,XM only
+XM,DNB,DNB,DNB Bank ASA (DNB.OL),Stocks,Stocks\EU\Norway,Full,XM only
+XM,DNO,DNO,DNO ASA (DNO.OL),Stocks,Stocks\EU\Norway,Full,XM only
+XM,Equinor,EQNR,Equinor ASA (EQNR.OL),Stocks,Stocks\EU\Norway,Full,XM only
+XM,Gjensidige,GJFG,Gjensidige Forsikring ASA (GJFG.OL),Stocks,Stocks\EU\Norway,Full,XM only
+XM,GoldenOcean,GOGL,Golden Ocean Group Ltd (GOGL.OL),Stocks,Stocks\EU\Norway,Disabled,XM only
+XM,GriegSeafood,GSFG,Grieg Seafood ASA (GSFG.OL),Stocks,Stocks\EU\Norway,Full,XM only
+XM,LeroySeafood,LSG,Leroy Seafood Group ASA (LSG.OL),Stocks,Stocks\EU\Norway,Full,XM only
+XM,Mowi,MOWI,Mowi ASA (MOWI.OL),Stocks,Stocks\EU\Norway,Full,XM only
+XM,NorskHydro,NHY,Norsk Hydro ASA (NHY.OL),Stocks,Stocks\EU\Norway,Full,XM only
+XM,NorwegianAir,NAS,Norwegian Air Shuttle ASA (NAS.OL),Stocks,Stocks\EU\Norway,Full,XM only
+XM,Orkla,ORK,Orkla ASA (ORK.OL),Stocks,Stocks\EU\Norway,Full,XM only
+XM,PGS,PGS,PGS ASA (PGS.OL),Stocks,Stocks\EU\Norway,Disabled,XM only
+XM,Salmar,SALM,SalMar ASA (SALM.OL),Stocks,Stocks\EU\Norway,Full,XM only
+XM,Schibsted,VENDA,Vend Marketplaces ASA (VENDA.OL),Stocks,Stocks\EU\Norway,Disabled,XM only
+XM,Storebrand,STB,Storebrand ASA (STB.OL),Stocks,Stocks\EU\Norway,Full,XM only
+XM,Subsea,SUBC,Subsea 7 SA (SUBC.OL),Stocks,Stocks\EU\Norway,Full,XM only
+XM,TGSNOPEC,TGS,TGS ASA (TGS.OL),Stocks,Stocks\EU\Norway,Full,XM only
+XM,Telenor,TEL,Telenor ASA (TEL.OL),Stocks,Stocks\EU\Norway,Full,XM only
+XM,YaraInternational,YAR,Yara International ASA (YAR.OL),Stocks,Stocks\EU\Norway,Full,XM only
+XM,BancoComercial,BCP,Banco Comercial Portugues SA (BCP.LS),Stocks,Stocks\EU\Portugal,Full,XM only
+XM,CorticeiraAmorim,CORA,Corticeira Amorim SGPS SA (CORA.LS),Stocks,Stocks\EU\Portugal,Full,XM only
+XM,EDP,EDP,EDP Energias de Portugal SA (EDP.LS),Stocks,Stocks\EU\Portugal,Full,XM only
+XM,EDPRenovaveis,EDPR,EDP Renovaveis SA (EDPR.LS),Stocks,Stocks\EU\Portugal,Full,XM only
+XM,GalpEnergia,GALP,Galp Energia SGPS SA (GALP.LS),Stocks,Stocks\EU\Portugal,Full,XM only
+XM,JeronimoMartins,JMT,Jeronimo Martins SGPS SA (JMT.LS),Stocks,Stocks\EU\Portugal,Full,XM only
+XM,Mota-Engil,MOTA,Mota Engil SGPS SA (MOTA.LS),Stocks,Stocks\EU\Portugal,Full,XM only
+XM,NOS,NOS,NOS SGPS SA (NOS.LS),Stocks,Stocks\EU\Portugal,Full,XM only
+XM,Navigator,NVGR,Navigator Company SA (NVGR.LS),Stocks,Stocks\EU\Portugal,Full,XM only
+XM,Semapa,SEM,Semapa Sociedade de Investimento e Gestao SGPS SA (SEM.LS),Stocks,Stocks\EU\Portugal,Full,XM only
+XM,Sonae,YSO,Sonae SGPS SA (YSO.LS),Stocks,Stocks\EU\Portugal,Full,XM only
+XM,ACS,ACS,ACS Actividades de Construccion y Servicios SA (ACS.MC),Stocks,Stocks\EU\Spain,Full,XM only
+XM,Acciona,ANA,Acciona SA (ANA.MC),Stocks,Stocks\EU\Spain,Full,XM only
+XM,Acerinox,ACX,Acerinox SA (ACX.MC),Stocks,Stocks\EU\Spain,Full,XM only
+XM,Aena,AENA,Aena SME SA (AENA.MC),Stocks,Stocks\EU\Spain,Full,XM only
+XM,Almirall,ALM,Almirall SA (ALM.MC),Stocks,Stocks\EU\Spain,Full,XM only
+XM,Amadeus,AMA,Amadeus IT Group SA (AMA.MC),Stocks,Stocks\EU\Spain,Full,XM only
+XM,BBVA,BBVA,Banco Bilbao Vizcaya Argentaria SA (BBVA.MC),Stocks,Stocks\EU\Spain,Full,XM only
+XM,BancodeSabadell,SABE,Banco de Sabadell SA (SABE.MC),Stocks,Stocks\EU\Spain,Full,XM only
+XM,Bankinter,BKT,Bankinter SA (BKT.MC),Stocks,Stocks\EU\Spain,Full,XM only
+XM,Caixabank,CABK,Caixabank SA (CABK.MC),Stocks,Stocks\EU\Spain,Full,XM only
+XM,Cellnex,CLNX,Cellnex Telecom SA (CLNX.MC),Stocks,Stocks\EU\Spain,Full,XM only
+XM,EbroFoods,EBRO,Ebro Foods SA (EBRO.MC),Stocks,Stocks\EU\Spain,Full,XM only
+XM,Enagas,ENAG,Enagas SA (ENAG.MC),Stocks,Stocks\EU\Spain,Full,XM only
+XM,Endesa,ELE,Endesa SA (ELE.MC),Stocks,Stocks\EU\Spain,Full,XM only
+XM,Ferrovial,FER,Ferrovial SA (FER.MC),Stocks,Stocks\EU\Spain,Full,XM only
+XM,Grifols,GRLS,Grifols SA (GRLS.MC),Stocks,Stocks\EU\Spain,Full,XM only
+XM,IAG,ICAG,International Consolidated Airlines Group SA (ICAG.MC),Stocks,Stocks\EU\Spain,Full,XM only
+XM,Iberdola,IBE,Iberdrola SA (IBE.MC),Stocks,Stocks\EU\Spain,Full,XM only
+XM,Inditex,ITX,Industria de Diseno Textil SA (ITX.MC),Stocks,Stocks\EU\Spain,Full,XM only
+XM,IndraSistemas,IDR,Indra Sistemas SA (IDR.MC),Stocks,Stocks\EU\Spain,Full,XM only
+XM,Inmobiliaria,COL,Inmobiliaria Colonial SOCIMI SA (COL.MC),Stocks,Stocks\EU\Spain,Full,XM only
+XM,Mapfre,MAP,Mapfre SA (MAP.MC),Stocks,Stocks\EU\Spain,Full,XM only
+XM,MeliaHotels,MEL,Melia Hotels International SA (MEL.MC),Stocks,Stocks\EU\Spain,Full,XM only
+XM,MerlinProperties,MRL,MERLIN Properties SOCIMI SA (MRL.MC),Stocks,Stocks\EU\Spain,Full,XM only
+XM,NaturgyEnergy,NTGY,Naturgy Energy Group SA (NTGY.MC),Stocks,Stocks\EU\Spain,Full,XM only
+XM,RedElectrica,REDE,Red Electrica Corporacion SA (REDE.MC),Stocks,Stocks\EU\Spain,Full,XM only
+XM,Repsol,REP,Repsol SA (REP.MC),Stocks,Stocks\EU\Spain,Full,XM only
+XM,Sacyr,SCYR,Sacyr SA (SCYR.MC),Stocks,Stocks\EU\Spain,Full,XM only
+XM,Santander,SAN,Banco Santander SA (SAN.MC),Stocks,Stocks\EU\Spain,Full,XM only
+XM,TecnicasReunidas,TRE,Tecnicas Reunidas SA (TRE.MC),Stocks,Stocks\EU\Spain,Full,XM only
+XM,Telefonica,TEF,Telefonica SA (TEF.MC),Stocks,Stocks\EU\Spain,Full,XM only
+XM,Viscofan,VIS,Viscofan SA (VIS.MC),Stocks,Stocks\EU\Spain,Full,XM only
+XM,AlfaLaval,ALFA,Alfa Laval AB (ALFA.ST),Stocks,Stocks\EU\Sweden,Full,XM only
+XM,AssaAbloy,ASSAB,Assa Abloy AB (ASSAb.ST),Stocks,Stocks\EU\Sweden,Full,XM only
+XM,AstraZeneca,AZN,AstraZeneca PLC (AZN.ST),Stocks,Stocks\EU\Sweden,Full,XM only
+XM,AtlasCopco,ATCOA,Atlas Copco AB (ATCOa.ST),Stocks,Stocks\EU\Sweden,Full,XM only
+XM,Autoliv,ALIVSDB,Autoliv Inc (ALIVsdb.ST),Stocks,Stocks\EU\Sweden,Full,XM only
+XM,Betsson,BETSB,Betsson AB (BETSb.ST),Stocks,Stocks\EU\Sweden,Full,XM only
+XM,BillerudKorsnas,BILL,BillerudKorsnas AB (BILL.ST),Stocks,Stocks\EU\Sweden,Full,XM only
+XM,Boliden,BOL,Boliden AB (BOL.ST),Stocks,Stocks\EU\Sweden,Full,XM only
+XM,Castellum,CAST,Castellum AB (CAST.ST),Stocks,Stocks\EU\Sweden,Full,XM only
+XM,Electrolux,ELUXB,Electrolux AB (ELUXb.ST),Stocks,Stocks\EU\Sweden,Full,XM only
+XM,Elekta,EKTAB,Elekta AB (EKTAb.ST),Stocks,Stocks\EU\Sweden,Full,XM only
+XM,Ericsson,ERICB,Telefonaktiebolaget LM Ericsson (ERICb.ST),Stocks,Stocks\EU\Sweden,Full,XM only
+XM,Essity,ESSITYB,Essity AB  (ESSITYb.ST),Stocks,Stocks\EU\Sweden,Full,XM only
+XM,Fabege,FABG,Fabege AB (FABG.ST),Stocks,Stocks\EU\Sweden,Full,XM only
+XM,Getinge,GETIB,Getinge AB (GETIb.ST),Stocks,Stocks\EU\Sweden,Full,XM only
+XM,H&M,HMB,H & M Hennes & Mauritz AB (HMb.ST),Stocks,Stocks\EU\Sweden,Full,XM only
+XM,Hexagon,HEXAB,Hexagon AB (HEXAb.ST),Stocks,Stocks\EU\Sweden,Full,XM only
+XM,Holmen,HOLMB,Holmen AB (HOLMb.ST),Stocks,Stocks\EU\Sweden,Full,XM only
+XM,Hufvudstaden,HUFVA,Hufvudstaden AB (HUFVa.ST),Stocks,Stocks\EU\Sweden,Full,XM only
+XM,Husqvarna,HUSQB,Husqvarna AB (HUSQb.ST),Stocks,Stocks\EU\Sweden,Full,XM only
+XM,Industrivarden,INDUA,Industrivarden AB (INDUa.ST),Stocks,Stocks\EU\Sweden,Full,XM only
+XM,IntrumJustitia,INTRUM,Intrum AB (INTRUM.ST),Stocks,Stocks\EU\Sweden,Full,XM only
+XM,Investor,INVEB,Investor AB (INVEb.ST),Stocks,Stocks\EU\Sweden,Full,XM only
+XM,Kinnevik,KINVB,Kinnevik AB (KINVb.ST),Stocks,Stocks\EU\Sweden,Full,XM only
+XM,Loomis,LOOMIS,Loomis AB (LOOMIS.ST),Stocks,Stocks\EU\Sweden,Full,XM only
+XM,LundinEnergy,ORRON,Orron Energy AB (ORRON.ST),Stocks,Stocks\EU\Sweden,Full,XM only
+XM,Millicom,TIGOSDB,Millicom International Cellular SA (TIGOsdb.ST),Stocks,Stocks\EU\Sweden,Disabled,XM only
+XM,ModernTimes,MTGB,Modern Times Group MTG AB (MTGb.ST),Stocks,Stocks\EU\Sweden,Full,XM only
+XM,NCC,NCCB,NCC AB (NCCb.ST),Stocks,Stocks\EU\Sweden,Full,XM only
+XM,NordeaBank,NDASE,Nordea Bank Abp (NDASE.ST),Stocks,Stocks\EU\Sweden,Full,XM only
+XM,Peab,PEABB,Peab AB (PEABb.ST),Stocks,Stocks\EU\Sweden,Full,XM only
+XM,Ratos,RATOB,Ratos AB (RATOb.ST),Stocks,Stocks\EU\Sweden,Full,XM only
+XM,SCA,SCAB,Svenska Cellulosa SCA AB (SCAb.ST),Stocks,Stocks\EU\Sweden,Full,XM only
+XM,SEB,SEBA,Skandinaviska Enskilda Banken AB (SEBa.ST),Stocks,Stocks\EU\Sweden,Full,XM only
+XM,SKF,SKFB,AB SKF (SKFb.ST),Stocks,Stocks\EU\Sweden,Full,XM only
+XM,SSAB,SSABB,SSAB AB (SSABb.ST),Stocks,Stocks\EU\Sweden,Full,XM only
+XM,Sandvik,SAND,Sandvik AB (SAND.ST),Stocks,Stocks\EU\Sweden,Full,XM only
+XM,Securitas,SECUB,Securitas AB (SECUb.ST),Stocks,Stocks\EU\Sweden,Full,XM only
+XM,Skanska,SKAB,Skanska AB (SKAb.ST),Stocks,Stocks\EU\Sweden,Full,XM only
+XM,Sobi,SOBIV,Swedish Orphan Biovitrum AB (publ) (SOBIV.ST),Stocks,Stocks\EU\Sweden,Full,XM only
+XM,SvenskaHandelsbanken,SHBA,Svenska Handelsbanken AB (SHBa.ST),Stocks,Stocks\EU\Sweden,Full,XM only
+XM,Swedbank,SWEDA,Swedbank AB (SWEDa.ST),Stocks,Stocks\EU\Sweden,Full,XM only
+XM,Tele2,TEL2B,Tele2 AB (TEL2b.ST),Stocks,Stocks\EU\Sweden,Full,XM only
+XM,TeliaSonera,TELIA,Telia Company AB (TELIA.ST),Stocks,Stocks\EU\Sweden,Full,XM only
+XM,Trelleborg,TRELB,Trelleborg AB (TRELb.ST),Stocks,Stocks\EU\Sweden,Full,XM only
+XM,Volvo,VOLVB,Volvo AB (VOLVb.ST),Stocks,Stocks\EU\Sweden,Full,XM only
+XM,ABB,ABBN,Abb Ltd (ABBN.S),Stocks,Stocks\EU\Switzerland,Full,XM only
+XM,AMS,AMS,ams AG (AMS.S),Stocks,Stocks\EU\Switzerland,Full,XM only
+XM,Adecco,ADEN,Adecco Group AG (ADEN.S),Stocks,Stocks\EU\Switzerland,Full,XM only
+XM,BBBiotech,BION,BB Biotech AG (BION.S),Stocks,Stocks\EU\Switzerland,Full,XM only
+XM,Clariant,CLN,Clariant AG (CLN.S),Stocks,Stocks\EU\Switzerland,Full,XM only
+XM,DKSH,DKSH,DKSH Holding AG (DKSH.S),Stocks,Stocks\EU\Switzerland,Full,XM only
+XM,Dufry,AVOL,AVOLTA AG (AVOL.S),Stocks,Stocks\EU\Switzerland,Full,XM only
+XM,EMS,EMSN,Ems Chemie Holding AG (EMSN.S),Stocks,Stocks\EU\Switzerland,Full,XM only
+XM,GAM,GAMH,GAM Holding AG (GAMH.S),Stocks,Stocks\EU\Switzerland,Disabled,XM only
+XM,Givaudan,GIVN,Givaudan SA (GIVN.S),Stocks,Stocks\EU\Switzerland,Full,XM only
+XM,Holcim,HOLN,Holcim AG (HOLN.S),Stocks,Stocks\EU\Switzerland,Full,XM only
+XM,JuliusBaer,BAER,Julius Baer Gruppe AG (BAER.S),Stocks,Stocks\EU\Switzerland,Full,XM only
+XM,Kuehne&Nagel,KNIN,Kuehne und Nagel International AG (KNIN.S),Stocks,Stocks\EU\Switzerland,Full,XM only
+XM,Logitech,LOGN,Logitech International SA (LOGN.S),Stocks,Stocks\EU\Switzerland,Full,XM only
+XM,Lonza,LONN,Lonza Group AG (LONN.S),Stocks,Stocks\EU\Switzerland,Full,XM only
+XM,Nestle,NESN,Nestle SA (NESN.S),Stocks,Stocks\EU\Switzerland,Full,XM only
+XM,Novartis,NOVN,Novartis AG (NOVN.S),Stocks,Stocks\EU\Switzerland,Full,XM only
+XM,Oerlikon,OERL,OC Oerlikon Corporation AG Pfaeffikon (OERL.S),Stocks,Stocks\EU\Switzerland,Full,XM only
+XM,Richemont,CFR,Compagnie Financiere Richemont SA (CFR.S),Stocks,Stocks\EU\Switzerland,Full,XM only
+XM,Roche,ROPC,Roche Holding AG (ROPC.S),Stocks,Stocks\EU\Switzerland,Full,XM only
+XM,SGS,SGSN,SGS SA (SGSN.S),Stocks,Stocks\EU\Switzerland,Full,XM only
+XM,Sika,SIKA,Sika AG (SIKA.S),Stocks,Stocks\EU\Switzerland,Full,XM only
+XM,Sonova,SOON,Sonova Holding AG (SOON.S),Stocks,Stocks\EU\Switzerland,Full,XM only
+XM,Swatch,UHR,Swatch Group AG (UHR.S),Stocks,Stocks\EU\Switzerland,Full,XM only
+XM,SwissLife,SLHN,Swiss Life Holding AG (SLHN.S),Stocks,Stocks\EU\Switzerland,Full,XM only
+XM,SwissRe,SRENH,Swiss Re AG (SRENH.S),Stocks,Stocks\EU\Switzerland,Full,XM only
+XM,Swisscom,SCMN,Swisscom AG (SCMN.S),Stocks,Stocks\EU\Switzerland,Full,XM only
+XM,Temenos,TEMN,Temenos AG (TEMN.S),Stocks,Stocks\EU\Switzerland,Full,XM only
+XM,UBS,UBSG,UBS Group AG (UBSG.S),Stocks,Stocks\EU\Switzerland,Full,XM only
+XM,ZurichInsurance,ZURN,Zurich Insurance Group AG (ZURN.S),Stocks,Stocks\EU\Switzerland,Full,XM only
+XM,3iGroup,III,3i Group PLC (III.L),Stocks,Stocks\EU\UK,Full,XM only
+XM,Admiral,ADML,Admiral Group PLC (ADML.L),Stocks,Stocks\EU\UK,Full,XM only
+XM,AngloAmerican,AAL,Anglo American PLC (AAL.L),Stocks,Stocks\EU\UK,Full,XM only
+XM,Antofagasta,ANTO,Antofagasta PLC (ANTO.L),Stocks,Stocks\EU\UK,Full,XM only
+XM,Ashmore,ASHM,Ashmore Group PLC (ASHM.L),Stocks,Stocks\EU\UK,Full,XM only
+XM,Ashtead,AHT,Ashtead Group PLC (AHT.L),Stocks,Stocks\EU\UK,Disabled,XM only
+XM,AssociatedBritishFoods,ABF,Associated British Foods PLC (ABF.L),Stocks,Stocks\EU\UK,Full,XM only
+XM,Aviva,AV,Aviva PLC (AV.L),Stocks,Stocks\EU\UK,Full,XM only
+XM,BAESystems,BAES,BAE Systems PLC (BAES.L),Stocks,Stocks\EU\UK,Full,XM only
+XM,BATobacco,BATS,British American Tobacco PLC (BATS.L),Stocks,Stocks\EU\UK,Full,XM only
+XM,BHPGroup,BHPB,BHP Group Ltc (BHPB.L),Stocks,Stocks\EU\UK,Full,XM only
+XM,BP,BP,BP PLC (BP.L),Stocks,Stocks\EU\UK,Full,XM only
+XM,BTGroup,BT,BT Group PLC (BT.L),Stocks,Stocks\EU\UK,Full,XM only
+XM,Babcock,BAB,Babcock International Group PLC (BAB.L),Stocks,Stocks\EU\UK,Full,XM only
+XM,BalfourBeatty,BALF,Balfour Beatty PLC (BALF.L),Stocks,Stocks\EU\UK,Full,XM only
+XM,Barclays,BARC,Barclays PLC (BARC.L),Stocks,Stocks\EU\UK,Full,XM only
+XM,Barratt,BTRW,Barratt Redrow PLC (BTRW.L),Stocks,Stocks\EU\UK,Full,XM only
+XM,Beazley,BEZG,Beazley PLC (BEZG.L),Stocks,Stocks\EU\UK,Disabled,XM only
+XM,Bellway,BWY,Bellway PLC (BWY.L),Stocks,Stocks\EU\UK,Full,XM only
+XM,BerkeleyGroup,BKGH,Berkeley Group Holdings PLC (BKGH.L),Stocks,Stocks\EU\UK,Full,XM only
+XM,BritishLand,BLND,British Land Company PLC (BLND.L),Stocks,Stocks\EU\UK,Full,XM only
+XM,Britvic,BVIC,Britvic PLC (BVIC.L),Stocks,Stocks\EU\UK,Disabled,XM only
+XM,Bunzl,BNZL,Bunzl plc (BNZL.L),Stocks,Stocks\EU\UK,Full,XM only
+XM,Burberry,BRBY,Burberry Group PLC (BRBY.L),Stocks,Stocks\EU\UK,Full,XM only
+XM,CRH,CRH,CRH PLC (CRH.L),Stocks,Stocks\EU\UK,Disabled,XM only
+XM,CairnEnergy,CNE,Capricorn Energy PLC (CNE.L),Stocks,Stocks\EU\UK,Close only,XM only
+XM,Capita,CPI,Capita PLC (CPI.L),Stocks,Stocks\EU\UK,Close only,XM only
+XM,Capital&Counties,SHCS,Shaftesbury Capital REIT (SHCS.L),Stocks,Stocks\EU\UK,Full,XM only
+XM,Carnival,CCL,Carnival PLC (CCL.L),Stocks,Stocks\EU\UK,Disabled,XM only
+XM,Centamin,CEY,Centamin PLC (CEY.L),Stocks,Stocks\EU\UK,Disabled,XM only
+XM,Centrica,CNA,Centrica PLC (CNA.L),Stocks,Stocks\EU\UK,Full,XM only
+XM,CloseBrothers,CBRO,Close Brothers Group PLC (CBRO.L),Stocks,Stocks\EU\UK,Full,XM only
+XM,Compass,CPG,Compass Group PLC (CPG.L),Stocks,Stocks\EU\UK,Disabled,XM only
+XM,ConvaTec,CTEC,ConvaTec Group PLC (CTEC.L),Stocks,Stocks\EU\UK,Full,XM only
+XM,CrestNicholson,CRST,Crest Nicholson Holdings PLC (CRST.L),Stocks,Stocks\EU\UK,Full,XM only
+XM,Croda,CRDA,Croda International PLC (CRDA.L),Stocks,Stocks\EU\UK,Full,XM only
+XM,DCC,DCC,DCC PLC (DCC.L),Stocks,Stocks\EU\UK,Full,XM only
+XM,DerwentLondon,DLN,Derwent London PLC (DLN.L),Stocks,Stocks\EU\UK,Full,XM only
+XM,Diageo,DGE,Diageo PLC (DGE.L),Stocks,Stocks\EU\UK,Full,XM only
+XM,DirectLine,DLGD,Direct Line Insurance Group PLC (DLGD.L),Stocks,Stocks\EU\UK,Disabled,XM only
+XM,DixonsCarphone,CURY,Currys Plc (CURY.L),Stocks,Stocks\EU\UK,Full,XM only
+XM,Dominos,DOM,Domino's Pizza Group PLC (DOM.L),Stocks,Stocks\EU\UK,Full,XM only
+XM,Drax,DRX,Drax Group PLC (DRX.L),Stocks,Stocks\EU\UK,Full,XM only
+XM,Easyjet,EZJ,Easyjet PLC (EZJ.L),Stocks,Stocks\EU\UK,Close only,XM only
+XM,Electrocomponents,RS1R,RS Group PLC (RS1R.L),Stocks,Stocks\EU\UK,Full,XM only
+XM,Essentra,ESNT,Essentra PLC (ESNT.L),Stocks,Stocks\EU\UK,Close only,XM only
+XM,Experian,EXPN,Experian PLC (EXPN.L),Stocks,Stocks\EU\UK,Full,XM only
+XM,Ferguson,FERG,Ferguson PLC (FERG.L),Stocks,Stocks\EU\UK,Disabled,XM only
+XM,First,FGP,FirstGroup PLC (FGP.L),Stocks,Stocks\EU\UK,Full,XM only
+XM,FlutterEntertainment,FLTRF,Flutter Entertainment PLC (FLTRF.L),Stocks,Stocks\EU\UK,Disabled,XM only
+XM,FrasersGroup,FRAS,Frasers Group PLC (FRAS.L),Stocks,Stocks\EU\UK,Full,XM only
+XM,Fresnillo,FRES,Fresnillo PLC (FRES.L),Stocks,Stocks\EU\UK,Full,XM only
+XM,GSK,GSK,GlaxoSmithKline PLC (GSK.L),Stocks,Stocks\EU\UK,Full,XM only
+XM,Glencore,GLEN,Glencore PLC (GLEN.L),Stocks,Stocks\EU\UK,Full,XM only
+XM,GreatPortland,GPEG,Great Portland Estates REIT (GPEG.L),Stocks,Stocks\EU\UK,Full,XM only
+XM,Greencore,GNC,Greencore Group PLC (GNC.L),Stocks,Stocks\EU\UK,Full,XM only
+XM,Greggs,GRG,Greggs PLC (GRG.L),Stocks,Stocks\EU\UK,Full,XM only
+XM,HSBC,HSBA,HSBC Holdings PLC (HSBA.L),Stocks,Stocks\EU\UK,Full,XM only
+XM,Haleon,HLN,Haleon PLC (HLN.L),Stocks,Stocks\EU\UK,Full,XM only
+XM,Halma,HLMA,Halma PLC (HLMA.L),Stocks,Stocks\EU\UK,Full,XM only
+XM,Hargreaves,HRGV,Hargreaves Lansdown PLC (HRGV.L),Stocks,Stocks\EU\UK,Disabled,XM only
+XM,Hays,HAYS,Hays PLC (HAYS.L),Stocks,Stocks\EU\UK,Full,XM only
+XM,Hikma,HIK,Hikma Pharmaceuticals PLC (HIK.L),Stocks,Stocks\EU\UK,Full,XM only
+XM,Hiscox,HSX,Hiscox Ltd (HSX.L),Stocks,Stocks\EU\UK,Full,XM only
+XM,HowdenJoinery,HWDN,Howden Joinery Group PLC (HWDN.L),Stocks,Stocks\EU\UK,Full,XM only
+XM,IMI,IMI,IMI PLC (IMI.L),Stocks,Stocks\EU\UK,Full,XM only
+XM,ITV,ITV,ITV PLC (ITV.L),Stocks,Stocks\EU\UK,Full,XM only
+XM,ImperialBrands,IMB,Imperial Brands PLC (IMB.L),Stocks,Stocks\EU\UK,Full,XM only
+XM,Inchcape,INCH,Inchcape PLC (INCH.L),Stocks,Stocks\EU\UK,Full,XM only
+XM,Informa,INF,Informa PLC (INF.L),Stocks,Stocks\EU\UK,Full,XM only
+XM,InterContinental,IHG,InterContinental Hotels Group PLC (IHG.L),Stocks,Stocks\EU\UK,Disabled,XM only
+XM,IntermediateCapital,ICGIN,ICG  PLC (ICGIN.L),Stocks,Stocks\EU\UK,Full,XM only
+XM,Intertek,ITRK,Intertek Group PLC (ITRK.L),Stocks,Stocks\EU\UK,Full,XM only
+XM,Investec,INVP,Investec PLC (INVP.L),Stocks,Stocks\EU\UK,Full,XM only
+XM,JohnsonMatthey,JMAT,Johnson Matthey PLC (JMAT.L),Stocks,Stocks\EU\UK,Full,XM only
+XM,JupiterFund,JUP,Jupiter Fund Management PLC (JUP.L),Stocks,Stocks\EU\UK,Full,XM only
+XM,Kingfisher,KGF,Kingfisher PLC (KGF.L),Stocks,Stocks\EU\UK,Full,XM only
+XM,LSE,LSEG,London Stock Exchange Group PLC (LSEG.L),Stocks,Stocks\EU\UK,Full,XM only
+XM,Lancashire,LRE,Lancashire Holdings Ltd (LRE.L),Stocks,Stocks\EU\UK,Full,XM only
+XM,LandSecurities,LAND,Land Securities Group PLC (LAND.L),Stocks,Stocks\EU\UK,Full,XM only
+XM,Legal&Gen,LGEN,Legal & General Group PLC (LGEN.L),Stocks,Stocks\EU\UK,Full,XM only
+XM,Lloyds,LLOY,Lloyds Banking Group PLC (LLOY.L),Stocks,Stocks\EU\UK,Full,XM only
+XM,ManGroup,EMG,Man Group PLC (EMG.L),Stocks,Stocks\EU\UK,Full,XM only
+XM,Marks&Spen,MKS,Marks and Spencer Group PLC (MKS.L),Stocks,Stocks\EU\UK,Full,XM only
+XM,Marstons,MARS,Marston's PLC (MARS.L),Stocks,Stocks\EU\UK,Close only,XM only
+XM,Mitchells&Butlers,MAB,Mitchells & Butlers PLC (MAB.L),Stocks,Stocks\EU\UK,Full,XM only
+XM,Mondi,MNDI,Mondi PLC (MNDI.L),Stocks,Stocks\EU\UK,Full,XM only
+XM,Moneysupermarket,MONY,Moneysupermarket.Com Group PLC (MONY.L),Stocks,Stocks\EU\UK,Full,XM only
+XM,NatWest,NWG,NatWest Group PLC (NWG.L),Stocks,Stocks\EU\UK,Full,XM only
+XM,NationalExpress,MCG,Mobico Group PLC (MCG.L),Stocks,Stocks\EU\UK,Disabled,XM only
+XM,NationalGrid,NG,National Grid PLC (NG.L),Stocks,Stocks\EU\UK,Full,XM only
+XM,Next,NXT,Next PLC (NXT.L),Stocks,Stocks\EU\UK,Full,XM only
+XM,Ocado,OCDO,Ocado Group PLC (OCDO.L),Stocks,Stocks\EU\UK,Full,XM only
+XM,Pagegroup,PAGE,Michael Page PLC (PAGE.L),Stocks,Stocks\EU\UK,Full,XM only
+XM,Pearson,PSON,Pearson PLC (PSON.L),Stocks,Stocks\EU\UK,Full,XM only
+XM,Pennon,PNN,Pennon Group PLC (PNN.L),Stocks,Stocks\EU\UK,Full,XM only
+XM,Persimmon,PSN,Persimmon PLC (PSN.L),Stocks,Stocks\EU\UK,Full,XM only
+XM,Petrofac,PFC,Petrofac Ltd (PFC.L),Stocks,Stocks\EU\UK,Disabled,XM only
+XM,PetsatHome,PETSP,Pets at Home Group PLC (PETSP.L),Stocks,Stocks\EU\UK,Full,XM only
+XM,PhoenixHoldings,SDLF,Standard Life PLC (SDLF.L),Stocks,Stocks\EU\UK,Full,XM only
+XM,PolymetalInternational,POLYP,Polymetal International PLC (POLYP.L),Stocks,Stocks\EU\UK,Disabled,XM only
+XM,Provident,VANQ,Vanquis Banking Group PLC (VANQ.L),Stocks,Stocks\EU\UK,Close only,XM only
+XM,Prudential,PRU,Prudential PLC (PRU.L),Stocks,Stocks\EU\UK,Full,XM only
+XM,RITCapital,RCP,RIT Capital Partners PLC (RCP.L),Stocks,Stocks\EU\UK,Full,XM only
+XM,ReckittBenckiser,RKT,Reckitt Benckiser Group PLC (RKT.L),Stocks,Stocks\EU\UK,Full,XM only
+XM,Redrow,RDW,Redrow PLC (RDW.L),Stocks,Stocks\EU\UK,Disabled,XM only
+XM,Renishaw,RSW,Renishaw PLC (RSW.L),Stocks,Stocks\EU\UK,Full,XM only
+XM,Rentokil,RTO,Rentokil Initial PLC (RTO.L),Stocks,Stocks\EU\UK,Full,XM only
+XM,Rightmove,RMV,Rightmove PLC (RMV.L),Stocks,Stocks\EU\UK,Full,XM only
+XM,RioTinto,RIO,Rio Tinto PLC (RIO.L),Stocks,Stocks\EU\UK,Full,XM only
+XM,Rolls-Royce,RR,Rolls-Royce Holdings PLC (RR.L),Stocks,Stocks\EU\UK,Full,XM only
+XM,Rotork,ROR,Rotork PLC (ROR.L),Stocks,Stocks\EU\UK,Full,XM only
+XM,RoyalMail,IDSI,International Distributions Services PLC (IDSI.L),Stocks,Stocks\EU\UK,Disabled,XM only
+XM,SEGRO,SGRO,SEGRO PLC (SGRO.L),Stocks,Stocks\EU\UK,Full,XM only
+XM,SHELL,RDSB,Royal Dutch Shell PLC (RDSb.L),Stocks,Stocks\EU\UK,Disabled,XM only
+XM,SSE,SSE,SSE PLC (SSE.L),Stocks,Stocks\EU\UK,Full,XM only
+XM,Sage,SGE,Sage Group PLC (SGE.L),Stocks,Stocks\EU\UK,Full,XM only
+XM,Sainsbury,SBRY,J Sainsbury PLC (SBRY.L),Stocks,Stocks\EU\UK,Full,XM only
+XM,Savills,SVS,Savills PLC (SVS.L),Stocks,Stocks\EU\UK,Full,XM only
+XM,Schroders,SDR,Schroders PLC (SDR.L),Stocks,Stocks\EU\UK,Disabled,XM only
+XM,ScottishMortgage,SMT,Scottish Mortgage Investment Trust PLC (SMT.L),Stocks,Stocks\EU\UK,Full,XM only
+XM,Serco,SRP,Serco Group PLC (SRP.L),Stocks,Stocks\EU\UK,Full,XM only
+XM,SevernTrent,SVT,Severn Trent PLC (SVT.L),Stocks,Stocks\EU\UK,Full,XM only
+XM,Shaftesbury,SHB,Shaftesbury PLC (SHB.L),Stocks,Stocks\EU\UK,Disabled,XM only
+XM,Smith,SMDS,DS Smith PLC (SMDS.L),Stocks,Stocks\EU\UK,Disabled,XM only
+XM,Smith&Nephew,SN,Smith & Nephew PLC (SN.L),Stocks,Stocks\EU\UK,Full,XM only
+XM,SmithsGroup,SMIN,Smiths Group PLC (SMIN.L),Stocks,Stocks\EU\UK,Full,XM only
+XM,SmurfitKappa,SWR,Smurfit Westrock (SWR.L),Stocks,Stocks\EU\UK,Disabled,XM only
+XM,Spectris,SXS,Spectris PLC (SXS.L),Stocks,Stocks\EU\UK,Disabled,XM only
+XM,SpiraxSarco,SPX,Spirax-Sarco Engineering PLC (SPX.L),Stocks,Stocks\EU\UK,Full,XM only
+XM,StJames,SJP,St. James's Place PLC (SJP.L),Stocks,Stocks\EU\UK,Full,XM only
+XM,StandardLife,ABDN,Abrdn PLC (ABDN.L),Stocks,Stocks\EU\UK,Full,XM only
+XM,StdCharter,STAN,Standard Chartered PLC (STAN.L),Stocks,Stocks\EU\UK,Full,XM only
+XM,Tate&Lyle,TATE,Tate & Lyle PLC (TATE.L),Stocks,Stocks\EU\UK,Close only,XM only
+XM,TaylorWimpey,TW,Taylor Wimpey PLC (TW.L),Stocks,Stocks\EU\UK,Full,XM only
+XM,Tesco,TSCO,Tesco PLC (TSCO.L),Stocks,Stocks\EU\UK,Full,XM only
+XM,TravisPerkins,TPK,Travis Perkins PLC (TPK.L),Stocks,Stocks\EU\UK,Full,XM only
+XM,TullowOil,TLW,Tullow Oil PLC (TLW.L),Stocks,Stocks\EU\UK,Close only,XM only
+XM,Unilever,ULVR,Unilever PLC (ULVR.L),Stocks,Stocks\EU\UK,Full,XM only
+XM,UnitedUtilities,UU,United Utilities Group PLC (UU.L),Stocks,Stocks\EU\UK,Full,XM only
+XM,Victrex,VCTX,Victrex PLC (VCTX.L),Stocks,Stocks\EU\UK,Full,XM only
+XM,VistryGroup,VTYV,Vistry Group PLC (VTYV.L),Stocks,Stocks\EU\UK,Full,XM only
+XM,Vodafone,VOD,Vodafone Group PLC (VOD.L),Stocks,Stocks\EU\UK,Full,XM only
+XM,WHSmith,SMWH,WH Smith PLC (SMWH.L),Stocks,Stocks\EU\UK,Full,XM only
+XM,WPP,WPP,WPP PLC (WPP.L),Stocks,Stocks\EU\UK,Full,XM only
+XM,Weir,WEIR,Weir Group PLC (WEIR.L),Stocks,Stocks\EU\UK,Full,XM only
+XM,Whitbread,WTB,Whitbread PLC (WTB.L),Stocks,Stocks\EU\UK,Full,XM only
+XM,Wood,WG,John Wood Group PLC (WG.L),Stocks,Stocks\EU\UK,Disabled,XM only
+XM,3DSystems,DDD,3D Systems Corp (DDD.N),Stocks,Stocks\US,Full,XM only
+XM,3MCo,MMM,3M Co (MMM.N),Stocks,Stocks\US,Full,Both
+XM,ACADIA,ACAD,ACADIA Pharmaceuticals Inc (ACAD.OQ),Stocks,Stocks\US,Full,XM only
+XM,AGNC,AGNC,AGNC Investment Corp (AGNC.OQ),Stocks,Stocks\US,Full,XM only
+XM,AIG,AIG,American International Group Inc (AIG.N),Stocks,Stocks\US,Full,XM only
+XM,AMC,AMCX,AMC Networks Inc (AMCX.OQ),Stocks,Stocks\US,Full,XM only
+XM,AMETEK,AME,AMETEK Inc (AME.N),Stocks,Stocks\US,Full,XM only
+XM,AMEX,AXP,American Express Co (AXP.N),Stocks,Stocks\US,Full,XM only
+XM,ANSYS,ANSS,ANSYS Inc (ANSS.OQ),Stocks,Stocks\US,Disabled,XM only
+XM,AOSmith,AOS,A. O. Smith Corp (AOS.N),Stocks,Stocks\US,Full,XM only
+XM,AT&T,T,AT&T Inc (T.N),Stocks,Stocks\US,Full,Both
+XM,AbbVie,ABBV,AbbVie Inc (ABBV.N),Stocks,Stocks\US,Full,Both
+XM,Abbott,ABT,Abbott Laboratories (ABT.N),Stocks,Stocks\US,Full,Both
+XM,AbercFitch,ANF,Abercrombie & Fitch Co (ANF.N),Stocks,Stocks\US,Full,XM only
+XM,Accelerant Holding,ARX,Accelerant Holding (ARX.N),Stocks,Stocks\US,Close only,XM only
+XM,Accenture,ACN,Accenture PLC (ACN.N),Stocks,Stocks\US,Full,XM only
+XM,Activision,ATVI,Activision Blizzard Inc (ATVI.OQ),Stocks,Stocks\US,Disabled,XM only
+XM,Adobe,ADBE,Adobe Inc (ADBE.OQ),Stocks,Stocks\US,Full,Both
+XM,AdvMicroDev,AMD,Advanced Micro Devices Inc (AMD.OQ),Stocks,Stocks\US,Full,Both
+XM,AdvanceAutoParts,AAP,Advance Auto Parts Inc (AAP.N),Stocks,Stocks\US,Full,XM only
+XM,Aes,AES,AES Corp (AES.N),Stocks,Stocks\US,Full,XM only
+XM,Aflac,AFL,Aflac Inc (AFL.N),Stocks,Stocks\US,Full,XM only
+XM,Agilent,A,Agilent Technologies Inc (A.N),Stocks,Stocks\US,Full,XM only
+XM,AirProductsAndChemicals,APD,Air Products and Chemicals Inc (APD.N),Stocks,Stocks\US,Full,XM only
+XM,Airbnb,ABNB,Airbnb Inc (ABNB.O),Stocks,Stocks\US,Full,XM only
+XM,Akamai,AKAM,Akamai Technologies Inc (AKAM.OQ),Stocks,Stocks\US,Full,XM only
+XM,AlaskaAir,ALK,Alaska Air Group Inc (ALK.N),Stocks,Stocks\US,Full,XM only
+XM,Albemarle,ALB,Albemarle Corp (ALB.N),Stocks,Stocks\US,Full,XM only
+XM,Alcoa,AA,Alcoa Corp (AA.N),Stocks,Stocks\US,Full,XM only
+XM,Alibaba,BABA,Alibaba Group Holding Ltd (BABA.K),Stocks,Stocks\US,Full,Both
+XM,AlignTechnology,ALGN,Align Technology Inc (ALGN.OQ),Stocks,Stocks\US,Full,XM only
+XM,Allegion,ALLE,Allegion PLC (ALLE.N),Stocks,Stocks\US,Full,XM only
+XM,Alliance,BFH,Bread Financial Holdings Inc (BFH.N),Stocks,Stocks\US,Full,XM only
+XM,Alliant,LNT,Alliant Energy Corp (LNT.OQ),Stocks,Stocks\US,Full,XM only
+XM,Allscripts,MDRX,Veradigm Inc (MDRX.OQ),Stocks,Stocks\US,Disabled,XM only
+XM,Allstate,ALL,Allstate Corp (ALL.N),Stocks,Stocks\US,Full,XM only
+XM,AllyFinancial,ALLY,Ally Financial Inc (ALLY.N),Stocks,Stocks\US,Full,XM only
+XM,Altria,MO,Altria Group Inc (MO.N),Stocks,Stocks\US,Full,Both
+XM,Amazon,AMZN,Amazon.com Inc (AMZN.OQ),Stocks,Stocks\US,Full,Both
+XM,Ameren,AEE,Ameren Corp (AEE.N),Stocks,Stocks\US,Full,XM only
+XM,America Movil,AMX,America Movil SAB de CV (AMX.N),Stocks,Stocks\US,Full,XM only
+XM,AmericanAirlines,AAL,American Airlines Group Inc (AAL.OQ),Stocks,Stocks\US,Full,XM only
+XM,AmericanEagle,AEO,American Eagle Outfitters Inc (AEO.N),Stocks,Stocks\US,Full,XM only
+XM,AmericanElectric,AEP,American Electric Power Company Inc (AEP.OQ),Stocks,Stocks\US,Full,XM only
+XM,AmericanTower,AMT,American Tower Corp (AMT.N),Stocks,Stocks\US,Full,Both
+XM,AmericanWaterWorks,AWK,American Water Works Company Inc (AWK.N),Stocks,Stocks\US,Full,XM only
+XM,Ameriprise,AMP,Ameriprise Financial Inc (AMP.N),Stocks,Stocks\US,Full,XM only
+XM,AmerisourceBergen,COR,Cencora Inc (COR.N),Stocks,Stocks\US,Full,XM only
+XM,Amgen,AMGN,Amgen Inc (AMGN.OQ),Stocks,Stocks\US,Full,Both
+XM,Amphenol,APH,Amphenol Corp (APH.N),Stocks,Stocks\US,Full,XM only
+XM,AnalogDevices,ADI,Analog Devices Inc (ADI.OQ),Stocks,Stocks\US,Full,XM only
+XM,AnnalyCapital,NLY,Annaly Capital Management Inc (NLY.N),Stocks,Stocks\US,Full,XM only
+XM,AnteroResources,AR,Antero Resources Corp (AR.N),Stocks,Stocks\US,Full,XM only
+XM,Anthem,ELV,Elevance Health Inc (ELV.N),Stocks,Stocks\US,Full,XM only
+XM,Aon,AON,Aon PLC (AON.N),Stocks,Stocks\US,Full,XM only
+XM,Apache,APA,APA Corp (APA.OQ),Stocks,Stocks\US,Full,XM only
+XM,Apple,AAPL,Apple Inc (AAPL.OQ),Stocks,Stocks\US,Full,Both
+XM,AppliedMaterials,AMAT,Applied Materials Inc (AMAT.OQ),Stocks,Stocks\US,Full,XM only
+XM,Applovin,APP,Applovin Corp (APP.O),Stocks,Stocks\US,Full,XM only
+XM,Aptiv,APTV,Aptiv PLC (APTV.N),Stocks,Stocks\US,Full,XM only
+XM,Arch Capital,ACGL,Arch Capital Group Ltd (ACGL.OQ),Stocks,Stocks\US,Full,XM only
+XM,ArcherDaniels,ADM,Archer Daniels Midland Co (ADM.N),Stocks,Stocks\US,Full,XM only
+XM,AresCapital,ARCC,Ares Capital Corp (ARCC.OQ),Stocks,Stocks\US,Full,XM only
+XM,AresManagement,ARES,Ares Management Corp (ARES.N),Stocks,Stocks\US,Full,XM only
+XM,Arista,ANET,Arista Networks Inc (ANET.N),Stocks,Stocks\US,Full,XM only
+XM,Arm Holdings,ARM,Arm Holdings PLC (ARM.OQ),Stocks,Stocks\US,Full,XM only
+XM,ArthurJGallagher,AJG,Arthur J Gallagher & Co (AJG.N),Stocks,Stocks\US,Full,XM only
+XM,Assurant,AIZ,Assurant Inc (AIZ.N),Stocks,Stocks\US,Full,XM only
+XM,Atlassian,TEAM,Atlassian Corporation PLC (TEAM.OQ),Stocks,Stocks\US,Full,XM only
+XM,AtmosEnergy,ATO,Atmos Energy Corp (ATO.N),Stocks,Stocks\US,Full,XM only
+XM,Autodesk,ADSK,Autodesk Inc (ADSK.OQ),Stocks,Stocks\US,Full,XM only
+XM,AutomaticData,ADP,Automatic Data Processing Inc (ADP.OQ),Stocks,Stocks\US,Full,Both
+XM,Autozone,AZO,Autozone Inc (AZO.N),Stocks,Stocks\US,Full,XM only
+XM,Avalonbay,AVB,Avalonbay Communities Inc (AVB.N),Stocks,Stocks\US,Disabled,XM only
+XM,Avangrid,AGR,Avangrid Inc (AGR.N),Stocks,Stocks\US,Close only,XM only
+XM,Avantor,AVTR,Avantor Inc (AVTR.N),Stocks,Stocks\US,Full,XM only
+XM,AveryDennison,AVY,Avery Dennison Corp (AVY.N),Stocks,Stocks\US,Full,XM only
+XM,AvisBudget,CAR,Avis Budget Group Inc (CAR.OQ),Stocks,Stocks\US,Full,XM only
+XM,Baidu,BIDU,Baidu Inc (BIDU.OQ),Stocks,Stocks\US,Full,Both
+XM,BakerHughes,BKR,Baker Hughes Co (BKR.OQ),Stocks,Stocks\US,Full,XM only
+XM,BallCorp,BALL,Ball Corp (BALL.N),Stocks,Stocks\US,Full,XM only
+XM,Baxter,BAX,Baxter International Inc (BAX.N),Stocks,Stocks\US,Full,XM only
+XM,BectonDickinson,BDX,Becton Dickinson and Co (BDX.N),Stocks,Stocks\US,Full,XM only
+XM,BerkshireHathaway,BRKB,Berkshire Hathaway Inc (BRKb.N),Stocks,Stocks\US,Full,XM only
+XM,BestBuy,BBY,Best Buy Co Inc (BBY.N),Stocks,Stocks\US,Full,XM only
+XM,Beta Technologies,BETA,Beta Technologies Inc (BETA.N),Stocks,Stocks\US,Full,XM only
+XM,BeyondMeat,BYND,Beyond Meat Inc (BYND.OQ),Stocks,Stocks\US,Full,XM only
+XM,Bilibili,BILI,Bilibili Inc (BILI.O),Stocks,Stocks\US,Full,Both
+XM,Bill,BILL,Bill.com Holdings Inc (BILL.N),Stocks,Stocks\US,Full,XM only
+XM,BioNTech,BNTX,BioNTech SE (BNTX.O),Stocks,Stocks\US,Full,XM only
+XM,Biogen,BIIB,Biogen Inc (BIIB.OQ),Stocks,Stocks\US,Full,Both
+XM,Biomarin,BMRN,Biomarin Pharmaceutical Inc (BMRN.OQ),Stocks,Stocks\US,Full,XM only
+XM,BitGo,BTGO,BitGo Holdings Inc (BTGO.N),Stocks,Stocks\US,Full,XM only
+XM,Black&Decker,SWK,Stanley Black & Decker Inc (SWK.N),Stocks,Stocks\US,Full,XM only
+XM,Blackberry,BB,BlackBerry Ltd (BB.N),Stocks,Stocks\US,Full,XM only
+XM,Blackrock,BLK,BlackRock Inc (BLK.N),Stocks,Stocks\US,Full,XM only
+XM,Blackstone,BX,Blackstone Group Inc (BX.N),Stocks,Stocks\US,Full,XM only
+XM,Boeing,BA,Boeing Co (BA.N),Stocks,Stocks\US,Full,Both
+XM,BofAmerica,BAC,Bank of America Corp (BAC.N),Stocks,Stocks\US,Full,Both
+XM,BofNewYork,BNY,Bank of New York Mellon Corp (BNY.N),Stocks,Stocks\US,Full,XM only
+XM,Booking,BKNG,Booking Holdings Inc (BKNG.OQ),Stocks,Stocks\US,Full,XM only
+XM,BorgWarner,BWA,BorgWarner Inc (BWA.N),Stocks,Stocks\US,Full,XM only
+XM,BostonProperties,BXP,BXP (BXP.N),Stocks,Stocks\US,Full,XM only
+XM,BostonScientific,BSX,Boston Scientific Corp (BSX.N),Stocks,Stocks\US,Full,XM only
+XM,BristolMyer,BMY,Bristol-Myers Squibb Co (BMY.N),Stocks,Stocks\US,Full,Both
+XM,Broadcom,AVGO,Broadcom Inc (AVGO.OQ),Stocks,Stocks\US,Full,Both
+XM,Broadridge,BR,Broadridge Financial Solutions Inc (BR.N),Stocks,Stocks\US,Full,XM only
+XM,Brookdale,BKD,Brookdale Senior Living Inc (BKD.N),Stocks,Stocks\US,Full,XM only
+XM,Brown-Forman,BFB,Brown-Forman Corp (BFb.N),Stocks,Stocks\US,Full,XM only
+XM,Buenaventura,BVN,Compania de Minas Buenaventura SAA (BVN.N),Stocks,Stocks\US,Full,XM only
+XM,Bumble,BMBL,Bumble Inc (BMBL.O),Stocks,Stocks\US,Close only,XM only
+XM,CBRE,CBRE,CBRE Group Inc (CBRE.N),Stocks,Stocks\US,Full,XM only
+XM,CDW,CDW,CDW Corp (CDW.OQ),Stocks,Stocks\US,Full,XM only
+XM,CFIndustries,CF,CF Industries Holdings Inc (CF.N),Stocks,Stocks\US,Full,XM only
+XM,CHRobinson,CHRW,C.H. Robinson Worldwide Inc (CHRW.OQ),Stocks,Stocks\US,Full,XM only
+XM,CIENA,CIEN,Ciena Corp (CIEN.N),Stocks,Stocks\US,Full,XM only
+XM,CME,CME,CME Group Inc (CME.OQ),Stocks,Stocks\US,Full,Both
+XM,CMS,CMS,CMS Energy Corp (CMS.N),Stocks,Stocks\US,Full,XM only
+XM,CNHIndustrial,CNH,CNH Industrial NV (CNH.N),Stocks,Stocks\US,Full,XM only
+XM,CNX,CNX,CNX Resources Corp (CNX.N),Stocks,Stocks\US,Full,XM only
+XM,CSX,CSX,CSX Corp (CSX.OQ),Stocks,Stocks\US,Full,Both
+XM,CVS,CVS,CVS Health Corp (CVS.N),Stocks,Stocks\US,Full,Both
+XM,CabotOil&Gas,CTRA,Coterra Energy Inc (CTRA.N),Stocks,Stocks\US,Disabled,XM only
+XM,Cadence,CDNS,Cadence Design Systems Inc (CDNS.OQ),Stocks,Stocks\US,Full,XM only
+XM,Campbell,CPB,Campbell Soup Co (CPB.OQ),Stocks,Stocks\US,Full,XM only
+XM,CapitalOne,COF,Capital One Financial Corp (COF.N),Stocks,Stocks\US,Full,XM only
+XM,CapriHoldings,CPRI,Capri Holdings Ltd (CPRI.N),Stocks,Stocks\US,Full,XM only
+XM,CaraTherapeutics,CARA,Cara Therapeutics Inc (CARA.O),Stocks,Stocks\US,Disabled,XM only
+XM,Cardinal,CAH,Cardinal Health Inc (CAH.N),Stocks,Stocks\US,Full,XM only
+XM,Carmax,KMX,Carmax Inc (KMX.N),Stocks,Stocks\US,Full,XM only
+XM,Carrier,CARR,Carrier Global Corp (CARR.N),Stocks,Stocks\US,Full,XM only
+XM,Catalent,CTLT,Catalent Inc (CTLT.N),Stocks,Stocks\US,Close only,XM only
+XM,Caterpillar,CAT,Caterpillar Inc (CAT.N),Stocks,Stocks\US,Full,XM only
+XM,Cboe,CBOE,Cboe Global Markets Inc (CBOE.Z),Stocks,Stocks\US,Full,XM only
+XM,Celanese,CE,Celanese Corp (CE.N),Stocks,Stocks\US,Full,XM only
+XM,Cemex,CX,Cemex SAB de CV (CX.N),Stocks,Stocks\US,Full,XM only
+XM,CenovusEnergy,CVE,Cenovus Energy Inc (CVE.TO),Stocks,Stocks\US,Full,XM only
+XM,Centene,CNC,Centene Corp (CNC.N),Stocks,Stocks\US,Full,XM only
+XM,CenterPoint,CNP,CenterPoint Energy Inc (CNP.N),Stocks,Stocks\US,Full,XM only
+XM,CenturyAluminum,CENX,Century Aluminum Co (CENX.OQ),Stocks,Stocks\US,Full,XM only
+XM,Cerebras,CBRS,Cerebras Systems Inc (CBRS.OQ),Stocks,Stocks\US,Full,XM only
+XM,CharlesSchwab,SCHW,Charles Schwab Corp (SCHW.N),Stocks,Stocks\US,Full,XM only
+XM,Charter,CHTR,Charter Communications Inc (CHTR.OQ),Stocks,Stocks\US,Full,Both
+XM,CheckPoint,CHKP,Check Point Software Technologies Ltd (CHKP.OQ),Stocks,Stocks\US,Full,XM only
+XM,Cheniere,LNG,Cheniere Energy Inc (LNG.A),Stocks,Stocks\US,Full,XM only
+XM,Chesapeake,EXE,Expand Energy Corp (EXE.OQ),Stocks,Stocks\US,Full,XM only
+XM,Chevron,CVX,Chevron Corp (CVX.N),Stocks,Stocks\US,Full,XM only
+XM,Chewy,CHWY,Chewy Inc (CHWY.N),Stocks,Stocks\US,Full,XM only
+XM,Chipotle,CMG,Chipotle Mexican Grill Inc (CMG.N),Stocks,Stocks\US,Full,XM only
+XM,Chubb,CB,Chubb Ltd (CB.N),Stocks,Stocks\US,Full,XM only
+XM,Church&Dwight,CHD,Church & Dwight Co Inc (CHD.N),Stocks,Stocks\US,Full,XM only
+XM,Cigna,CI,Cigna Corp (CI.N),Stocks,Stocks\US,Full,XM only
+XM,CincinnatiFinancial,CINF,Cincinnati Financial Corp (CINF.OQ),Stocks,Stocks\US,Full,XM only
+XM,Cintas,CTAS,Cintas Corp (CTAS.OQ),Stocks,Stocks\US,Full,XM only
+XM,Cisco,CSCO,Cisco Systems Inc (CSCO.OQ),Stocks,Stocks\US,Full,Both
+XM,Citigroup,C,Citigroup Inc (C.N),Stocks,Stocks\US,Full,Both
+XM,CitizensFinancial,CFG,Citizens Financial Group Inc (CFG.N),Stocks,Stocks\US,Full,XM only
+XM,Clorox,CLX,Clorox Co (CLX.N),Stocks,Stocks\US,Full,XM only
+XM,Cloudflare,NET,Cloudflare Inc (NET.N),Stocks,Stocks\US,Full,XM only
+XM,CoStar,CSGP,CoStar Group Inc (CSGP.OQ),Stocks,Stocks\US,Full,XM only
+XM,Coca-Cola,KO,Coca-Cola Co (KO.N),Stocks,Stocks\US,Full,Both
+XM,Cognex,CGNX,Cognex Corp (CGNX.OQ),Stocks,Stocks\US,Full,XM only
+XM,Cognizant,CTSH,Cognizant Technology Solutions Corp (CTSH.OQ),Stocks,Stocks\US,Full,XM only
+XM,Coinbase,COIN,Coinbase Global Inc (COIN.O),Stocks,Stocks\US,Full,XM only
+XM,Colgate-Palmolive,CL,Colgate-Palmolive Co (CL.N),Stocks,Stocks\US,Full,XM only
+XM,Comcast,CMCSA,Comcast Corp (CMCSA.OQ),Stocks,Stocks\US,Full,Both
+XM,Comerica,CMA,Comerica Inc (CMA.N),Stocks,Stocks\US,Disabled,XM only
+XM,Conagra,CAG,Conagra Brands Inc (CAG.N),Stocks,Stocks\US,Full,XM only
+XM,ConocoPhil,COP,ConocoPhillips (COP.N),Stocks,Stocks\US,Full,XM only
+XM,ConsolidatedEdison,ED,Consolidated Edison Inc (ED.N),Stocks,Stocks\US,Full,XM only
+XM,Constellation,STZ,Constellation Brands Inc (STZ.N),Stocks,Stocks\US,Full,XM only
+XM,Cooper,COO,Cooper Companies Inc (COO.N),Stocks,Stocks\US,Full,XM only
+XM,Copart,CPRT,Copart Inc (CPRT.OQ),Stocks,Stocks\US,Full,XM only
+XM,Corning,GLW,Corning Inc (GLW.N),Stocks,Stocks\US,Full,XM only
+XM,Corteva,CTVA,Corteva Inc (CTVA.N),Stocks,Stocks\US,Full,XM only
+XM,Costco,COST,Costco Wholesale Corp (COST.OQ),Stocks,Stocks\US,Full,Both
+XM,Coty,COTY,Coty Inc (COTY.N),Stocks,Stocks\US,Full,XM only
+XM,Credicorp,BAP,Credicorp Ltd (BAP.N),Stocks,Stocks\US,Full,XM only
+XM,Crowdstrike,CRWD,Crowdstrike Holdings Inc (CRWD.OQ),Stocks,Stocks\US,Full,XM only
+XM,Crown,CCK,Crown Holdings Inc (CCK.N),Stocks,Stocks\US,Full,XM only
+XM,CrownCastle,CCI,Crown Castle Inc (CCI.N),Stocks,Stocks\US,Full,XM only
+XM,Cummins,CMI,Cummins Inc (CMI.N),Stocks,Stocks\US,Full,XM only
+XM,DISH,DISH,DISH Network Corp (DISH.OQ),Stocks,Stocks\US,Disabled,XM only
+XM,DTE,DTE,DTE Energy Co (DTE.N),Stocks,Stocks\US,Full,XM only
+XM,DXC,DXC,DXC Technology Co (DXC.N),Stocks,Stocks\US,Full,XM only
+XM,DaVita,DVA,DaVita Inc (DVA.N),Stocks,Stocks\US,Full,XM only
+XM,Danaher,DHR,Danaher Corp (DHR.N),Stocks,Stocks\US,Full,XM only
+XM,DardenRestaurants,DRI,Darden Restaurants Inc (DRI.N),Stocks,Stocks\US,Full,XM only
+XM,Datadog,DDOG,Datadog Inc (DDOG.OQ),Stocks,Stocks\US,Full,XM only
+XM,Deere,DE,Deere & Co (DE.N),Stocks,Stocks\US,Full,XM only
+XM,Dell,DELL,Dell Technologies Inc (DELL.N),Stocks,Stocks\US,Full,XM only
+XM,Delta,DAL,Delta Air Lines Inc (DAL.N),Stocks,Stocks\US,Full,XM only
+XM,DentsplySirona,XRAY,Dentsply Sirona Inc (XRAY.OQ),Stocks,Stocks\US,Full,XM only
+XM,Devon,DVN,Devon Energy Corp (DVN.N),Stocks,Stocks\US,Full,XM only
+XM,DexCom,DXCM,DexCom Inc (DXCM.OQ),Stocks,Stocks\US,Full,XM only
+XM,Diamondback,FANG,Diamondback Energy Inc (FANG.OQ),Stocks,Stocks\US,Full,XM only
+XM,DicksSporting,DKS,Dick's Sporting Goods Inc (DKS.N),Stocks,Stocks\US,Full,XM only
+XM,Digital Realty,DLR,Digital Realty Trust Inc (DLR.N),Stocks,Stocks\US,Full,XM only
+XM,DiscoverFinancial,DFS,Discover Financial Services (DFS.N),Stocks,Stocks\US,Disabled,XM only
+XM,Discovery,WBD,Warner Bros Discovery Inc (WBD.OQ),Stocks,Stocks\US,Disabled,XM only
+XM,Disney,DIS,Walt Disney Co (DIS.N),Stocks,Stocks\US,Full,XM only
+XM,DollarGeneral,DG,Dollar General Corp (DG.N),Stocks,Stocks\US,Full,XM only
+XM,DollarTree,DLTR,Dollar Tree Inc (DLTR.OQ),Stocks,Stocks\US,Full,XM only
+XM,Dominion,D,Dominion Energy Inc (D.N),Stocks,Stocks\US,Full,XM only
+XM,DoorDash,DASH,DoorDash Inc (DASH.K),Stocks,Stocks\US,Full,XM only
+XM,Dover,DOV,Dover Corp (DOV.N),Stocks,Stocks\US,Full,XM only
+XM,Dow,DOW,Dow Inc (DOW.N),Stocks,Stocks\US,Full,XM only
+XM,Dr Reddys,RDY,Dr Reddy's Laboratories Ltd (RDY.N),Stocks,Stocks\US,Full,XM only
+XM,DraftKings,DKNG,DraftKings Inc (DKNG.OQ),Stocks,Stocks\US,Full,XM only
+XM,Dropbox,DBX,Dropbox Inc (DBX.OQ),Stocks,Stocks\US,Full,XM only
+XM,DuPont,DD,DuPont de Nemours Inc (DD.N),Stocks,Stocks\US,Full,XM only
+XM,Duke,DUK,Duke Energy Corp (DUK.N),Stocks,Stocks\US,Full,XM only
+XM,EOGResources,EOG,EOG Resources Inc (EOG.N),Stocks,Stocks\US,Full,XM only
+XM,EQT,EQT,EQT Corp (EQT.N),Stocks,Stocks\US,Full,XM only
+XM,ETSY,ETSY,ETSY Inc (ETSY.N),Stocks,Stocks\US,Full,XM only
+XM,EXACT,EXAS,Exact Sciences Corp (EXAS.O),Stocks,Stocks\US,Disabled,XM only
+XM,EastmanChemical,EMN,Eastman Chemical Co (EMN.N),Stocks,Stocks\US,Full,XM only
+XM,Eaton,ETN,Eaton Corporation PLC (ETN.N),Stocks,Stocks\US,Full,XM only
+XM,Ebay,EBAY,eBay Inc (EBAY.OQ),Stocks,Stocks\US,Full,Both
+XM,Ecolab,ECL,Ecolab Inc (ECL.N),Stocks,Stocks\US,Full,XM only
+XM,Ecopetrol,EC,Ecopetrol SA (EC.N),Stocks,Stocks\US,Full,XM only
+XM,Edison,EIX,Edison International (EIX.N),Stocks,Stocks\US,Full,XM only
+XM,Edwards,EW,Edwards Lifesciences Corp (EW.N),Stocks,Stocks\US,Full,XM only
+XM,ElectronicArts,EA,Electronic Arts Inc (EA.OQ),Stocks,Stocks\US,Disabled,XM only
+XM,EliLilly,LLY,Eli Lilly and Co (LLY.N),Stocks,Stocks\US,Full,Both
+XM,Emerson,EMR,Emerson Electric Co (EMR.N),Stocks,Stocks\US,Full,XM only
+XM,EnergyTransfer,ET,Energy Transfer LP (ET.TXS),Stocks,Stocks\US,Full,XM only
+XM,Enphase,ENPH,Enphase Energy Inc (ENPH.OQ),Stocks,Stocks\US,Full,XM only
+XM,Entergy,ETR,Entergy Corp (ETR.N),Stocks,Stocks\US,Full,XM only
+XM,EnterpriseProducts,EPD,Enterprise Products Partners LP (EPD.N),Stocks,Stocks\US,Full,XM only
+XM,Epam,EPAM,Epam Systems Inc (EPAM.N),Stocks,Stocks\US,Full,XM only
+XM,Equifax,EFX,Equifax Inc (EFX.N),Stocks,Stocks\US,Full,XM only
+XM,Equinix,EQIX,Equinix Inc (EQIX.OQ),Stocks,Stocks\US,Full,Both
+XM,EquipmentShare,EQPT,EquipmentShare.com Inc (EQPT.OQ),Stocks,Stocks\US,Full,XM only
+XM,EquityResidential,VMRK,Vivmark Residential (VMRK.N),Stocks,Stocks\US,Full,XM only
+XM,EssexProperty,ESS,Essex Property Trust Inc (ESS.N),Stocks,Stocks\US,Full,XM only
+XM,EsteeLauder,EL,Estee Lauder Companies Inc (EL.N),Stocks,Stocks\US,Full,XM only
+XM,Ethos,LIFE,Ethos Technologies Inc (LIFE.OQ),Stocks,Stocks\US,Full,XM only
+XM,EverestRe,EG,Everest Group Ltd (EG.N),Stocks,Stocks\US,Full,XM only
+XM,Evergy,EVRG,Evergy Inc (EVRG.N),Stocks,Stocks\US,Full,XM only
+XM,Eversource,ES,Eversource Energy (ES.N),Stocks,Stocks\US,Full,XM only
+XM,Exelon,EXC,Exelon Corp (EXC.OQ),Stocks,Stocks\US,Full,XM only
+XM,Expedia,EXPE,Expedia Group Inc (EXPE.OQ),Stocks,Stocks\US,Full,XM only
+XM,Expeditors,EXPD,Expeditors International of Washington Inc (EXPD.OQ),Stocks,Stocks\US,Full,XM only
+XM,ExtraSpace,EXR,Extra Space Storage Inc (EXR.N),Stocks,Stocks\US,Full,XM only
+XM,ExxonMobil,XOM,Exxon Mobil Corp (XOM.N),Stocks,Stocks\US,Full,Both
+XM,F5Networks,FFIV,F5 Networks Inc (FFIV.OQ),Stocks,Stocks\US,Full,XM only
+XM,FMC,FMC,FMC Corp (FMC.N),Stocks,Stocks\US,Full,XM only
+XM,Facebook,META,META PLATFORMS INC (META.OQ),Stocks,Stocks\US,Full,Both
+XM,Fastenal,FAST,Fastenal Co (FAST.OQ),Stocks,Stocks\US,Full,XM only
+XM,Fedex,FDX,FedEx Corp (FDX.N),Stocks,Stocks\US,Full,XM only
+XM,Fidelity,FIS,Fidelity National Information Services Inc (FIS.N),Stocks,Stocks\US,Full,XM only
+XM,FifthThird,FITB,Fifth Third Bancorp (FITB.N),Stocks,Stocks\US,Full,XM only
+XM,Figma,FIG,Figma (FIG.N),Stocks,Stocks\US,Full,XM only
+XM,Firefly Aerospace,FLY,Firefly Aerospace (FLY.OQ),Stocks,Stocks\US,Full,XM only
+XM,FirstEnergy,FE,FirstEnergy Corp (FE.N),Stocks,Stocks\US,Full,XM only
+XM,FirstHorizon,FHN,First Horizon Corp (FHN.N),Stocks,Stocks\US,Full,XM only
+XM,FirstSolar,FSLR,First Solar Inc (FSLR.OQ),Stocks,Stocks\US,Full,XM only
+XM,Fiserv,FISV,Fiserv Inc (FISV.OQ),Stocks,Stocks\US,Full,XM only
+XM,FiveBelow,FIVE,Five Below Inc (FIVE.OQ),Stocks,Stocks\US,Full,XM only
+XM,Fleetcor,CPAY,Corpay Inc (CPAY.N),Stocks,Stocks\US,Full,XM only
+XM,Flex,FLEX,Flex Ltd (FLEX.OQ),Stocks,Stocks\US,Full,XM only
+XM,Flowserve,FLS,Flowserve Corp (FLS.N),Stocks,Stocks\US,Full,XM only
+XM,FootLocker,FL,Foot Locker Inc (FL.N),Stocks,Stocks\US,Disabled,XM only
+XM,Ford,F,Ford Motor Co (F.N),Stocks,Stocks\US,Full,Both
+XM,Forgent,FPS,Forgent Power Solutions Inc (FPS.N),Stocks,Stocks\US,Full,XM only
+XM,Fortinet,FTNT,Fortinet Inc (FTNT.OQ),Stocks,Stocks\US,Full,Both
+XM,Fortive,FTV,Fortive Corp (FTV.N),Stocks,Stocks\US,Full,XM only
+XM,FortuneBrands,FBIN,Fortune Brands Home & Security Inc (FBIN.N),Stocks,Stocks\US,Full,XM only
+XM,Fossil,FOSL,Fossil Group Inc (FOSL.OQ),Stocks,Stocks\US,Full,XM only
+XM,Fox,FOXA,Fox Corp (FOXA.OQ),Stocks,Stocks\US,Full,XM only
+XM,Franklin,BEN,Franklin Templeton Inc (BEN.N),Stocks,Stocks\US,Full,XM only
+XM,Freeport-McMoRan,FCX,Freeport-McMoRan Inc (FCX.N),Stocks,Stocks\US,Full,XM only
+XM,Full Truck Alliance,YMM,Full Truck Alliance Co Ltd (YMM.N),Stocks,Stocks\US,Full,XM only
+XM,Futu Holdings,FUTU,Futu Holdings Ltd (FUTU.OQ),Stocks,Stocks\US,Full,Both
+XM,GameStop,GME,GameStop Corp (GME.N),Stocks,Stocks\US,Full,XM only
+XM,Gap,GAP,Gap Inc (GAP.N),Stocks,Stocks\US,Full,XM only
+XM,Garmin,GRMN,Garmin Ltd (GRMN.N),Stocks,Stocks\US,Full,XM only
+XM,Gartner,IT,Gartner Inc (IT.N),Stocks,Stocks\US,Full,XM only
+XM,Generac,GNRC,Generac Holdings Inc (GNRC.N),Stocks,Stocks\US,Full,XM only
+XM,GeneralDynamics,GD,General Dynamics Corp (GD.N),Stocks,Stocks\US,Full,XM only
+XM,GeneralElec,GE,GE Aerospace Trading (GE.N),Stocks,Stocks\US,Full,XM only
+XM,GeneralMills,GIS,General Mills Inc (GIS.N),Stocks,Stocks\US,Full,XM only
+XM,GeneralMot,GM,General Motors Co (GM.N),Stocks,Stocks\US,Full,XM only
+XM,Generate Biomedicines,GENB,Generate Biomedicines Inc (GENB.OQ),Stocks,Stocks\US,Full,XM only
+XM,Gentex,GNTX,Gentex Corp (GNTX.OQ),Stocks,Stocks\US,Full,XM only
+XM,GenuineParts,GPC,Genuine Parts Co (GPC.N),Stocks,Stocks\US,Full,XM only
+XM,Genworth,GNW,Genworth Financial Inc (GNW.N),Stocks,Stocks\US,Full,XM only
+XM,Gilead,GILD,Gilead Sciences Inc (GILD.OQ),Stocks,Stocks\US,Full,Both
+XM,GlobalPayments,GPN,Global Payments Inc (GPN.N),Stocks,Stocks\US,Full,XM only
+XM,Globalfoundries,GFS,Globalfoundries Inc (GFS.OQ),Stocks,Stocks\US,Full,XM only
+XM,GlobeLife,GL,Globe Life Inc (GL.N),Stocks,Stocks\US,Full,XM only
+XM,GoDaddy,GDDY,GoDaddy Inc (GDDY.N),Stocks,Stocks\US,Full,XM only
+XM,GoPro,GPRO,GoPro Inc (GPRO.OQ),Stocks,Stocks\US,Full,XM only
+XM,Golar,GLNG,Golar LNG Ltd (GLNG.OQ),Stocks,Stocks\US,Full,XM only
+XM,Gold Fields,GFI,Gold Fields Ltd (GFI.N),Stocks,Stocks\US,Full,XM only
+XM,GoldmSachs,GS,Goldman Sachs Group Inc (GS.N),Stocks,Stocks\US,Full,XM only
+XM,Goodyear,GT,Goodyear Tire & Rubber Co (GT.OQ),Stocks,Stocks\US,Full,XM only
+XM,Google,GOOG,Alphabet Inc (GOOG.OQ),Stocks,Stocks\US,Full,XM only
+XM,GraphicPackaging,GPK,Graphic Packaging Holding Co (GPK.N),Stocks,Stocks\US,Full,XM only
+XM,Groupon,GRPN,Groupon Inc (GRPN.OQ),Stocks,Stocks\US,Full,XM only
+XM,H World,HTHT,H World Group Ltd (HTHT.OQ),Stocks,Stocks\US,Full,XM only
+XM,H&RBlock,HRB,H & R Block Inc (HRB.N),Stocks,Stocks\US,Full,XM only
+XM,HCA,HCA,HCA Healthcare Inc (HCA.N),Stocks,Stocks\US,Full,XM only
+XM,HDFC Bank,HDB,HDFC Bank Ltd (HDB.N),Stocks,Stocks\US,Full,XM only
+XM,HP,HPQ,HP Inc (HPQ.N),Stocks,Stocks\US,Full,XM only
+XM,HPEnterprise,HPE,Hewlett Packard Enterprise Co (HPE.N),Stocks,Stocks\US,Full,XM only
+XM,Halliburton,HAL,Halliburton Co (HAL.N),Stocks,Stocks\US,Full,XM only
+XM,Hanesbrands,HBI,HanesBrands Inc (HBI.N),Stocks,Stocks\US,Disabled,XM only
+XM,HarleyDav,HOG,Harley-Davidson Inc (HOG.N),Stocks,Stocks\US,Full,XM only
+XM,HartfordFinancial,HIG,Hartford Financial Services Group Inc (HIG.N),Stocks,Stocks\US,Full,XM only
+XM,Hasbro,HAS,Hasbro Inc (HAS.OQ),Stocks,Stocks\US,Full,XM only
+XM,HealthpeakProperties,DOC,Healthpeak Properties Inc (DOC.N),Stocks,Stocks\US,Full,XM only
+XM,HelmerichAndPayne,HP,Helmerich and Payne Inc (HP.N),Stocks,Stocks\US,Full,XM only
+XM,HenrySchein,HSIC,Henry Schein Inc (HSIC.OQ),Stocks,Stocks\US,Full,XM only
+XM,Hershey,HSY,Hershey Co (HSY.N),Stocks,Stocks\US,Full,XM only
+XM,Hess,HES,Hess Corp (HES.N),Stocks,Stocks\US,Disabled,XM only
+XM,Hilton,HLT,Hilton Worldwide Holdings Inc (HLT.N),Stocks,Stocks\US,Full,XM only
+XM,Himax,HIMX,Himax Technologies Inc (HIMX.OQ),Stocks,Stocks\US,Full,XM only
+XM,HollyFrontier,DINO,HF Sinclair Corp (DINO.N),Stocks,Stocks\US,Full,XM only
+XM,Hologic,HOLX,Hologic Inc (HOLX.OQ),Stocks,Stocks\US,Disabled,XM only
+XM,HomeDepot,HD,Home Depot Inc (HD.N),Stocks,Stocks\US,Full,Both
+XM,Honda,HMC,Honda Motor Co Ltd (HMC.N),Stocks,Stocks\US,Full,XM only
+XM,Honeywell,HON,Honeywell International Inc (HON.OQ),Stocks,Stocks\US,Full,XM only
+XM,Hormel,HRL,Hormel Foods Corp (HRL.N),Stocks,Stocks\US,Full,XM only
+XM,Horton,DHI,D.R. Horton Inc (DHI.N),Stocks,Stocks\US,Full,XM only
+XM,HostHotels,HST,Host Hotels & Resorts Inc (HST.OQ),Stocks,Stocks\US,Full,XM only
+XM,HowmetAerospace,HWM,Howmet Aerospace Inc (HWM.N),Stocks,Stocks\US,Full,XM only
+XM,HubSpot,HUBS,HubSpot Inc (HUBS.N),Stocks,Stocks\US,Full,XM only
+XM,Humana,HUM,Humana Inc (HUM.N),Stocks,Stocks\US,Full,XM only
+XM,Huntington,HBAN,Huntington Bancshares Inc (HBAN.OQ),Stocks,Stocks\US,Full,XM only
+XM,HuntingtonIngalls,HII,Huntington Ingalls Industries Inc (HII.N),Stocks,Stocks\US,Full,XM only
+XM,Huntsman,HUN,Huntsman Corp (HUN.N),Stocks,Stocks\US,Full,XM only
+XM,IAC,PPLI,People Inc (PPLI.OQ),Stocks,Stocks\US,Full,XM only
+XM,IBM,IBM,International Business Machines Corp (IBM.N),Stocks,Stocks\US,Full,Both
+XM,ICE,ICE,Intercontinental Exchange Inc (ICE.N),Stocks,Stocks\US,Full,XM only
+XM,ICICI,IBN,ICICI Bank Ltd (IBN.N),Stocks,Stocks\US,Full,XM only
+XM,IDEX,IEX,IDEX Corp (IEX.N),Stocks,Stocks\US,Full,XM only
+XM,IDEXX,IDXX,IDEXX Laboratories Inc (IDXX.OQ),Stocks,Stocks\US,Full,XM only
+XM,IPG,IPG,Interpublic Group of Companies Inc (IPG.N),Stocks,Stocks\US,Disabled,XM only
+XM,IPGPhotonics,IPGP,IPG Photonics Corp (IPGP.OQ),Stocks,Stocks\US,Full,XM only
+XM,IQVIA,IQV,IQVIA Holdings Inc (IQV.N),Stocks,Stocks\US,Full,XM only
+XM,IllinoisToolWorks,ITW,Illinois Tool Works Inc (ITW.N),Stocks,Stocks\US,Full,XM only
+XM,Illumina,ILMN,Illumina Inc (ILMN.OQ),Stocks,Stocks\US,Full,XM only
+XM,Incyte,INCY,Incyte Corp (INCY.OQ),Stocks,Stocks\US,Full,XM only
+XM,Infosys,INFY,Infosys Ltd (INFY.N),Stocks,Stocks\US,Full,XM only
+XM,IngersollRand,IR,Ingersoll Rand Inc (IR.N),Stocks,Stocks\US,Full,XM only
+XM,Intel,INTC,Intel Corp (INTC.OQ),Stocks,Stocks\US,Full,Both
+XM,Inter Continental,IHG,InterContinental Hotels Group PLC (IHG.N),Stocks,Stocks\US,Full,XM only
+XM,International,IP,International Paper Co (IP.N),Stocks,Stocks\US,Full,XM only
+XM,InternationalFlavors,IFF,International Flavors & Fragrances Inc (IFF.N),Stocks,Stocks\US,Full,XM only
+XM,Intuit,INTU,Intuit Inc (INTU.OQ),Stocks,Stocks\US,Full,Both
+XM,IntuitiveSurgical,ISRG,Intuitive Surgical Inc (ISRG.OQ),Stocks,Stocks\US,Full,Both
+XM,Invesco,IVZ,Invesco Ltd (IVZ.N),Stocks,Stocks\US,Full,XM only
+XM,Invitation,INVH,Invitation Homes Inc (INVH.N),Stocks,Stocks\US,Full,XM only
+XM,IronMountain,IRM,Iron Mountain Inc (IRM.N),Stocks,Stocks\US,Full,XM only
+XM,J&J,JNJ,Johnson & Johnson (JNJ.N),Stocks,Stocks\US,Full,Both
+XM,JBHunt,JBHT,J B Hunt Transport Services Inc (JBHT.OQ),Stocks,Stocks\US,Full,XM only
+XM,JD,JD,JD.com Inc (JD.OQ),Stocks,Stocks\US,Full,Both
+XM,JMSmucker,SJM,J M Smucker Co (SJM.N),Stocks,Stocks\US,Full,XM only
+XM,JPMorgan,JPM,JPMorgan Chase & Co (JPM.N),Stocks,Stocks\US,Full,Both
+XM,JabilCircuit,JBL,Jabil Inc (JBL.N),Stocks,Stocks\US,Full,XM only
+XM,JackHenry,JKHY,Jack Henry & Associates Inc (JKHY.OQ),Stocks,Stocks\US,Full,XM only
+XM,JacobsEngineering,J,Jacobs Solutions Group Inc (J.N),Stocks,Stocks\US,Full,XM only
+XM,Janus Living,JAN,Janus Living Inc (JAN.N),Stocks,Stocks\US,Full,XM only
+XM,Jefferies,JEF,Jefferies Financial Group Inc (JEF.N),Stocks,Stocks\US,Full,XM only
+XM,JetBlueAirways,JBLU,JetBlue Airways Corp (JBLU.OQ),Stocks,Stocks\US,Full,XM only
+XM,JohnsonControls,JCI,Johnson Controls International PLC (JCI.N),Stocks,Stocks\US,Full,XM only
+XM,Juniper,JNPR,Juniper Networks Inc (JNPR.N),Stocks,Stocks\US,Disabled,XM only
+XM,KBR,KBR,KBR Inc (KBR.N),Stocks,Stocks\US,Full,XM only
+XM,KE Holdings,BEKE,Ke Holdings Inc (BEKE.K),Stocks,Stocks\US,Full,Both
+XM,KKR&Co,KKR,KKR & Co Inc (KKR.N),Stocks,Stocks\US,Full,XM only
+XM,KLA,KLAC,KLA Corp (KLAC.OQ),Stocks,Stocks\US,Full,XM only
+XM,KT Corporation,KT,KT Corp (KT.N),Stocks,Stocks\US,Full,XM only
+XM,Kellogg,K,Kellanova Ord Shs (K.N),Stocks,Stocks\US,Disabled,XM only
+XM,Kenvue,KVUE,Kenvue Inc (KVUE.N),Stocks,Stocks\US,Disabled,XM only
+XM,KeurigDrPepper,KDP,Keurig Dr Pepper Inc (KDP.OQ),Stocks,Stocks\US,Full,XM only
+XM,KeyCorp,KEY,KeyCorp (KEY.N),Stocks,Stocks\US,Full,XM only
+XM,KeysightTechnologies,KEYS,Keysight Technologies Inc (KEYS.N),Stocks,Stocks\US,Full,XM only
+XM,Kimberly-Clark,KMB,Kimberly-Clark Corp (KMB.N),Stocks,Stocks\US,Full,XM only
+XM,Kimco,KIM,Kimco Realty Corp (KIM.N),Stocks,Stocks\US,Full,XM only
+XM,KinderMorgan,KMI,Kinder Morgan Inc (KMI.N),Stocks,Stocks\US,Full,XM only
+XM,Kirby,KEX,Kirby Corp (KEX.N),Stocks,Stocks\US,Full,XM only
+XM,Klarna,KLAR,Klarna (KLAR.N),Stocks,Stocks\US,Full,XM only
+XM,Knight-Swift,KNX,Knight-Swift Transportation Holdings Inc (KNX.N),Stocks,Stocks\US,Full,XM only
+XM,Kohls,KSS,Kohls Corp (KSS.N),Stocks,Stocks\US,Full,XM only
+XM,KraftHeinz,KHC,Kraft Heinz Co (KHC.N),Stocks,Stocks\US,Full,XM only
+XM,Kroger,KR,Kroger Co (KR.N),Stocks,Stocks\US,Full,XM only
+XM,L.V.Sands,LVS,Las Vegas Sands Corp (LVS.N),Stocks,Stocks\US,Full,XM only
+XM,L3Harris,LHX,L3Harris Technologies Inc (LHX.N),Stocks,Stocks\US,Full,XM only
+XM,LATAM Airlines,LTM,LATAM Airlines Group SA (LTM.N),Stocks,Stocks\US,Full,XM only
+XM,LBrands,BBWI,Bath & Body Works Inc (BBWI.N),Stocks,Stocks\US,Full,XM only
+XM,LKQ,LKQ,LKQ Corp (LKQ.OQ),Stocks,Stocks\US,Full,XM only
+XM,LaboratoryCorporation,LH,Laboratory Corporation of America Holdings (LH.N),Stocks,Stocks\US,Full,XM only
+XM,LamResearch,LRCX,Lam Research Corp (LRCX.OQ),Stocks,Stocks\US,Full,XM only
+XM,LambWeston,LW,Lamb Weston Holdings Inc (LW.N),Stocks,Stocks\US,Full,XM only
+XM,Laredo,LPI,Laredo Petroleum Inc (LPI.N),Stocks,Stocks\US,Disabled,XM only
+XM,Leggett&Platt,LEG,Leggett & Platt Inc (LEG.N),Stocks,Stocks\US,Disabled,XM only
+XM,Leidos,LDOS,Leidos Holdings Inc (LDOS.N),Stocks,Stocks\US,Full,XM only
+XM,LendingClub,HAPN,Happen Inc (HAPN.OQ),Stocks,Stocks\US,Full,XM only
+XM,Lennar,LEN,Lennar Corp (LEN.N),Stocks,Stocks\US,Full,XM only
+XM,LiAuto,LI,Li Auto Inc. (LI.O),Stocks,Stocks\US,Full,Both
+XM,Liberty,LBTYA,Liberty Global PLC (LBTYA.OQ),Stocks,Stocks\US,Full,XM only
+XM,LincolnNational,LNC,Lincoln National Corp (LNC.N),Stocks,Stocks\US,Full,XM only
+XM,Linde,LIN,Linde PLC (LIN.OQ),Stocks,Stocks\US,Full,Both
+XM,LithiaMotors,LAD,Lithia Motors Inc (LAD.N),Stocks,Stocks\US,Full,XM only
+XM,LiveNation,LYV,Live Nation Entertainment Inc (LYV.N),Stocks,Stocks\US,Full,XM only
+XM,LockheedMartin,LMT,Lockheed Martin Corp (LMT.N),Stocks,Stocks\US,Full,Both
+XM,Loews,L,Loews Corp (L.N),Stocks,Stocks\US,Full,XM only
+XM,Lowes,LOW,Lowe's Companies Inc (LOW.N),Stocks,Stocks\US,Full,XM only
+XM,LucidGroup,LCID,Lucid Group Inc (LCID.O),Stocks,Stocks\US,Full,XM only
+XM,Lululemon,LULU,Lululemon Athletica Inc (LULU.OQ),Stocks,Stocks\US,Full,XM only
+XM,LumenTech,LUMN,Lumen Technologies Inc (LUMN.OQ),Stocks,Stocks\US,Full,XM only
+XM,Lyft,LYFT,Lyft Inc (LYFT.O),Stocks,Stocks\US,Full,XM only
+XM,LyondellBasell,LYB,LyondellBasell Industries NV (LYB.N),Stocks,Stocks\US,Full,XM only
+XM,M&T,MTB,M&T Bank Corp (MTB.N),Stocks,Stocks\US,Full,XM only
+XM,MFA,MFA,MFA Financial Inc (MFA.N),Stocks,Stocks\US,Full,XM only
+XM,MGICInvestment,MTG,MGIC Investment Corp (MTG.N),Stocks,Stocks\US,Full,XM only
+XM,MGMResorts,MGM,MGM Resorts International (MGM.N),Stocks,Stocks\US,Full,XM only
+XM,MPLX,MPLX,MPLX LP (MPLX.N),Stocks,Stocks\US,Full,XM only
+XM,Macys,M,Macy's Inc (M.N),Stocks,Stocks\US,Full,XM only
+XM,MarathonOil,MRO,Marathon Oil Corp (MRO.N),Stocks,Stocks\US,Disabled,XM only
+XM,MarathonPetroleum,MPC,Marathon Petroleum Corp (MPC.N),Stocks,Stocks\US,Full,XM only
+XM,Markel,MKL,Markel Corp (MKL.N),Stocks,Stocks\US,Full,XM only
+XM,Marketaxess,MKTX,Marketaxess Holdings Inc (MKTX.OQ),Stocks,Stocks\US,Full,XM only
+XM,Marriott,MAR,Marriott International Inc (MAR.OQ),Stocks,Stocks\US,Full,XM only
+XM,Marsh&McLennan,MRSH,Marsh & McLennan Companies Inc (MRSH.N),Stocks,Stocks\US,Full,XM only
+XM,MartinMarietta,MLM,Martin Marietta Materials Inc (MLM.N),Stocks,Stocks\US,Full,XM only
+XM,Marvell,MRVL,Marvell Technology Group Ltd (MRVL.OQ),Stocks,Stocks\US,Full,XM only
+XM,Masco,MAS,Masco Corp (MAS.N),Stocks,Stocks\US,Full,XM only
+XM,Mastercard,MA,Mastercard Inc (MA.N),Stocks,Stocks\US,Full,Both
+XM,MatchGroup,MTCH,Match Group Inc (MTCH.O),Stocks,Stocks\US,Full,XM only
+XM,Mattel,MAT,Mattel Inc (MAT.OQ),Stocks,Stocks\US,Full,XM only
+XM,McCormick,MKC,McCormick & Company Inc (MKC.N),Stocks,Stocks\US,Full,XM only
+XM,McDonalds,MCD,Mcdonald's Corp (MCD.N),Stocks,Stocks\US,Full,Both
+XM,McGraw Hill,MH,McGraw Hill (MH.N),Stocks,Stocks\US,Full,XM only
+XM,McKesson,MCK,McKesson Corp (MCK.N),Stocks,Stocks\US,Full,XM only
+XM,Medline,MDLN,Medline Inc (MDLN.OQ),Stocks,Stocks\US,Full,XM only
+XM,Medtronic,MDT,Medtronic PLC (MDT.N),Stocks,Stocks\US,Full,XM only
+XM,MelcoResorts,MLCO,Melco Resorts & Entertainment Ltd (MLCO.OQ),Stocks,Stocks\US,Full,XM only
+XM,Mercadolibre,MELI,Mercadolibre Inc (MELI.OQ),Stocks,Stocks\US,Full,XM only
+XM,Merck&Co,MRK,Merck & Co Inc (MRK.N),Stocks,Stocks\US,Full,Both
+XM,Metlife,MET,MetLife Inc (MET.N),Stocks,Stocks\US,Full,XM only
+XM,Mettler-Toledo,MTD,Mettler-Toledo International Inc (MTD.N),Stocks,Stocks\US,Full,XM only
+XM,MicrochipTechnology,MCHP,Microchip Technology Inc (MCHP.OQ),Stocks,Stocks\US,Full,XM only
+XM,Micron,MU,Micron Technology Inc (MU.OQ),Stocks,Stocks\US,Full,XM only
+XM,Microsoft,MSFT,Microsoft Corp (MSFT.OQ),Stocks,Stocks\US,Full,Both
+XM,MiniMed,MMED,MiniMed Group Inc (MMED.OQ),Stocks,Stocks\US,Full,XM only
+XM,Mitsubishi UFJ F,MUFG,Mitsubishi UFJ Financial Group Inc (MUFG.K),Stocks,Stocks\US,Full,XM only
+XM,Mizuho,MFG,Mizuho Financial Group Inc (MFG.N),Stocks,Stocks\US,Full,XM only
+XM,Moderna,MRNA,Moderna Inc (MRNA.O),Stocks,Stocks\US,Full,XM only
+XM,Mohawk,MHK,Mohawk Industries Inc (MHK.N),Stocks,Stocks\US,Full,XM only
+XM,Molina,MOH,Molina Healthcare Inc (MOH.N),Stocks,Stocks\US,Full,XM only
+XM,MolsonCoors,TAP,Molson Coors Beverage Co (TAP.N),Stocks,Stocks\US,Full,XM only
+XM,Mondelez,MDLZ,Mondelez International Inc (MDLZ.OQ),Stocks,Stocks\US,Full,Both
+XM,Monolithic Power,MPWR,Monolithic Power Systems Inc (MPWR.OQ),Stocks,Stocks\US,Full,XM only
+XM,Monster,MNST,Monster Beverage Corp (MNST.OQ),Stocks,Stocks\US,Full,XM only
+XM,Moodys,MCO,Moody's Corp (MCO.N),Stocks,Stocks\US,Full,XM only
+XM,MorganStanl,MS,Morgan Stanley (MS.N),Stocks,Stocks\US,Full,Both
+XM,Mosaic,MOS,Mosaic Co (MOS.N),Stocks,Stocks\US,Full,XM only
+XM,Motorola,MSI,Motorola Solutions Inc (MSI.N),Stocks,Stocks\US,Full,XM only
+XM,Msci,MSCI,MSCI Inc (MSCI.N),Stocks,Stocks\US,Full,XM only
+XM,MurphyOil,MUR,Murphy Oil Corp (MUR.N),Stocks,Stocks\US,Full,XM only
+XM,NIO,NIO,NIO Inc (NIO),Stocks,Stocks\US,Full,Both
+XM,NIQ Global Intelligence,NIQ,NIQ Global Intelligence (NIQ.N),Stocks,Stocks\US,Full,XM only
+XM,NRG,NRG,NRG Energy Inc (NRG.N),Stocks,Stocks\US,Full,XM only
+XM,NVR,NVR,NVR Inc (NVR.N),Stocks,Stocks\US,Full,XM only
+XM,NXP,NXPI,NXP Semiconductors NV (NXPI.OQ),Stocks,Stocks\US,Full,XM only
+XM,NYBancorp,FLG,Flagstar Bank National Association Inc (FLG.N),Stocks,Stocks\US,Full,XM only
+XM,Nabors,NBR,Nabors Industries Ltd (NBR.N),Stocks,Stocks\US,Full,XM only
+XM,Nasdaq,NDAQ,Nasdaq Inc (NDAQ.OQ),Stocks,Stocks\US,Full,XM only
+XM,NetApp,NTAP,NetApp Inc (NTAP.OQ),Stocks,Stocks\US,Full,XM only
+XM,NetEase,NTES,NetEase Inc (NTES.OQ),Stocks,Stocks\US,Full,Both
+XM,Netflix,NFLX,Netflix Inc (NFLX.OQ),Stocks,Stocks\US,Full,Both
+XM,New Oriental,EDU,New Oriental Education & Technology Group Inc (EDU.N),Stocks,Stocks\US,Full,Both
+XM,Newell,NWL,Newell Brands Inc (NWL.OQ),Stocks,Stocks\US,Full,XM only
+XM,Newmont,NEM,Newmont Corporation (NEM.N),Stocks,Stocks\US,Full,XM only
+XM,NewsCorp,NWSA,News Corp (NWSA.OQ),Stocks,Stocks\US,Full,XM only
+XM,NextEra,NEE,Nextera Energy Inc (NEE.N),Stocks,Stocks\US,Full,XM only
+XM,NiSource,NI,NiSource Inc (NI.N),Stocks,Stocks\US,Full,XM only
+XM,Nike,NKE,Nike Inc (NKE.N),Stocks,Stocks\US,Full,Both
+XM,Nomura Holdings,NMR,Nomura Holdings Inc (NMR.N),Stocks,Stocks\US,Full,XM only
+XM,NorfolkSouthern,NSC,Norfolk Southern Corp (NSC.N),Stocks,Stocks\US,Full,XM only
+XM,Northern,NTRS,Northern Trust Corp (NTRS.OQ),Stocks,Stocks\US,Full,XM only
+XM,Northrop,NOC,Northrop Grumman Corp (NOC.N),Stocks,Stocks\US,Full,XM only
+XM,NortonLifeLock,GEN,Gen Digital Inc (GEN.OQ),Stocks,Stocks\US,Full,XM only
+XM,NorwegianCruiseLine,NCLH,Norwegian Cruise Line Holdings Ltd (NCLH.N),Stocks,Stocks\US,Full,XM only
+XM,Novavax,NVAX,Novavax Inc (NVAX.OQ),Stocks,Stocks\US,Full,XM only
+XM,NovoNordisk,NVO,Novo Nordisk A/S (NVO.N),Stocks,Stocks\US,Full,XM only
+XM,Nucor,NUE,Nucor Corp (NUE.N),Stocks,Stocks\US,Full,XM only
+XM,Nvidia,NVDA,NVIDIA Corp (NVDA.OQ),Stocks,Stocks\US,Full,Both
+XM,ON-Semiconductor,ON,ON Semiconductor Corp (ON.OQ),Stocks,Stocks\US,Full,XM only
+XM,ONEOK,OKE,ONEOK Inc (OKE.N),Stocks,Stocks\US,Full,XM only
+XM,ORIX,IX,ORIX Corp (IX.N),Stocks,Stocks\US,Full,XM only
+XM,OReilly,ORLY,O'Reilly Automotive Inc (ORLY.OQ),Stocks,Stocks\US,Full,XM only
+XM,Occidental,OXY,Occidental Petroleum Corp (OXY.N),Stocks,Stocks\US,Full,XM only
+XM,OfficeDepot,ODP,ODP Corp (ODP.OQ),Stocks,Stocks\US,Disabled,XM only
+XM,OgeEnergy,OGE,OGE Energy Corp (OGE.N),Stocks,Stocks\US,Full,XM only
+XM,OilwellVarco,NOV,NOV Inc (NOV.N),Stocks,Stocks\US,Full,XM only
+XM,Okta,OKTA,Okta Inc (OKTA.OQ),Stocks,Stocks\US,Full,XM only
+XM,OldDominion,ODFL,Old Dominion Freight Line Inc (ODFL.OQ),Stocks,Stocks\US,Full,XM only
+XM,OldRepublic,ORI,Old Republic International Corp (ORI.N),Stocks,Stocks\US,Full,XM only
+XM,Omnicom,OMC,Omnicom Group Inc (OMC.N),Stocks,Stocks\US,Full,XM only
+XM,On Holding,ONON,On Holding AG (ONON.K),Stocks,Stocks\US,Full,XM only
+XM,OpkoHealth,OPK,OPKO Health Inc (OPK.OQ),Stocks,Stocks\US,Full,XM only
+XM,Oracle,ORCL,Oracle Corp (ORCL.N),Stocks,Stocks\US,Full,Both
+XM,Otis,OTIS,Otis Worldwide Corp (OTIS.N),Stocks,Stocks\US,Full,XM only
+XM,Ovintiv,OVV,Ovintiv Inc (OVV.N),Stocks,Stocks\US,Full,XM only
+XM,PACCAR,PCAR,Paccar Inc (PCAR.OQ),Stocks,Stocks\US,Full,XM only
+XM,PG&E,PCG,PG&E Corp (PCG.N),Stocks,Stocks\US,Full,XM only
+XM,PNCFinancial,PNC,PNC Financial Services Group Inc (PNC.N),Stocks,Stocks\US,Full,XM only
+XM,PPG,PPG,PPG Industries Inc (PPG.N),Stocks,Stocks\US,Full,XM only
+XM,PPL,PPL,PPL Corp (PPL.N),Stocks,Stocks\US,Full,XM only
+XM,PVH,PVH,PVH Corp (PVH.N),Stocks,Stocks\US,Full,XM only
+XM,PackagingCorpofAmerica,PKG,Packaging Corp of America (PKG.N),Stocks,Stocks\US,Full,XM only
+XM,Palantir,PLTR,Palantir Technologies Inc (PLTR.K),Stocks,Stocks\US,Full,XM only
+XM,PaloAltoNetworks,PANW,Palo Alto Networks Inc (PANW.OQ),Stocks,Stocks\US,Full,XM only
+XM,Parker-Hannifin,PH,Parker-Hannifin Corp (PH.N),Stocks,Stocks\US,Full,XM only
+XM,Patterson,PDCO,Patterson Companies Inc (PDCO.OQ),Stocks,Stocks\US,Disabled,XM only
+XM,Patterson-UTI,PTEN,Patterson-UTI Energy Inc (PTEN.OQ),Stocks,Stocks\US,Full,XM only
+XM,PayPay,PAYP,PayPay Corp (PAYP.OQ),Stocks,Stocks\US,Full,XM only
+XM,Paychex,PAYX,Paychex Inc (PAYX.OQ),Stocks,Stocks\US,Full,XM only
+XM,Paycom,PAYC,Paycom Software Inc (PAYC.N),Stocks,Stocks\US,Full,XM only
+XM,Paypal,PYPL,PayPal Holdings Inc (PYPL.OQ),Stocks,Stocks\US,Full,Both
+XM,Peloton,PTON,Peloton Interactive Inc (PTON.O),Stocks,Stocks\US,Full,XM only
+XM,Pentair,PNR,Pentair PLC (PNR.N),Stocks,Stocks\US,Full,XM only
+XM,Pepsico,PEP,PepsiCo Inc (PEP.OQ),Stocks,Stocks\US,Full,Both
+XM,PerkinElmer,RVTY,Revvity Inc (RVTY.N),Stocks,Stocks\US,Full,XM only
+XM,Perrigo,PRGO,Perrigo Company PLC (PRGO.N),Stocks,Stocks\US,Full,XM only
+XM,Pfizer,PFE,Pfizer Inc (PFE.N),Stocks,Stocks\US,Full,Both
+XM,PhilipMorri,PM,Philip Morris International Inc (PM.N),Stocks,Stocks\US,Full,Both
+XM,Phillips66,PSX,Phillips 66 (PSX.N),Stocks,Stocks\US,Full,XM only
+XM,PicPay,PICS,PicS N.V. (PICS.OQ),Stocks,Stocks\US,Full,XM only
+XM,Pinduoduo,PDD,Pinduoduo Inc (PDD.OQ),Stocks,Stocks\US,Full,Both
+XM,Pinnacle,PNW,Pinnacle West Capital Corp (PNW.N),Stocks,Stocks\US,Full,XM only
+XM,Pinterest,PINS,Pinterest Inc (PINS.K),Stocks,Stocks\US,Full,XM only
+XM,Pioneer,PXD,Pioneer Natural Resources Co (PXD.N),Stocks,Stocks\US,Disabled,XM only
+XM,PitneyBowes,PBI,Pitney Bowes Inc (PBI.N),Stocks,Stocks\US,Full,XM only
+XM,PlugPower,PLUG,Plug Power Inc (PLUG.OQ),Stocks,Stocks\US,Full,XM only
+XM,PrincipalFinancial,PFG,Principal Financial Group Inc (PFG.OQ),Stocks,Stocks\US,Full,XM only
+XM,Procter&Gam,PG,Procter & Gamble Co (PG.N),Stocks,Stocks\US,Full,Both
+XM,Progressive,PGR,Progressive Corp (PGR.N),Stocks,Stocks\US,Full,XM only
+XM,Prologis,PLD,Prologis Inc (PLD.N),Stocks,Stocks\US,Full,XM only
+XM,PrudentialFinancial,PRU,Prudential Financial Inc (PRU.N),Stocks,Stocks\US,Full,XM only
+XM,PublicService,PEG,Public Service Enterprise Group Inc (PEG.N),Stocks,Stocks\US,Full,XM only
+XM,PublicStorage,PSA,Public Storage (PSA.N),Stocks,Stocks\US,Full,XM only
+XM,PulteGroup,PHM,PulteGroup Inc (PHM.N),Stocks,Stocks\US,Full,XM only
+XM,PureStorage,P,Everpure Inc (P.N),Stocks,Stocks\US,Full,XM only
+XM,Qorvo,QRVO,Qorvo Inc (QRVO.OQ),Stocks,Stocks\US,Disabled,XM only
+XM,Qualcomm,QCOM,Qualcomm Inc (QCOM.OQ),Stocks,Stocks\US,Full,XM only
+XM,Quanta,PWR,Quanta Services Inc (PWR.N),Stocks,Stocks\US,Full,XM only
+XM,Quest,DGX,Quest Diagnostics Inc (DGX.N),Stocks,Stocks\US,Full,XM only
+XM,Qurate,QVCGA,QVC Group  Inc (QVCGA.OQ),Stocks,Stocks\US,Disabled,XM only
+XM,Radian,RDN,Radian Group Inc (RDN.N),Stocks,Stocks\US,Full,XM only
+XM,RalphLauren,RL,Ralph Lauren Corp (RL.N),Stocks,Stocks\US,Full,XM only
+XM,Range,RRC,Range Resources Corp (RRC.N),Stocks,Stocks\US,Full,XM only
+XM,RaymondJames,RJF,Raymond James Financial Inc (RJF.N),Stocks,Stocks\US,Full,XM only
+XM,RaytheonTech,RTX,Rtx Corp (RTX.N),Stocks,Stocks\US,Full,XM only
+XM,RealtyIncome,O,Realty Income Corp (O.N),Stocks,Stocks\US,Full,XM only
+XM,Reddit,RDDT,Reddit Inc (RDDT.N),Stocks,Stocks\US,Full,XM only
+XM,Regeneron,REGN,Regeneron Pharmaceuticals Inc (REGN.OQ),Stocks,Stocks\US,Full,Both
+XM,RegionsFinancial,RF,Regions Financial Corp (RF.N),Stocks,Stocks\US,Full,XM only
+XM,RepublicServices,RSG,Republic Services Inc (RSG.N),Stocks,Stocks\US,Full,XM only
+XM,Resmed,RMD,Resmed Inc (RMD.N),Stocks,Stocks\US,Full,XM only
+XM,Rite-Aid,RAD,Rite Aid Corp (RAD.N),Stocks,Stocks\US,Disabled,XM only
+XM,Rivian,RIVN,Rivian Automotive Inc (RIVN.OQ),Stocks,Stocks\US,Full,XM only
+XM,RobertHalf,RHI,Robert Half International Inc (RHI.N),Stocks,Stocks\US,Full,XM only
+XM,Robinhood,HOOD,Robinhood Markets Inc (HOOD.OQ),Stocks,Stocks\US,Full,XM only
+XM,Roblox,RBLX,Roblox Corp (RBLX.K),Stocks,Stocks\US,Full,XM only
+XM,Rockwell,ROK,Rockwell Automation Inc (ROK.N),Stocks,Stocks\US,Full,XM only
+XM,Roku,ROKU,Roku Inc (ROKU.OQ),Stocks,Stocks\US,Full,XM only
+XM,Rollins,ROL,Rollins Inc (ROL.N),Stocks,Stocks\US,Full,XM only
+XM,Roper,ROP,Roper Technologies Inc (ROP.N),Stocks,Stocks\US,Full,XM only
+XM,RossStores,ROST,Ross Stores Inc (ROST.OQ),Stocks,Stocks\US,Full,XM only
+XM,RoyalCaribbeanCruises,RCL,Royal Caribbean Cruises Ltd (RCL.N),Stocks,Stocks\US,Full,XM only
+XM,RoyaltyPharma,RPRX,Royalty Pharma PLC (RPRX.OQ),Stocks,Stocks\US,Full,XM only
+XM,Ryanair,RYAAY,Ryanair Holdings PLC (RYAAY.OQ),Stocks,Stocks\US,Full,XM only
+XM,S&P,SPGI,S&P Global Inc (SPGI.N),Stocks,Stocks\US,Full,XM only
+XM,SBA,SBAC,SBA Communications Corp (SBAC.OQ),Stocks,Stocks\US,Full,XM only
+XM,SK Hynix,SKHY,SK Hynix Inc (SKHY.OQ),Stocks,Stocks\US,Full,XM only
+XM,SLM,SLM,SLM Corp (SLM.OQ),Stocks,Stocks\US,Full,XM only
+XM,SMEnergy,SM,SM Energy Co (SM.N),Stocks,Stocks\US,Full,XM only
+XM,Sailpoint,SAIL,Sailpoint (SAIL.OQ),Stocks,Stocks\US,Full,XM only
+XM,Salesforce,CRM,Salesforce.Com Inc (CRM.N),Stocks,Stocks\US,Full,XM only
+XM,Sasol,SSL,Sasol Ltd (SSL.N),Stocks,Stocks\US,Full,XM only
+XM,Schlumberger,SLB,SLB NV (SLB.N),Stocks,Stocks\US,Full,XM only
+XM,Sea,SE,Sea Ltd (SE.N),Stocks,Stocks\US,Full,XM only
+XM,Seagate,STX,Seagate Technology PLC (STX.OQ),Stocks,Stocks\US,Full,XM only
+XM,SealedAir,SEE,Sealed Air Corp (SEE.N),Stocks,Stocks\US,Disabled,XM only
+XM,SeattleGenetics,SGEN,Seattle Genetics Inc (SGEN.OQ),Stocks,Stocks\US,Disabled,XM only
+XM,Sempra,SRE,Sempra Energy (SRE.N),Stocks,Stocks\US,Full,XM only
+XM,ServiceNow,NOW,ServiceNow Inc (NOW.N),Stocks,Stocks\US,Full,XM only
+XM,SherwinWilliams,SHW,Sherwin-Williams Co (SHW.N),Stocks,Stocks\US,Full,XM only
+XM,Signet,SIG,Signet Jewelers Ltd (SIG.N),Stocks,Stocks\US,Full,XM only
+XM,SimonProperty,SPG,Simon Property Group Inc (SPG.N),Stocks,Stocks\US,Full,XM only
+XM,SiriusXM,SIRI,Sirius XM Holdings Inc (SIRI.OQ),Stocks,Stocks\US,Full,XM only
+XM,SiteCenters,SITC,Site Centers Corp (SITC.N),Stocks,Stocks\US,Full,XM only
+XM,Skyworks,SWKS,Skyworks Solutions Inc (SWKS.OQ),Stocks,Stocks\US,Full,XM only
+XM,Snap,SNAP,Snap Inc (SNAP.N),Stocks,Stocks\US,Full,XM only
+XM,Snap-On,SNA,Snap-On Inc (SNA.N),Stocks,Stocks\US,Full,XM only
+XM,Snowflake,SNOW,Snowflake Inc. (SNOW.N),Stocks,Stocks\US,Full,XM only
+XM,SoFiTechnologies,SOFI,SoFi Technologies Inc (SOFI.OQ),Stocks,Stocks\US,Full,XM only
+XM,Solv Energy,MWH,Solv Energy Inc (MWH.OQ),Stocks,Stocks\US,Full,XM only
+XM,Sony,SONY,Sony Group Corp (SONY.N),Stocks,Stocks\US,Full,XM only
+XM,Southern,SO,Southern Co (SO.N),Stocks,Stocks\US,Full,XM only
+XM,SouthernCopper,SCCO,Southern Copper Corp (SCCO.N),Stocks,Stocks\US,Full,XM only
+XM,SouthwestAirlines,LUV,Southwest Airlines Co (LUV.N),Stocks,Stocks\US,Full,XM only
+XM,SouthwesternEnergy,SWN,Southwestern Energy Co (SWN.N),Stocks,Stocks\US,Disabled,XM only
+XM,SpaceX,SPCX,Space Exploration Technologies Corp (SPCX.OQ),Stocks,Stocks\US,Full,Both
+XM,Splunk,SPLK,Splunk Inc (SPLK.OQ),Stocks,Stocks\US,Disabled,XM only
+XM,Spotify,SPOT,Spotify Technology SA (SPOT.N),Stocks,Stocks\US,Full,XM only
+XM,Sprouts,SFM,Sprouts Farmers Market Inc (SFM.OQ),Stocks,Stocks\US,Full,XM only
+XM,Square,XYZ,Block Inc (XYZ.N),Stocks,Stocks\US,Full,XM only
+XM,Starbucks,SBUX,Starbucks Corp (SBUX.OQ),Stocks,Stocks\US,Full,Both
+XM,StateStreet,STT,State Street Corp (STT.N),Stocks,Stocks\US,Full,XM only
+XM,SteelDynamics,STLD,Steel Dynamics Inc (STLD.OQ),Stocks,Stocks\US,Full,XM only
+XM,Steris,STE,Steris plc (STE.N),Stocks,Stocks\US,Full,XM only
+XM,StoneCo,STNE,StoneCo Ltd (STNE.O),Stocks,Stocks\US,Full,XM only
+XM,Stryker,SYK,Stryker Corp (SYK.N),Stocks,Stocks\US,Full,XM only
+XM,Sumitomo,SMFG,Sumitomo Mitsui Financial Group Inc (SMFG.N),Stocks,Stocks\US,Full,XM only
+XM,SunstoneHotel,SHO,Sunstone Hotel Investors Inc (SHO.N),Stocks,Stocks\US,Full,XM only
+XM,Super Micro Computer,SMCI,Super Micro Computer Inc (SMCI.OQ),Stocks,Stocks\US,Full,XM only
+XM,SynchronyFinancial,SYF,Synchrony Financial (SYF.N),Stocks,Stocks\US,Full,XM only
+XM,Synopsys,SNPS,Synopsys Inc (SNPS.OQ),Stocks,Stocks\US,Full,XM only
+XM,Sysco,SYY,Sysco Corp (SYY.N),Stocks,Stocks\US,Full,XM only
+XM,T-Mobile,TMUS,T-Mobile US Inc (TMUS.OQ),Stocks,Stocks\US,Full,Both
+XM,T-Rowe,TROW,T. Rowe Price Group Inc (TROW.OQ),Stocks,Stocks\US,Full,XM only
+XM,TALEducation,TAL,TAL Education Group (TAL.N),Stocks,Stocks\US,Full,Both
+XM,TEConnectivity,TEL,TE Connectivity Ltd (TEL.N),Stocks,Stocks\US,Full,XM only
+XM,TJX,TJX,TJX Companies Inc (TJX.N),Stocks,Stocks\US,Full,XM only
+XM,Taiwan-Semiconductor,TSM,Taiwan Semiconductor Manufacturing Co Ltd (TSM.N),Stocks,Stocks\US,Full,Both
+XM,Take-Two,TTWO,Take-Two Interactive Software Inc (TTWO.OQ),Stocks,Stocks\US,Full,XM only
+XM,Takeda,TAK,Takeda Pharmaceutical Co Ltd (TAK.N),Stocks,Stocks\US,Full,XM only
+XM,Tapestry,TPR,Tapestry Inc (TPR.N),Stocks,Stocks\US,Full,XM only
+XM,Target,TGT,Target Corp (TGT.N),Stocks,Stocks\US,Full,XM only
+XM,Teekay,TK,Teekay Corp (TK.N),Stocks,Stocks\US,Full,XM only
+XM,Teledyne,TDY,Teledyne Technologies Inc (TDY.N),Stocks,Stocks\US,Full,XM only
+XM,Teleflex,TFX,Teleflex Inc (TFX.N),Stocks,Stocks\US,Full,XM only
+XM,Tencent,TME,Tencent Music Entertainment Group (TME.N),Stocks,Stocks\US,Full,Both
+XM,Tenet,THC,Tenet Healthcare Corp (THC.N),Stocks,Stocks\US,Full,XM only
+XM,Teradyne,TER,Teradyne Inc (TER.OQ),Stocks,Stocks\US,Full,XM only
+XM,Tesla,TSLA,Tesla Inc (TSLA.OQ),Stocks,Stocks\US,Full,Both
+XM,Teva,TEVA,Teva Pharmaceutical Industries Ltd (TEVA.K),Stocks,Stocks\US,Disabled,XM only
+XM,TexasInstruments,TXN,Texas Instruments Inc (TXN.OQ),Stocks,Stocks\US,Full,XM only
+XM,Textron,TXT,Textron Inc (TXT.N),Stocks,Stocks\US,Full,XM only
+XM,ThermoFisher,TMO,Thermo Fisher Scientific Inc (TMO.N),Stocks,Stocks\US,Full,Both
+XM,Toyota,TM,Toyota Motor Corp (TM.N),Stocks,Stocks\US,Full,XM only
+XM,TractorSupply,TSCO,Tractor Supply Co (TSCO.OQ),Stocks,Stocks\US,Full,XM only
+XM,TradeDesk,TTD,Trade Desk Inc (TTD.OQ),Stocks,Stocks\US,Full,XM only
+XM,Trane,TT,Trane Technologies PLC (TT.N),Stocks,Stocks\US,Full,XM only
+XM,TransDigm,TDG,TransDigm Group Inc (TDG.N),Stocks,Stocks\US,Full,XM only
+XM,Transocean,RIG,Transocean Ltd (RIG.N),Stocks,Stocks\US,Full,XM only
+XM,TravelersCompanies,TRV,Travelers Companies Inc (TRV.N),Stocks,Stocks\US,Full,XM only
+XM,Trimble,TRMB,Trimble Inc (TRMB.OQ),Stocks,Stocks\US,Full,XM only
+XM,Trip,TCOM,Trip.com Group Ltd (TCOM.OQ),Stocks,Stocks\US,Full,XM only
+XM,Tripadvisor,TRIP,TripAdvisor Inc (TRIP.OQ),Stocks,Stocks\US,Full,XM only
+XM,TruistFinancial,TFC,Truist Financial Corp (TFC.N),Stocks,Stocks\US,Full,XM only
+XM,Twilio,TWLO,Twilio Inc (TWLO.N),Stocks,Stocks\US,Full,XM only
+XM,Tyson,TSN,Tyson Foods Inc (TSN.N),Stocks,Stocks\US,Full,XM only
+XM,UDR,UDR,UDR Inc (UDR.N),Stocks,Stocks\US,Full,XM only
+XM,UPS,UPS,United Parcel Service Inc (UPS.N),Stocks,Stocks\US,Full,Both
+XM,USBancorp,USB,U.S. Bancorp (USB.N),Stocks,Stocks\US,Full,XM only
+XM,Uber,UBER,Uber Technologies Inc (UBER.N),Stocks,Stocks\US,Full,XM only
+XM,UiPath,PATH,UiPath Inc (PATH.K),Stocks,Stocks\US,Full,XM only
+XM,UltaBeauty,ULTA,Ulta Beauty Inc (ULTA.OQ),Stocks,Stocks\US,Full,XM only
+XM,UnderArmour,UAA,Under Armour Inc (UAA.N),Stocks,Stocks\US,Full,XM only
+XM,UnionPacific,UNP,Union Pacific Corp (UNP.N),Stocks,Stocks\US,Full,XM only
+XM,UnitedAirlines,UAL,United Airlines Holdings Inc (UAL.OQ),Stocks,Stocks\US,Full,XM only
+XM,UnitedHealth,UNH,UnitedHealth Group Inc (UNH.N),Stocks,Stocks\US,Full,Both
+XM,UnitedRentals,URI,United Rentals Inc (URI.N),Stocks,Stocks\US,Full,XM only
+XM,UnitedStatesSteel,X,United States Steel Corp (X.N),Stocks,Stocks\US,Disabled,XM only
+XM,UnitedTherapeutics,UTHR,United Therapeutics Corp (UTHR.OQ),Stocks,Stocks\US,Full,XM only
+XM,UnitySoftware,U,Unity Software Inc (U.N),Stocks,Stocks\US,Full,XM only
+XM,UniversalHealth,UHS,Universal Health Services Inc (UHS.N),Stocks,Stocks\US,Full,XM only
+XM,Unum,UNM,Unum Group (UNM.N),Stocks,Stocks\US,Full,XM only
+XM,UpstartHoldings,UPST,Upstart Holdings Inc (UPST.OQ),Stocks,Stocks\US,Full,XM only
+XM,Urban,URBN,Urban Outfitters Inc (URBN.OQ),Stocks,Stocks\US,Full,XM only
+XM,VEON,VEON,VEON Ltd (VEON.O),Stocks,Stocks\US,Disabled,XM only
+XM,VF,VFC,VF Corp (VFC.N),Stocks,Stocks\US,Full,XM only
+XM,VICI,VICI,VICI Properties Inc (VICI.N),Stocks,Stocks\US,Full,XM only
+XM,VMware,VMW,VMware Inc (VMW.N),Stocks,Stocks\US,Disabled,XM only
+XM,Valero,VLO,Valero Energy Corp (VLO.N),Stocks,Stocks\US,Full,XM only
+XM,Veeva,VEEV,Veeva Systems Inc (VEEV.N),Stocks,Stocks\US,Full,XM only
+XM,Ventas,VTR,Ventas Inc (VTR.N),Stocks,Stocks\US,Full,XM only
+XM,Verisign,VRSN,Verisign Inc (VRSN.OQ),Stocks,Stocks\US,Full,XM only
+XM,Verisk,VRSK,Verisk Analytics Inc (VRSK.OQ),Stocks,Stocks\US,Full,XM only
+XM,Verizon,VZ,Verizon Communications Inc (VZ.N),Stocks,Stocks\US,Full,Both
+XM,Vertex,VRTX,Vertex Pharmaceuticals Inc (VRTX.OQ),Stocks,Stocks\US,Full,Both
+XM,ViacomCBS,SKYD,Skydance (SKYD.N),Stocks,Stocks\US,Full,XM only
+XM,Viatris,VTRS,Viatris Inc (VTRS.OQ),Stocks,Stocks\US,Full,XM only
+XM,VirginGalactic,SPCE,Virgin Galactic Holdings Inc (SPCE.N),Stocks,Stocks\US,Full,XM only
+XM,Visa,V,Visa Inc (V.N),Stocks,Stocks\US,Full,Both
+XM,Vornado,VNO,Vornado Realty Trust (VNO.N),Stocks,Stocks\US,Full,XM only
+XM,Vulcan,VMC,Vulcan Materials Co (VMC.N),Stocks,Stocks\US,Full,XM only
+XM,W.R.Berkley,WRB,W. R. Berkley Corp (WRB.N),Stocks,Stocks\US,Full,XM only
+XM,WABTEC,WAB,Westinghouse Air Brake Technologies Corp (WAB.N),Stocks,Stocks\US,Full,XM only
+XM,WWGrainger,GWW,W W Grainger Inc (GWW.N),Stocks,Stocks\US,Full,XM only
+XM,WalMart,WMT,Walmart Inc (WMT.OQ) (WMT.OQ),Stocks,Stocks\US,Full,Both
+XM,Walgreens,WBA,Walgreens Boots Alliance Inc (WBA.OQ),Stocks,Stocks\US,Disabled,XM only
+XM,Waste,WM,Waste Management Inc (WM.N),Stocks,Stocks\US,Full,XM only
+XM,Waters,WAT,Waters Corp (WAT.N),Stocks,Stocks\US,Full,XM only
+XM,Watsco,WSO,Watsco Inc (WSO.N),Stocks,Stocks\US,Full,XM only
+XM,Weibo,WB,Weibo Corp (WB.OQ),Stocks,Stocks\US,Full,XM only
+XM,WellsFargo,WFC,Wells Fargo & Co (WFC.N),Stocks,Stocks\US,Full,Both
+XM,Welltower,WELL,Welltower Inc (WELL.N),Stocks,Stocks\US,Full,XM only
+XM,Wendys,WEN,Wendys Co (WEN.OQ),Stocks,Stocks\US,Full,XM only
+XM,WestPharmaceutical,WST,West Pharmaceutical Services Inc (WST.N),Stocks,Stocks\US,Full,XM only
+XM,WesternDigital,WDC,Western Digital Corp (WDC.OQ),Stocks,Stocks\US,Full,XM only
+XM,WesternUni,WU,Western Union Co (WU.N),Stocks,Stocks\US,Full,XM only
+XM,Westrock,WRK,Westrock Co (WRK.N),Stocks,Stocks\US,Disabled,XM only
+XM,Weyerhaeuser,WY,Weyerhaeuser Co (WY.N),Stocks,Stocks\US,Full,XM only
+XM,Whirlpool,WHR,Whirlpool Corp (WHR.N),Stocks,Stocks\US,Full,XM only
+XM,Williams,WMB,Williams Companies Inc (WMB.N),Stocks,Stocks\US,Full,XM only
+XM,WillisTowersWatson,WTW,Willis Towers Watson PLC (WTW.OQ),Stocks,Stocks\US,Full,XM only
+XM,Wisconsin,WEC,WEC Energy Group Inc (WEC.N),Stocks,Stocks\US,Full,XM only
+XM,Workday,WDAY,Workday Inc (WDAY.OQ),Stocks,Stocks\US,Full,XM only
+XM,WynnResorts,WYNN,Wynn Resorts Ltd (WYNN.OQ),Stocks,Stocks\US,Full,XM only
+XM,XcelEnergy,XEL,Xcel Energy Inc (XEL.OQ),Stocks,Stocks\US,Full,XM only
+XM,Xerox,XRX,Xerox Holdings Corp (XRX.OQ),Stocks,Stocks\US,Full,XM only
+XM,XpInc,XP,Xp Inc (XP.O),Stocks,Stocks\US,Full,XM only
+XM,Xpeng,XPEV,Xpeng Inc (XPEV.K),Stocks,Stocks\US,Full,Both
+XM,Xylem,XYL,Xylem Inc (XYL.N),Stocks,Stocks\US,Full,XM only
+XM,YPF,YPF,YPF SA (YPF.N),Stocks,Stocks\US,Full,XM only
+XM,Yandex,YNDX,Yandex NV (YNDX.OQ),Stocks,Stocks\US,Disabled,XM only
+XM,York Space,YSS,Yellowstone Midco Holdings II LLC (YSS.N),Stocks,Stocks\US,Full,XM only
+XM,Yum China Holdings,YUMC,Yum China Holdings Inc (YUMC.N),Stocks,Stocks\US,Full,Both
+XM,YumBrands,YUM,Yum! Brands Inc (YUM.N),Stocks,Stocks\US,Full,XM only
+XM,ZTO Express,ZTO,ZTO Express Inc (ZTO.N),Stocks,Stocks\US,Full,Both
+XM,Zebra,ZBRA,Zebra Technologies Corp (ZBRA.OQ),Stocks,Stocks\US,Full,XM only
+XM,ZillowGroup,ZG,Zillow Group Inc (ZG.OQ),Stocks,Stocks\US,Full,XM only
+XM,Zimmer,ZBH,Zimmer Biomet Holdings Inc (ZBH.N),Stocks,Stocks\US,Full,XM only
+XM,Zions,ZION,Zions Bancorporation NA (ZION.OQ),Stocks,Stocks\US,Full,XM only
+XM,Zoetis,ZTS,Zoetis Inc (ZTS.N),Stocks,Stocks\US,Full,XM only
+XM,ZoomVideo,ZM,Zoom Video Communications Inc (ZM.OQ),Stocks,Stocks\US,Full,XM only
+XM,Zscaler,ZS,Zscaler Inc (ZS.OQ),Stocks,Stocks\US,Full,XM only
+XM,AI_INDX,AI_INDX,Artificial Intelligence Giants US Index (AI_INDX),Indices,Thematic Indices\Standard,Full,XM only
+XM,Altcoins_INDX,Altcoins_INDX,Small Crypto Index,Indices,Thematic Indices\Standard,Full,XM only
+XM,Blockchain&NFT,Blockchain&NFT,NFT and Blockchain Giants Index  (Blockchain&NFT),Indices,Thematic Indices\Standard,Full,XM only
+XM,ChinaInternet,ChinaInternet,China Internet Giants Index (ChinaInternet),Indices,Thematic Indices\Standard,Full,XM only
+XM,Crypto_10,Crypto_10,Crypto 10 Index (Crypto_10),Indices,Thematic Indices\Standard,Full,XM only
+XM,EUR_FX_Index,EUR_FX_Index,EUR FX Index,Indices,Thematic Indices\Standard,Full,XM only
+XM,ElectricVehicles,ElectricVehicles,Electric Vehicles UST Index (ElectricVehicles),Indices,Thematic Indices\Standard,Full,XM only
+XM,FAANGs_10,FAANGs_10,FAANGs 10 Index (FAANGs_10),Indices,Thematic Indices\Standard,Disabled,XM only
+XM,GBP_FX_Index,GBP_FX_Index,GBP FX Index,Indices,Thematic Indices\Standard,Full,XM only
+XM,HarrisWinners,HarrisWinners,Harris Winners Giants Index,Indices,Thematic Indices\Standard,Disabled,XM only
+XM,JPY_FX_Index,JPY_FX_Index,JPY FX Index,Indices,Thematic Indices\Standard,Full,XM only
+XM,LATAM_INDX,LATAM_INDX,LatAm Giants Index,Indices,Thematic Indices\Standard,Full,XM only
+XM,Precious_Metals_Index,Precious_Metals_Index,Precious Metals Index,Indices,Thematic Indices\Standard,Full,XM only
+XM,TrumpWinners,TrumpWinners,Trump Winners Giants Index,Indices,Thematic Indices\Standard,Full,XM only
+XM,USD_FX_Index,USD_FX_Index,USD FX Index,Indices,Thematic Indices\Standard,Full,XM only
+XM,Adidas_turbo,ADSGN_TURBO,Adidas AG (ADSGn.DE),Stocks,Turbo Stocks\EU\Germany,Full,XM only
+XM,BP_turbo,BP_TURBO,BP PLC (BP.L),Stocks,Turbo Stocks\EU\UK,Full,XM only
+XM,AMD_turbo,AMD_TURBO,Advanced Micro Devices Inc (AMD.OQ),Stocks,Turbo Stocks\US,Full,XM only
+XM,Alibaba_turbo,BABA_TURBO,Alibaba Group Holding Ltd (BABA.K),Stocks,Turbo Stocks\US,Full,XM only
+XM,Amazon_turbo,AMZN_TURBO,Amazon.com Inc (AMZN.OQ),Stocks,Turbo Stocks\US,Full,XM only
+XM,Apple_turbo,AAPL_TURBO,Apple Inc (AAPL.OQ),Stocks,Turbo Stocks\US,Full,XM only
+XM,Facebook_turbo,META_TURBO,META PLATFORMS INC (META.OQ),Stocks,Turbo Stocks\US,Full,XM only
+XM,Google_turbo,GOOG_TURBO,Alphabet Inc (GOOG.OQ),Stocks,Turbo Stocks\US,Full,XM only
+XM,Microsoft_turbo,MSFT_TURBO,Microsoft Corp (MSFT.OQ),Stocks,Turbo Stocks\US,Full,XM only
+XM,Netflix_turbo,NFLX_TURBO,Netflix Inc (NFLX.OQ),Stocks,Turbo Stocks\US,Full,XM only
+XM,Nvidia_turbo,NVDA_TURBO,NVIDIA Corp (NVDA.OQ),Stocks,Turbo Stocks\US,Full,XM only
+XM,Tesla_turbo,TSLA_TURBO,Tesla Inc (TSLA.OQ),Stocks,Turbo Stocks\US,Full,XM only
